@@ -1999,7 +1999,7 @@ body.is-switching main{ opacity:0; transform:translateY(10px); }
 /* "La Seleccion": la S inicial es la Z del logo (silueta como mascara) */
 .h-sec .zsel{
   display:inline-block; height:1em; aspect-ratio:213/220;
-  vertical-align:-.05em; margin-right:-.06em;
+  vertical-align:-.05em; margin-right:-.17em;
   background:var(--z-color,#0a0a0a);
   -webkit-mask:url(assets/z-seleccion.png) center/contain no-repeat;
           mask:url(assets/z-seleccion.png) center/contain no-repeat;
