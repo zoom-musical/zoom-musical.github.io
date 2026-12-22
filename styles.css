@@ -1995,3 +1995,17 @@ body.is-switching main{ opacity:0; transform:translateY(10px); }
   main{ padding-left:16px; padding-right:16px; }
   .site-head{ padding-left:16px; padding-right:16px; }
 }
+
+/* "La Seleccion": la S inicial es la Z del logo (silueta como mascara) */
+.h-sec .zsel{
+  display:inline-block; height:1em; aspect-ratio:213/220;
+  vertical-align:-.05em; margin-right:-.06em;
+  background:var(--z-color,#0a0a0a);
+  -webkit-mask:url(assets/z-seleccion.png) center/contain no-repeat;
+          mask:url(assets/z-seleccion.png) center/contain no-repeat;
+}
+.h-sec:has(.zsel){ white-space:nowrap; }
+/* en estos temas el titulo lleva fondo oscuro o de color: la Z toma el color del texto */
+body[data-theme="soda84"] .h-sec .zsel,
+body[data-theme="nadapersonal"] .h-sec .zsel,
+body[data-theme="cancionanimal"] .h-sec .zsel{ --z-color:currentColor; }
