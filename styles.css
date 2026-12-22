@@ -888,6 +888,561 @@ body[data-theme="corazones"] .cover-wrap,
 body[data-theme="corazones"] .card .cover{ box-shadow:0 14px 34px rgba(36,33,28,.24); }
 body[data-theme="corazones"] .block{ box-shadow:0 14px 34px rgba(36,33,28,.18); }
 
+/* ---------- TEMA: THE SMITHS (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="thesmiths"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: MEAT IS MURDER (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="meatismurder"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: THE QUEEN IS DEAD (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="queenisdead"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: STRANGEWAYS, HERE WE COME (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="strangeways"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: DIRE STRAITS (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="direstraits"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: COMMUNIQUÉ (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="communique"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: MAKING MOVIES (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="makingmovies"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: LOVE OVER GOLD (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="loveovergold"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: BROTHERS IN ARMS (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="brothersinarms"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: ON EVERY STREET (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="oneverystreet"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: BLEACH (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="bleach"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: NEVERMIND (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="nevermind"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: IN UTERO (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="inutero"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: MTV UNPLUGGED NIRVANA (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="mtvunpluggednirvana"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: YENDO DE LA CAMA AL LIVING (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="yendocama"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: CLICS MODERNOS (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="clicsmodernos"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: PIANO BAR (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="pianobar"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: PARTE DE LA RELIGIÓN (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="partereligion"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: CÓMO CONSEGUIR CHICAS (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="comoconseguirchicas"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: FILOSOFÍA BARATA Y ZAPATOS DE GOMA (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="filosofiabarata"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: LA HIJA DE LA LÁGRIMA (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="hijalagrima"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: SAY NO MORE (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="saynomore"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: EL AGUANTE (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="elaguante"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: INFLUENCIA (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="influencia"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: ROCK AND ROLL YO (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="rocknrollyo"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: KILL GIL (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="killgil"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: RANDOM (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="random"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: LA LÓGICA DEL ESCORPIÓN (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="logicaescorpion"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: LOS TRES (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="lostres"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: SE REMATA EL SIGLO (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="seremataelsiglo"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: LA ESPADA & LA PARED (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="espadapared"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: MTV UNPLUGGED LOS TRES (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="mtvunpluggedlostres"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: FOME (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="fome"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: LA SANGRE EN EL CUERPO (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="sangrecuerpo"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: HÁGALO USTED MISMO (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="hagaloustedmismo"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: COLIUMO (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="coliumo"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
+/* ---------- TEMA: XCLNT (MAQUETA) ---------- */
+/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
+   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+body[data-theme="xclnt"]{
+  --bg:#f1ede4; --bg2:#f7f4ee;
+  --ink:#1f1d1a; --ink-dim:#4d483f;
+  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
+  --accent:#8a2f1d; --accent2:#8a2f1d;
+  --line:rgba(31,29,26,.22);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:normal;
+  --cover-radius:2px;
+}
+
 /* =========================== BASE =========================== */
 html{ scroll-behavior:smooth; }
 body{

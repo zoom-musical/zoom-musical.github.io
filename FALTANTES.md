@@ -156,3 +156,336 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - The Final Cut: el hombre barbudo de la foto no parece integrante de la banda, por eso el pie no dice "Pink Floyd".
 - Led Zeppelin III: el pie no lleva ano (la camiseta de Bonham dice 77, no consta la fecha de la foto).
 - No se pudo hacer busqueda inversa de imagen; ayudaria para las fotos sin fuente.
+
+## The Smiths (The Smiths, 1984)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 42:55 en el vinilo original (se redondea a 43 min). Solo Wikipedia en ingles. Lados A/B de la ficha.
+
+## Meat Is Murder (The Smiths, 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 39:46 (40 min). Descripciones de picks sin verificar mas alla del tema general.
+
+## The Queen Is Dead (The Smiths, 1986)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 36:48 (37 min). La ficha no separa lados. Titulo 'Cemetry Gates' tal cual la ficha.
+
+## Strangeways, Here We Come (The Smiths, 1987)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 36:37 segun la ficha; la suma de pistas da 36:01. Descripcion de I Started Something (sencillo, ritmo vivo) sin verificar en la ficha.
+
+## Dire Straits (Dire Straits, 1978)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo Wikipedia en ingles. Duracion 41:34 (42 min).
+
+## Communiqué (Dire Straits, 1979)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: FECHA: Wikipedia en ingles dice 5 de junio de 1979; Ultimate Classic Rock y otro sitio dicen 15 de junio. Se uso 15, verificar. Duracion 42:44 segun ficha, pistas suman 42:31 (43 min). Lugar de mezcla discrepa entre fuentes.
+
+## Making Movies (Dire Straits, 1980)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Ficha da una sola fecha internacional. Duracion 38:17. Solo Wikipedia en ingles.
+
+## Love Over Gold (Dire Straits, 1982)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Ficha da una sola fecha mundial. Duracion 41:10. Solo Wikipedia en ingles.
+
+## Brothers in Arms (Dire Straits, 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 55:11 (CD); el LP simple figura en 45:40. Se uso 55 min. Lados segun edicion LP.
+
+## On Every Street (Dire Straits, 1991)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Ficha da una sola fecha internacional. Duracion 60:16. Solo lista de CD.
+
+## Bleach (Nirvana, 1989)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo Wikipedia en ingles. Fecha sin pais en la fuente. Duracion 37:21 de la edicion original. Picks: opinion.
+
+## Nevermind (Nirvana, 1991)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 42:36 (en) o 42:38 (es), sin el track oculto. Endless, Nameless es la pista 13 oculta (no esta en vinilo, cassette ni primeras prensas del CD): decidir si se deja en la lista.
+
+## In Utero (Nirvana, 1993)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo Wikipedia en ingles. Duracion 41:23. Fecha: CD y cassette EE. UU. 21/09/1993; vinilo EE. UU. 14/09/1993; Europa 13/09/1993.
+
+## MTV Unplugged Nirvana (Nirvana, 1994)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo Wikipedia en ingles. Titulo oficial MTV Unplugged in New York (en la carpeta: MTV Unplugged Nirvana). Duracion 53:50.
+
+## Yendo de la cama al living (Charly García, 1982)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion de ficha 34:34. Lados no indicados en la fuente.
+
+## Clics modernos (Charly García, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: ficha 33:04, suma de temas 34:24. Discografica: texto dice SG Discos, ficha Ariola. Lados no indicados.
+
+## Piano bar (Charly García, 1984)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Edicion original 35:02; la reedicion de 2004 agrega una cancion extra (excluida). Lados no indicados.
+
+## Parte de la religión (Charly García, 1987)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: FECHA: la ficha dice 10 de agosto de 1987, pero una referencia de Discogs en la misma pagina esta fechada el 28 de mayo de 1987. Lados no indicados.
+
+## Cómo conseguir chicas (Charly García, 1989)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: La pagina de Wikipedia tiene aviso de falta de referencias. Generos reducidos a 4. Lados no indicados.
+
+## Filosofía barata y zapatos de goma (Charly García, 1990)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Lados no indicados.
+
+## La hija de la lágrima (Charly García, 1994)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Ficha 68:54, suma de la tabla 68:31. Hay dos temas llamados Atlantis (el segundo es version extendida). Lados no indicados.
+
+## Say No More (Charly García, 1996)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fuente principal en ingles. AllMusic da 25 de marzo de 1997 (probablemente otra edicion). Duracion 55:33. Lados no indicados.
+
+## El aguante (Charly García, 1998)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Ficha 48:40, suma de temas 48:43. Lados no indicados.
+
+## Influencia (Charly García, 2002)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: FECHA EXACTA NO VERIFICADA: Wikipedia solo da el año 2002; otras fuentes sugieren mayo o 2 de julio de 2002. Se deja vacia. La duracion 43:11 incluye remix y version acustica. Lados no indicados.
+
+## Rock and Roll YO (Charly García, 2003)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Lista suma 38:41, ficha dice 38:38. No se indica estudio de grabacion. Lados no indicados.
+
+## Kill Gil (Charly García, 2010)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Tracklist = version CD 2010 (11 temas). La primera tirada CD+DVD tiene otro orden. Fecha de grabacion inconsistente en la pagina. Discografica confusa. Lados no indicados.
+
+## Random (Charly García, 2017)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Certificacion inconsistente en la pagina (no usada). Lados no indicados.
+
+## La lógica del escorpión (Charly García, 2024)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: La pagina tiene aviso de que necesita wikificacion. No indica estudio ni fechas de grabacion. Lados no indicados.
+
+## Los Tres (Los Tres, 1991)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion de la ficha 41:19, la suma de pistas da unos 40:34. Wikipedia nombra la pista 9 como Amores y completos y tambien Amores incompletos. Solo Wikipedia.
+
+## Se remata el siglo (Los Tres, 1993)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion de la ficha 42:24, suma de pistas mas bonus 41:38. La pagina se contradice sobre el mes de grabacion. Se mencionan pistas bonus sin listarlas.
+
+## La espada & la pared (Los Tres, 1995)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Infobox 50:46, suma de 13 pistas 50:59 (51 min). Sin confirmar si Tu cariño se me va, All Tomorrow's Parties y La espada (0:40) son del disco original o bonus; la pagina los lista en el tracklist principal.
+
+## MTV Unplugged Los Tres (Los Tres, 1996)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Tu lista no traia anio; segun Wikipedia se grabo en 1995 y se publico en 1996 (se uso 1996). El dia 15 de abril viene solo de la ficha en espanol.
+
+## Fome (Los Tres, 1997)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha coincide en ambas Wikipedias. Generos combinados de en y es.
+
+## La sangre en el cuerpo (Los Tres, 1999)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: La pagina de Wikipedia pide mas referencias. Fecha de una sola fuente.
+
+## Hágalo usted mismo (Los Tres, 2006)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: AÑO: tu lista dice 2007, pero la ficha de Wikipedia dice 3 de julio de 2006; se uso 2006. Sin confirmar si hubo reedicion en 2007. La pagina pide mas referencias.
+
+## Coliumo (Los Tres, 2010)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha de un solo articulo. Duracion 50:30.
+
+## XCLNT (Los Tres, 2026)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Verificado en Wikipedia, 24horas, The Clinic y Emol. Genero vacio porque la ficha no trae campo de genero. Duracion 39:06.

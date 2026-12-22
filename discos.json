@@ -240,6 +240,14 @@
     "estado": "publicado"
   },
   {
+    "id": "direstraits",
+    "banda": "Dire Straits",
+    "disco": "Dire Straits",
+    "anio": 1978,
+    "carpeta": "grupos/Dire Straits/1-",
+    "estado": "maqueta"
+  },
+  {
     "id": "wall",
     "banda": "Pink Floyd",
     "disco": "The Wall",
@@ -256,6 +264,22 @@
     "estado": "publicado"
   },
   {
+    "id": "communique",
+    "banda": "Dire Straits",
+    "disco": "Communiqué",
+    "anio": 1979,
+    "carpeta": "grupos/Dire Straits/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "makingmovies",
+    "banda": "Dire Straits",
+    "disco": "Making Movies",
+    "anio": 1980,
+    "carpeta": "grupos/Dire Straits/3-",
+    "estado": "maqueta"
+  },
+  {
     "id": "coda",
     "banda": "Led Zeppelin",
     "disco": "Coda",
@@ -264,12 +288,36 @@
     "estado": "publicado"
   },
   {
+    "id": "loveovergold",
+    "banda": "Dire Straits",
+    "disco": "Love Over Gold",
+    "anio": 1982,
+    "carpeta": "grupos/Dire Straits/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "yendocama",
+    "banda": "Charly García",
+    "disco": "Yendo de la cama al living",
+    "anio": 1982,
+    "carpeta": "grupos/Charly García/01-",
+    "estado": "maqueta"
+  },
+  {
     "id": "finalcut",
     "banda": "Pink Floyd",
     "disco": "The Final Cut",
     "anio": 1983,
     "carpeta": "Pink Floyd/The Final Cut",
     "estado": "publicado"
+  },
+  {
+    "id": "clicsmodernos",
+    "banda": "Charly García",
+    "disco": "Clics modernos",
+    "anio": 1983,
+    "carpeta": "grupos/Charly García/02-",
+    "estado": "maqueta"
   },
   {
     "id": "soda84",
@@ -288,12 +336,44 @@
     "estado": "publicado"
   },
   {
+    "id": "thesmiths",
+    "banda": "The Smiths",
+    "disco": "The Smiths",
+    "anio": 1984,
+    "carpeta": "grupos/The Smiths/1-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "pianobar",
+    "banda": "Charly García",
+    "disco": "Piano bar",
+    "anio": 1984,
+    "carpeta": "grupos/Charly García/03-",
+    "estado": "maqueta"
+  },
+  {
     "id": "nadapersonal",
     "banda": "Soda Stereo",
     "disco": "Nada Personal",
     "anio": 1985,
     "carpeta": "Soda Stereo/2-",
     "estado": "publicado"
+  },
+  {
+    "id": "meatismurder",
+    "banda": "The Smiths",
+    "disco": "Meat Is Murder",
+    "anio": 1985,
+    "carpeta": "grupos/The Smiths/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "brothersinarms",
+    "banda": "Dire Straits",
+    "disco": "Brothers in Arms",
+    "anio": 1985,
+    "carpeta": "grupos/Dire Straits/5-",
+    "estado": "maqueta"
   },
   {
     "id": "signos",
@@ -312,6 +392,14 @@
     "estado": "publicado"
   },
   {
+    "id": "queenisdead",
+    "banda": "The Smiths",
+    "disco": "The Queen Is Dead",
+    "anio": 1986,
+    "carpeta": "grupos/The Smiths/3-",
+    "estado": "maqueta"
+  },
+  {
     "id": "momentary",
     "banda": "Pink Floyd",
     "disco": "A Momentary Lapse of Reason",
@@ -328,12 +416,44 @@
     "estado": "publicado"
   },
   {
+    "id": "strangeways",
+    "banda": "The Smiths",
+    "disco": "Strangeways, Here We Come",
+    "anio": 1987,
+    "carpeta": "grupos/The Smiths/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "partereligion",
+    "banda": "Charly García",
+    "disco": "Parte de la religión",
+    "anio": 1987,
+    "carpeta": "grupos/Charly García/04-",
+    "estado": "maqueta"
+  },
+  {
     "id": "doblevida",
     "banda": "Soda Stereo",
     "disco": "Doble Vida",
     "anio": 1988,
     "carpeta": "Soda Stereo/4-",
     "estado": "publicado"
+  },
+  {
+    "id": "bleach",
+    "banda": "Nirvana",
+    "disco": "Bleach",
+    "anio": 1989,
+    "carpeta": "grupos/Nirvana/1-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "comoconseguirchicas",
+    "banda": "Charly García",
+    "disco": "Cómo conseguir chicas",
+    "anio": 1989,
+    "carpeta": "grupos/Charly García/05-",
+    "estado": "maqueta"
   },
   {
     "id": "cancionanimal",
@@ -352,12 +472,60 @@
     "estado": "publicado"
   },
   {
+    "id": "filosofiabarata",
+    "banda": "Charly García",
+    "disco": "Filosofía barata y zapatos de goma",
+    "anio": 1990,
+    "carpeta": "grupos/Charly García/06-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "oneverystreet",
+    "banda": "Dire Straits",
+    "disco": "On Every Street",
+    "anio": 1991,
+    "carpeta": "grupos/Dire Straits/6-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "nevermind",
+    "banda": "Nirvana",
+    "disco": "Nevermind",
+    "anio": 1991,
+    "carpeta": "grupos/Nirvana/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "lostres",
+    "banda": "Los Tres",
+    "disco": "Los Tres",
+    "anio": 1991,
+    "carpeta": "grupos/Los Tres/1-",
+    "estado": "maqueta"
+  },
+  {
     "id": "dynamo",
     "banda": "Soda Stereo",
     "disco": "Dynamo",
     "anio": 1992,
     "carpeta": "Soda Stereo/6-",
     "estado": "publicado"
+  },
+  {
+    "id": "inutero",
+    "banda": "Nirvana",
+    "disco": "In Utero",
+    "anio": 1993,
+    "carpeta": "grupos/Nirvana/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "seremataelsiglo",
+    "banda": "Los Tres",
+    "disco": "Se remata el siglo",
+    "anio": 1993,
+    "carpeta": "grupos/Los Tres/2-",
+    "estado": "maqueta"
   },
   {
     "id": "divisionbell",
@@ -368,6 +536,22 @@
     "estado": "publicado"
   },
   {
+    "id": "mtvunpluggednirvana",
+    "banda": "Nirvana",
+    "disco": "MTV Unplugged Nirvana",
+    "anio": 1994,
+    "carpeta": "grupos/Nirvana/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "hijalagrima",
+    "banda": "Charly García",
+    "disco": "La hija de la lágrima",
+    "anio": 1994,
+    "carpeta": "grupos/Charly García/07-",
+    "estado": "maqueta"
+  },
+  {
     "id": "suenostereo",
     "banda": "Soda Stereo",
     "disco": "Sueño Stereo",
@@ -376,11 +560,75 @@
     "estado": "publicado"
   },
   {
+    "id": "espadapared",
+    "banda": "Los Tres",
+    "disco": "La espada & la pared",
+    "anio": 1995,
+    "carpeta": "grupos/Los Tres/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "saynomore",
+    "banda": "Charly García",
+    "disco": "Say No More",
+    "anio": 1996,
+    "carpeta": "grupos/Charly García/08-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "mtvunpluggedlostres",
+    "banda": "Los Tres",
+    "disco": "MTV Unplugged Los Tres",
+    "anio": 1996,
+    "carpeta": "grupos/Los Tres/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "fome",
+    "banda": "Los Tres",
+    "disco": "Fome",
+    "anio": 1997,
+    "carpeta": "grupos/Los Tres/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "elaguante",
+    "banda": "Charly García",
+    "disco": "El aguante",
+    "anio": 1998,
+    "carpeta": "grupos/Charly García/09-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "sangrecuerpo",
+    "banda": "Los Tres",
+    "disco": "La sangre en el cuerpo",
+    "anio": 1999,
+    "carpeta": "grupos/Los Tres/6-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "influencia",
+    "banda": "Charly García",
+    "disco": "Influencia",
+    "anio": 2002,
+    "carpeta": "grupos/Charly García/10-",
+    "estado": "maqueta"
+  },
+  {
     "id": "losprisioneros2003",
     "banda": "Los Prisioneros",
     "disco": "Los Prisioneros",
     "anio": 2003,
     "carpeta": "Los Prisioneros/Los Prisioneros",
+    "estado": "maqueta"
+  },
+  {
+    "id": "rocknrollyo",
+    "banda": "Charly García",
+    "disco": "Rock and Roll YO",
+    "anio": 2003,
+    "carpeta": "grupos/Charly García/11-",
     "estado": "maqueta"
   },
   {
@@ -392,11 +640,59 @@
     "estado": "maqueta"
   },
   {
+    "id": "hagaloustedmismo",
+    "banda": "Los Tres",
+    "disco": "Hágalo usted mismo",
+    "anio": 2006,
+    "carpeta": "grupos/Los Tres/7-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "killgil",
+    "banda": "Charly García",
+    "disco": "Kill Gil",
+    "anio": 2010,
+    "carpeta": "grupos/Charly García/12-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "coliumo",
+    "banda": "Los Tres",
+    "disco": "Coliumo",
+    "anio": 2010,
+    "carpeta": "grupos/Los Tres/8-",
+    "estado": "maqueta"
+  },
+  {
     "id": "endlessriver",
     "banda": "Pink Floyd",
     "disco": "The Endless River",
     "anio": 2014,
     "carpeta": "Pink Floyd/The Endless",
+    "estado": "maqueta"
+  },
+  {
+    "id": "random",
+    "banda": "Charly García",
+    "disco": "Random",
+    "anio": 2017,
+    "carpeta": "grupos/Charly García/13-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "logicaescorpion",
+    "banda": "Charly García",
+    "disco": "La lógica del escorpión",
+    "anio": 2024,
+    "carpeta": "grupos/Charly García/14-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "xclnt",
+    "banda": "Los Tres",
+    "disco": "XCLNT",
+    "anio": 2026,
+    "carpeta": "grupos/Los Tres/9-",
     "estado": "maqueta"
   }
 ]
