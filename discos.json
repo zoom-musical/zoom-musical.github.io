@@ -245,7 +245,7 @@
     "disco": "Dire Straits",
     "anio": 1978,
     "carpeta": "grupos/Dire Straits/1-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "wall",
@@ -269,7 +269,7 @@
     "disco": "Communiqué",
     "anio": 1979,
     "carpeta": "grupos/Dire Straits/2-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "makingmovies",
@@ -277,7 +277,7 @@
     "disco": "Making Movies",
     "anio": 1980,
     "carpeta": "grupos/Dire Straits/3-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "coda",
@@ -293,7 +293,7 @@
     "disco": "Love Over Gold",
     "anio": 1982,
     "carpeta": "grupos/Dire Straits/4-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "yendocama",
@@ -341,7 +341,7 @@
     "disco": "The Smiths",
     "anio": 1984,
     "carpeta": "grupos/The Smiths/1-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "pianobar",
@@ -365,7 +365,7 @@
     "disco": "Meat Is Murder",
     "anio": 1985,
     "carpeta": "grupos/The Smiths/2-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "brothersinarms",
@@ -373,7 +373,7 @@
     "disco": "Brothers in Arms",
     "anio": 1985,
     "carpeta": "grupos/Dire Straits/5-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "signos",
@@ -397,7 +397,7 @@
     "disco": "The Queen Is Dead",
     "anio": 1986,
     "carpeta": "grupos/The Smiths/3-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "momentary",
@@ -421,7 +421,7 @@
     "disco": "Strangeways, Here We Come",
     "anio": 1987,
     "carpeta": "grupos/The Smiths/4-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "partereligion",
@@ -445,7 +445,7 @@
     "disco": "Bleach",
     "anio": 1989,
     "carpeta": "grupos/Nirvana/1-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "comoconseguirchicas",
@@ -485,7 +485,7 @@
     "disco": "On Every Street",
     "anio": 1991,
     "carpeta": "grupos/Dire Straits/6-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "nevermind",
@@ -493,7 +493,7 @@
     "disco": "Nevermind",
     "anio": 1991,
     "carpeta": "grupos/Nirvana/2-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "lostres",
@@ -501,7 +501,7 @@
     "disco": "Los Tres",
     "anio": 1991,
     "carpeta": "grupos/Los Tres/1-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "dynamo",
@@ -517,7 +517,7 @@
     "disco": "In Utero",
     "anio": 1993,
     "carpeta": "grupos/Nirvana/3-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "seremataelsiglo",
@@ -525,7 +525,7 @@
     "disco": "Se remata el siglo",
     "anio": 1993,
     "carpeta": "grupos/Los Tres/2-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "divisionbell",
@@ -541,7 +541,7 @@
     "disco": "MTV Unplugged Nirvana",
     "anio": 1994,
     "carpeta": "grupos/Nirvana/4-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "hijalagrima",
@@ -565,7 +565,7 @@
     "disco": "La espada & la pared",
     "anio": 1995,
     "carpeta": "grupos/Los Tres/3-",
-    "estado": "maqueta"
+    "estado": "con-diseno"
   },
   {
     "id": "saynomore",
@@ -581,7 +581,7 @@
     "disco": "MTV Unplugged Los Tres",
     "anio": 1996,
     "carpeta": "grupos/Los Tres/4-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "fome",
@@ -589,7 +589,7 @@
     "disco": "Fome",
     "anio": 1997,
     "carpeta": "grupos/Los Tres/5-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "elaguante",
@@ -605,7 +605,7 @@
     "disco": "La sangre en el cuerpo",
     "anio": 1999,
     "carpeta": "grupos/Los Tres/6-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "influencia",
@@ -645,7 +645,7 @@
     "disco": "Hágalo usted mismo",
     "anio": 2006,
     "carpeta": "grupos/Los Tres/7-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "killgil",
@@ -661,7 +661,7 @@
     "disco": "Coliumo",
     "anio": 2010,
     "carpeta": "grupos/Los Tres/8-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "endlessriver",
@@ -693,6 +693,6 @@
     "disco": "XCLNT",
     "anio": 2026,
     "carpeta": "grupos/Los Tres/9-",
-    "estado": "maqueta"
+    "estado": "publicado"
   }
 ]

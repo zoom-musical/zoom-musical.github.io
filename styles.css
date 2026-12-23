@@ -888,214 +888,242 @@ body[data-theme="corazones"] .cover-wrap,
 body[data-theme="corazones"] .card .cover{ box-shadow:0 14px 34px rgba(36,33,28,.24); }
 body[data-theme="corazones"] .block{ box-shadow:0 14px 34px rgba(36,33,28,.18); }
 
-/* ---------- TEMA: THE SMITHS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: THE SMITHS ---------- */
 body[data-theme="thesmiths"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1324; --bg2:#1a0c17;
+  --ink:#f2ede0; --ink-dim:#a69a99;
+  --paper:#eee5eb; --paper-ink:#241420; --paper-dim:#694f62;
+  --accent:#bf2270; --accent2:#e85ea3;
+  --on-accent:#fff7ed;
+  --ink-accent:#e85ea3;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/thesmiths.jpg');
+  --velo-1:rgba(18,8,15,0.55); --velo-2:rgba(18,8,15,0.82);
 }
 
-/* ---------- TEMA: MEAT IS MURDER (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: MEAT IS MURDER ---------- */
 body[data-theme="meatismurder"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1f13; --bg2:#1a130c;
+  --ink:#f2ede0; --ink-dim:#a69f92;
+  --paper:#eee9e5; --paper-ink:#241c14; --paper-dim:#695c4f;
+  --accent:#93571a; --accent2:#df8020;
+  --on-accent:#fff7ed;
+  --ink-accent:#df8020;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/meatismurder.jpg');
+  --velo-1:rgba(18,13,8,0.55); --velo-2:rgba(18,13,8,0.82);
 }
 
-/* ---------- TEMA: THE QUEEN IS DEAD (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: THE QUEEN IS DEAD ---------- */
 body[data-theme="queenisdead"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#132a19; --bg2:#0c1a0f;
+  --ink:#f2ede0; --ink-dim:#9da395;
+  --paper:#e5eee7; --paper-ink:#142418; --paper-dim:#4f6955;
+  --accent:#c7233f; --accent2:#eb7085;
+  --on-accent:#fff7ed;
+  --ink-accent:#eb7085;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/queenisdead.jpg');
+  --velo-1:rgba(8,18,10,0.55); --velo-2:rgba(8,18,10,0.82);
 }
 
-/* ---------- TEMA: STRANGEWAYS, HERE WE COME (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: STRANGEWAYS, HERE WE COME ---------- */
 body[data-theme="strangeways"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1f13; --bg2:#1a130c;
+  --ink:#f2ede0; --ink-dim:#a69f92;
+  --paper:#eee9e5; --paper-ink:#241c14; --paper-dim:#695c4f;
+  --accent:#93571a; --accent2:#df8020;
+  --on-accent:#fff7ed;
+  --ink-accent:#df8020;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/strangeways.jpg');
+  --velo-1:rgba(18,13,8,0.55); --velo-2:rgba(18,13,8,0.82);
 }
 
-/* ---------- TEMA: DIRE STRAITS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: DIRE STRAITS ---------- */
 body[data-theme="direstraits"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a2413; --bg2:#1a170c;
+  --ink:#f2ede0; --ink-dim:#a6a192;
+  --paper:#eeebe5; --paper-ink:#242014; --paper-dim:#69624f;
+  --accent:#796915; --accent2:#dfbf20;
+  --on-accent:#fff7ed;
+  --ink-accent:#dfbf20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/direstraits.jpg');
+  --velo-1:rgba(18,15,8,0.55); --velo-2:rgba(18,15,8,0.82);
 }
 
-/* ---------- TEMA: COMMUNIQUÉ (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: COMMUNIQUÉ ---------- */
 body[data-theme="communique"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#131f2a; --bg2:#0c131a;
+  --ink:#f2ede0; --ink-dim:#9d9f9b;
+  --paper:#e5e9ee; --paper-ink:#141c24; --paper-dim:#4f5c69;
+  --accent:#1f66ad; --accent2:#4494e4;
+  --on-accent:#fff7ed;
+  --ink-accent:#4494e4;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/communique.jpg');
+  --velo-1:rgba(8,13,18,0.55); --velo-2:rgba(8,13,18,0.82);
 }
 
-/* ---------- TEMA: MAKING MOVIES (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: MAKING MOVIES ---------- */
 body[data-theme="makingmovies"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1313; --bg2:#1a0c0c;
+  --ink:#f2ede0; --ink-dim:#a69a92;
+  --paper:#eee5e5; --paper-ink:#241414; --paper-dim:#694f4f;
+  --accent:#b63920; --accent2:#e6664d;
+  --on-accent:#fff7ed;
+  --ink-accent:#e6664d;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/makingmovies.jpg');
+  --velo-1:rgba(18,8,8,0.55); --velo-2:rgba(18,8,8,0.82);
 }
 
-/* ---------- TEMA: LOVE OVER GOLD (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LOVE OVER GOLD ---------- */
 body[data-theme="loveovergold"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13192a; --bg2:#0c0f1a;
+  --ink:#f2ede0; --ink-dim:#9d9c9b;
+  --paper:#e5e7ee; --paper-ink:#141824; --paper-dim:#4f5569;
+  --accent:#2626d9; --accent2:#8282ed;
+  --on-accent:#fff7ed;
+  --ink-accent:#8282ed;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/loveovergold.jpg');
+  --velo-1:rgba(8,10,18,0.55); --velo-2:rgba(8,10,18,0.82);
 }
 
-/* ---------- TEMA: BROTHERS IN ARMS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: BROTHERS IN ARMS ---------- */
 body[data-theme="brothersinarms"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13242a; --bg2:#0c171a;
+  --ink:#f2ede0; --ink-dim:#9da19b;
+  --paper:#e5ebee; --paper-ink:#142024; --paper-dim:#4f6269;
+  --accent:#1a6b93; --accent2:#209fdf;
+  --on-accent:#fff7ed;
+  --ink-accent:#209fdf;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/brothersinarms.jpg');
+  --velo-1:rgba(8,15,18,0.55); --velo-2:rgba(8,15,18,0.82);
 }
 
-/* ---------- TEMA: ON EVERY STREET (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: ON EVERY STREET ---------- */
 body[data-theme="oneverystreet"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#131f2a; --bg2:#0c131a;
+  --ink:#f2ede0; --ink-dim:#9d9f9b;
+  --paper:#e5e9ee; --paper-ink:#141c24; --paper-dim:#4f5c69;
+  --accent:#1f66ad; --accent2:#4494e4;
+  --on-accent:#fff7ed;
+  --ink-accent:#4494e4;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/oneverystreet.jpg');
+  --velo-1:rgba(8,13,18,0.55); --velo-2:rgba(8,13,18,0.82);
 }
 
-/* ---------- TEMA: BLEACH (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: BLEACH ---------- */
 body[data-theme="bleach"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#241e19; --bg2:#171310;
+  --ink:#f2ede0; --ink-dim:#a49f95;
+  --paper:#ebe9e8; --paper-ink:#1f1c19; --paper-dim:#605c57;
+  --accent:#93541a; --accent2:#df7c20;
+  --on-accent:#fff7ed;
+  --ink-accent:#df7c20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/bleach.jpg');
+  --velo-1:rgba(15,13,10,0.55); --velo-2:rgba(15,13,10,0.82);
 }
 
-/* ---------- TEMA: NEVERMIND (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: NEVERMIND ---------- */
 body[data-theme="nevermind"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13242a; --bg2:#0c171a;
+  --ink:#f2ede0; --ink-dim:#9da19b;
+  --paper:#e5ebee; --paper-ink:#142024; --paper-dim:#4f6269;
+  --accent:#177082; --accent2:#20bfdf;
+  --on-accent:#fff7ed;
+  --ink-accent:#20bfdf;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/nevermind.jpg');
+  --velo-1:rgba(8,15,18,0.55); --velo-2:rgba(8,15,18,0.82);
 }
 
-/* ---------- TEMA: IN UTERO (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: IN UTERO ---------- */
 body[data-theme="inutero"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a2413; --bg2:#1a170c;
+  --ink:#f2ede0; --ink-dim:#a6a192;
+  --paper:#eeebe5; --paper-ink:#242014; --paper-dim:#69624f;
+  --accent:#796915; --accent2:#dfbf20;
+  --on-accent:#fff7ed;
+  --ink-accent:#dfbf20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/inutero.jpg');
+  --velo-1:rgba(18,15,8,0.55); --velo-2:rgba(18,15,8,0.82);
 }
 
-/* ---------- TEMA: MTV UNPLUGGED NIRVANA (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: MTV UNPLUGGED NIRVANA ---------- */
 body[data-theme="mtvunpluggednirvana"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13192a; --bg2:#0c0f1a;
+  --ink:#f2ede0; --ink-dim:#9d9c9b;
+  --paper:#e5e7ee; --paper-ink:#141824; --paper-dim:#4f5569;
+  --accent:#bf223c; --accent2:#e85e75;
+  --on-accent:#fff7ed;
+  --ink-accent:#e85e75;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/mtvunpluggednirvana.jpg');
+  --velo-1:rgba(8,10,18,0.55); --velo-2:rgba(8,10,18,0.82);
 }
 
 /* ---------- TEMA: YENDO DE LA CAMA AL LIVING (MAQUETA) ---------- */
@@ -1308,139 +1336,157 @@ body[data-theme="logicaescorpion"]{
   --cover-radius:2px;
 }
 
-/* ---------- TEMA: LOS TRES (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LOS TRES ---------- */
 body[data-theme="lostres"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#93571a; --accent2:#df8020;
+  --on-accent:#fff7ed;
+  --ink-accent:#df8020;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/lostres.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: SE REMATA EL SIGLO (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: SE REMATA EL SIGLO ---------- */
 body[data-theme="seremataelsiglo"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#131f2a; --bg2:#0c131a;
+  --ink:#f2ede0; --ink-dim:#9d9f9b;
+  --paper:#e5e9ee; --paper-ink:#141c24; --paper-dim:#4f5c69;
+  --accent:#93571a; --accent2:#df8020;
+  --on-accent:#fff7ed;
+  --ink-accent:#df8020;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/seremataelsiglo.jpg');
+  --velo-1:rgba(8,13,18,0.55); --velo-2:rgba(8,13,18,0.82);
 }
 
-/* ---------- TEMA: LA ESPADA & LA PARED (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LA ESPADA & LA PARED ---------- */
 body[data-theme="espadapared"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1f13; --bg2:#1a130c;
+  --ink:#f2ede0; --ink-dim:#a69f92;
+  --paper:#eee9e5; --paper-ink:#241c14; --paper-dim:#695c4f;
+  --accent:#93571a; --accent2:#df8020;
+  --on-accent:#fff7ed;
+  --ink-accent:#df8020;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/espadapared.jpg');
+  --velo-1:rgba(18,13,8,0.55); --velo-2:rgba(18,13,8,0.82);
 }
 
-/* ---------- TEMA: MTV UNPLUGGED LOS TRES (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: MTV UNPLUGGED LOS TRES ---------- */
 body[data-theme="mtvunpluggedlostres"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#825e17; --accent2:#df9f20;
+  --on-accent:#fff7ed;
+  --ink-accent:#df9f20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/mtvunpluggedlostres.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: FOME (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: FOME ---------- */
 body[data-theme="fome"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1313; --bg2:#1a0c0c;
+  --ink:#f2ede0; --ink-dim:#a69a92;
+  --paper:#eee5e5; --paper-ink:#241414; --paper-dim:#694f4f;
+  --accent:#bf2222; --accent2:#e96767;
+  --on-accent:#fff7ed;
+  --ink-accent:#e96767;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/fome.jpg');
+  --velo-1:rgba(18,8,8,0.55); --velo-2:rgba(18,8,8,0.82);
 }
 
-/* ---------- TEMA: LA SANGRE EN EL CUERPO (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LA SANGRE EN EL CUERPO ---------- */
 body[data-theme="sangrecuerpo"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#a54a1d; --accent2:#e3733b;
+  --on-accent:#fff7ed;
+  --ink-accent:#e3733b;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/sangrecuerpo.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: HÁGALO USTED MISMO (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: HÁGALO USTED MISMO ---------- */
 body[data-theme="hagaloustedmismo"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a2a13; --bg2:#1a1a0c;
+  --ink:#f2ede0; --ink-dim:#a6a392;
+  --paper:#eeeee5; --paper-ink:#242414; --paper-dim:#69694f;
+  --accent:#686812; --accent2:#dfdf20;
+  --on-accent:#fff7ed;
+  --ink-accent:#dfdf20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/hagaloustedmismo.jpg');
+  --velo-1:rgba(18,18,8,0.55); --velo-2:rgba(18,18,8,0.82);
 }
 
-/* ---------- TEMA: COLIUMO (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: COLIUMO ---------- */
 body[data-theme="coliumo"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1f13; --bg2:#1a130c;
+  --ink:#f2ede0; --ink-dim:#a69f92;
+  --paper:#eee9e5; --paper-ink:#241c14; --paper-dim:#695c4f;
+  --accent:#825e17; --accent2:#df9f20;
+  --on-accent:#fff7ed;
+  --ink-accent:#df9f20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/coliumo.jpg');
+  --velo-1:rgba(18,13,8,0.55); --velo-2:rgba(18,13,8,0.82);
 }
 
-/* ---------- TEMA: XCLNT (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: XCLNT ---------- */
 body[data-theme="xclnt"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13242a; --bg2:#0c171a;
+  --ink:#f2ede0; --ink-dim:#9da19b;
+  --paper:#e5ebee; --paper-ink:#142024; --paper-dim:#4f6269;
+  --accent:#186e8b; --accent2:#20afdf;
+  --on-accent:#fff7ed;
+  --ink-accent:#20afdf;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/xclnt.jpg');
+  --velo-1:rgba(8,15,18,0.55); --velo-2:rgba(8,15,18,0.82);
 }
 
 /* =========================== BASE =========================== */

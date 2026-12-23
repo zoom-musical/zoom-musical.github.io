@@ -1238,8 +1238,8 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Dire Straits',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/direstraits.jpg',
+  photoCaption: 'Dire Straits, hacia 1978',
   resena: [
     'El debut de Dire Straits se grabó en los estudios Basing Street, en Londres, entre el 13 de febrero y el 5 de marzo de 1978, con Muff Winwood como productor. La formación era la de un cuarteto: Mark Knopfler en voz y guitarras, David Knopfler en guitarra rítmica, John Illsley en bajo y Pick Withers en batería. Todas las canciones llevan la firma de Mark Knopfler.',
     'El disco salió en el Reino Unido el 9 de junio de 1978 por Vertigo y llegó al quinto lugar de las listas británicas. "Sultans of Swing" fue el sencillo que lo impulsó, con un octavo puesto en el Reino Unido y un cuarto en el Billboard Hot 100 de Estados Unidos. En ese país el álbum alcanzó el segundo lugar y más tarde recibió doble platino en ambos mercados.'
@@ -1372,8 +1372,8 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'Communiqué',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/communique.jpg',
+  photoCaption: 'Dire Straits, hacia 1979',
   resena: [
     'Communiqué se grabó del 28 de noviembre al 12 de diciembre de 1978 en los estudios Compass Point, en las Bahamas, y se mezcló en enero de 1979 en Muscle Shoals Sound, en Alabama. La producción quedó a cargo de Jerry Wexler y Barry Beckett, ambos ligados al sonido de Muscle Shoals, y Beckett aportó además los teclados. La banda seguía siendo el cuarteto original, con Mark y David Knopfler, John Illsley y Pick Withers.',
     'Llegó unos ocho meses después del debut, alcanzó el quinto puesto en el Reino Unido y el undécimo en Estados Unidos, y fue platino en el Reino Unido. "Lady Writer" fue el sencillo de mayor presencia. Es el último disco con David Knopfler y con la formación original.'
@@ -1412,8 +1412,8 @@ const ALBUMS = [
   length: '38 min',
   issue: '',
   navLabel: 'Making Movies',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/makingmovies.jpg',
+  photoCaption: 'Dire Straits en concierto, hacia 1980',
   resena: [
     'Making Movies se grabó entre el 20 de junio y el 25 de agosto de 1980 en el Power Station de Nueva York. Mark Knopfler escogió como productor a Jimmy Iovine, que había trabajado con Patti Smith y Bruce Springsteen, y este ayudó a sumar al teclista Roy Bittan. Durante las sesiones David Knopfler dejó la banda y Mark regrabó sus partes de guitarra.',
     'El disco llegó al cuarto lugar en el Reino Unido y recibió doble platino allí. "Romeo and Juliet" fue sencillo y llegó al octavo puesto británico. "Tunnel of Love" abre el álbum con más de ocho minutos y fue incluida en la película An Officer and a Gentleman, de 1982.'
@@ -1490,8 +1490,9 @@ const ALBUMS = [
   length: '41 min',
   issue: '',
   navLabel: 'Love Over Gold',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/loveovergold.jpg',
+  photoCaption: 'Dire Straits, hacia 1982',
+  photoPos: 'center 30%',
   resena: [
     'Love over Gold se grabó entre el 8 de marzo y el 11 de junio de 1982 en el Power Station de Nueva York. Mark Knopfler lo produjo, con Neil Dorfsman como ingeniero, y el disco tiene solo cinco temas, todos suyos. La formación era Knopfler, Hal Lindes, John Illsley, Alan Clark y Pick Withers, con Mike Mainieri en vibráfono y marimba en dos temas.',
     'Fue número uno en el Reino Unido, Australia, Italia y varios países más, y doble platino británico. "Private Investigations" llegó al segundo puesto en el Reino Unido. Fue el último álbum con Pick Withers, a quien reemplazó Terry Williams.'
@@ -1721,8 +1722,8 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'The Smiths',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/thesmiths.jpg',
+  photoCaption: 'The Smiths, hacia 1984',
   resena: [
     'El álbum debut de The Smiths salió en Rough Trade el 20 de febrero de 1984. Se grabó entre septiembre y noviembre de 1983 en estudios de Manchester, Stockport y Londres, con John Porter como productor junto a la banda. Antes existió una versión producida por Troy Tate que se dejó de lado. Todas las letras son de Morrissey y toda la música de Johnny Marr.',
     'La formación era Morrissey en la voz, Marr en guitarras y armónica, Andy Rourke en el bajo y Mike Joyce en la batería, con Paul Carrack como invitado en piano y órgano en tres temas. Llegó al segundo lugar de la lista británica de álbumes y permaneció 33 semanas, sin alcanzar el primero por detrás de Simple Minds. Las primeras críticas fueron mixtas, y la letra de "Suffer Little Children" generó polémica.'
@@ -1840,8 +1841,8 @@ const ALBUMS = [
   length: '40 min',
   issue: '',
   navLabel: 'Meat Is Murder',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/meatismurder.jpg',
+  photoCaption: 'The Smiths, hacia 1985',
   resena: [
     'Meat Is Murder es el segundo álbum de estudio de The Smiths y salió en Rough Trade el 11 de febrero de 1985. Se registró entre mediados y diciembre de 1984 en Jam Studios (Londres), Ridge Farm (Surrey) y Fallout Shelter (Chiswick). La banda figura como productora, con Stephen Street como ingeniero, y Johnny Marr escribió la mayoría de las maquetas en su departamento de Earl\'s Court.',
     'El disco tomó un rumbo más político, con canciones sobre el vegetarianismo y el castigo corporal. Marr tocó además piano, guitarra slide y efectos de sonido. Fue el único álbum de estudio del grupo que llegó al primer lugar de la lista británica.'
@@ -1880,8 +1881,9 @@ const ALBUMS = [
   length: '55 min',
   issue: '',
   navLabel: 'Brothers in Arms',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/brothersinarms.jpg',
+  photoCaption: 'Dire Straits, hacia 1985',
+  photoPos: 'center 40%',
   resena: [
     'Brothers in Arms se grabó entre noviembre de 1984 y febrero de 1985 en los estudios AIR de Montserrat, con mezclas y sobregrabaciones en el Power Station de Nueva York. Lo produjeron Mark Knopfler y Neil Dorfsman, y fue de los primeros discos hechos con una grabadora digital de 24 pistas de Sony, en formato totalmente digital. Hal Lindes dejó la banda al comienzo de las sesiones, y Omar Hakim tocó batería en lugar de Terry Williams, que igual participó en algunas partes.',
     'Fue el primer álbum en superar el millón de copias en formato CD, pasó 14 semanas no consecutivas en el primer lugar del Reino Unido y ha vendido más de 30 millones de copias. Ganó el Grammy a mejor álbum de ingeniería en 1986 y el Brit Award a mejor álbum británico en 1987. Sting aparece en los coros de "Money for Nothing".'
@@ -1997,8 +1999,9 @@ const ALBUMS = [
   length: '37 min',
   issue: '',
   navLabel: 'The Queen Is Dead',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/queenisdead.jpg',
+  photoCaption: 'The Smiths frente al Salford Lads Club, en Manchester, hacia 1986',
+  photoPos: 'center 70%',
   resena: [
     'The Queen Is Dead es el tercer álbum de estudio de The Smiths y salió en Rough Trade el 16 de junio de 1986. Se grabó entre julio y diciembre de 1985 en RAK (Londres), Jacobs Studios (Farnham) y Drone Studios (Manchester), y la mayor parte se registró en el invierno de 1985 en Jacobs. Lo produjeron Morrissey y Johnny Marr, con Stephen Street como ingeniero y John Porter en "Frankly, Mr. Shankly".',
     'En el disco Marr toca guitarras, sampler y marimba, y Morrissey figura como Ann Coates en los coros de "Bigmouth Strikes Again". Alcanzó el segundo puesto de la lista británica y permaneció 22 semanas. Fue el último álbum de la banda acompañado de gira, y la crítica lo elogió ampliamente y aparece en muchas listas de los mejores discos.'
@@ -2121,8 +2124,9 @@ const ALBUMS = [
   length: '37 min',
   issue: '',
   navLabel: 'Strangeways, Here We Come',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/strangeways.jpg',
+  photoCaption: 'The Smiths, hacia 1987',
+  photoPos: 'center 20%',
   resena: [
     'Strangeways, Here We Come es el cuarto y último álbum de estudio de The Smiths. Se grabó en marzo y abril de 1987 en Wool Hall, en Bath (Somerset), con Johnny Marr, Morrissey y Stephen Street como coproductores. Con él la banda cumplía su contrato con Rough Trade antes de un traslado previsto a EMI.',
     'Además de sus instrumentos habituales, Marr tocó piano, teclados, marimba, armonio y autoarpa, y programó arreglos sintéticos de cuerdas y saxofón. Marr dejó el grupo poco después de las sesiones, de modo que la banda se había disuelto en la práctica antes de la salida del disco. Llegó al segundo lugar de la lista británica.'
@@ -2241,8 +2245,8 @@ const ALBUMS = [
   length: '37 min',
   issue: '',
   navLabel: 'Bleach',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/bleach.jpg',
+  photoCaption: 'Nirvana en vivo, hacia 1989',
   resena: [
     'Bleach es el álbum debut de Nirvana y salió el 15 de junio de 1989 en el sello Sub Pop. Lo produjo Jack Endino en los estudios Reciprocal Recording de Seattle, con sesiones repartidas entre enero y diciembre de 1988 y algunas más a comienzos de 1989. Según Wikipedia, Endino facturó a la banda treinta horas de grabación por 606,17 dólares, y el dinero lo puso Jason Everman.',
     'Las canciones las firma Kurt Cobain, salvo "Love Buzz", versión de Shocking Blue escrita por Robbie van Leeuwen. En la grabación participaron Cobain (voz y guitarra), Krist Novoselic (bajo) y Chad Channing (batería); Everman aparece en los créditos y en la portada como guitarrista, aunque no tocó en el disco, y Dale Crover tocó la batería en tres temas. La edición original dura unos 37 minutos, y la versión británica reemplazó "Love Buzz" por "Big Cheese".'
@@ -2438,8 +2442,9 @@ const ALBUMS = [
   length: '60 min',
   issue: '',
   navLabel: 'On Every Street',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/oneverystreet.jpg',
+  photoCaption: 'Dire Straits en concierto, hacia 1991',
+  photoPos: 'center 35%',
   resena: [
     'On Every Street se grabó entre noviembre de 1990 y mayo de 1991 en los estudios AIR de Londres, y lo produjeron Mark Knopfler y la banda. Es el sexto y último álbum de estudio de Dire Straits, y el sucesor de Brothers in Arms. Entre los invitados están Jeff Porcaro y Manu Katché en la batería, Vince Gill en guitarra y coros y Paul Franklin en pedal steel, y George Martin escribió y dirigió los arreglos de cuerdas de "Ticket to Heaven".',
     'Llegó al primer puesto en el Reino Unido, al 12 en Estados Unidos, y se lanzaron seis sencillos, entre ellos "Calling Elvis", "Heavy Fuel" y "The Bug". La gira de 14 meses que siguió quedó registrada en el álbum en vivo On the Night (1993). "Iron Hand" se refiere a la batalla de Orgreave durante la huelga minera británica de 1984 y 1985. La banda se disolvió en 1995.'
@@ -2479,8 +2484,8 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'Nevermind',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/nevermind.jpg',
+  photoCaption: 'Nirvana en una sesión de fotos bajo el agua, hacia 1991',
   resena: [
     'Nevermind es el segundo álbum de estudio de Nirvana y el primero con Dave Grohl en la batería. Salió el 24 de septiembre de 1991 por DGC Records. Lo produjeron Butch Vig y la banda, se grabó en mayo de 1991 en Sound City Studios (Van Nuys, California), con una sesión previa en Smart Studios (Madison, Wisconsin) en 1990, y Andy Wallace se encargó de la mezcla. Según Wikipedia, el presupuesto fue de 65.000 dólares.',
     'El disco llegó al primer lugar del Billboard 200 en enero de 1992 y ha vendido más de 30 millones de copias en el mundo. Kirk Canning tocó el chelo en "Something in the Way". El tema oculto "Endless, Nameless" aparece como pista 13 después de un largo silencio, aunque las primeras prensas del CD salieron sin él por un error de masterización.'
@@ -2521,8 +2526,8 @@ const ALBUMS = [
   length: '41 min',
   issue: '',
   navLabel: 'Los Tres',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/lostres.jpg',
+  photoCaption: 'Los Tres, hacia 1991',
   resena: [
     'El primer disco de Los Tres salió en septiembre de 1991 por el sello Alerce. Se grabó durante el verano de ese año en los Estudios Filmocentro de Santiago, con Carlos Necochea a cargo de la dirección y la producción, y Jorge Esteban como ingeniero de sonido. La banda era un cuarteto formado por Álvaro Henríquez (voz, guitarra y órgano), Ángel Parra (guitarra), Roberto Lindl (bajo y contrabajo) y Francisco Molina (batería).',
     'El repertorio reúne diez canciones, casi todas escritas por Henríquez, algunas en coautoría con Lindl y una con Parra. La ficha del disco lo ubica entre el rockabilly, el rock alternativo, el jazz rock y el blues rock. La portada usa una pintura de Lado Gudiashvili de 1960, titulada Actrices, y el diseño fue de Bobe y del propio Henríquez.'
@@ -2601,8 +2606,9 @@ const ALBUMS = [
   length: '41 min',
   issue: '',
   navLabel: 'In Utero',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/inutero.jpg',
+  photoCaption: 'Nirvana, hacia 1993',
+  photoPos: 'center 25%',
   resena: [
     'In Utero es el tercer álbum de estudio de Nirvana, publicado por DGC Records el 21 de septiembre de 1993 en CD y cassette en Estados Unidos (el vinilo salió una semana antes). Según Wikipedia, la banda buscaba un sonido más crudo que el de Nevermind y eligió a Steve Albini como productor, que había trabajado con Pixies y The Breeders. Se grabó en unos seis días de febrero de 1993 en Pachyderm Studios, en Cannon Falls, Minnesota.',
     'La discográfica y el management quedaron disconformes con la mezcla, por lo que Scott Litt remezcló los singles "Heart-Shaped Box", "All Apologies" y "Pennyroyal Tea". Kera Schaley tocó el chelo en "All Apologies" y "Dumb". El álbum debutó en el primer lugar en Estados Unidos y el Reino Unido, y tiene seis discos de platino en EE.UU.'
@@ -2642,8 +2648,8 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Se remata el siglo',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/seremataelsiglo.jpg',
+  photoCaption: 'Los Tres, hacia 1993',
   resena: [
     'Se remata el siglo, segundo álbum de Los Tres, salió el 6 de abril de 1993. Según Wikipedia se grabó en febrero de ese año en los Estudios Sonus y en la ex Discotheque OZ, en Santiago, con Mario Breuer como productor e ingeniero de sonido. La formación seguía siendo Álvaro Henríquez, Ángel Parra, Roberto Lindl y Francisco Molina.',
     'El disco tiene diez temas, entre ellos el instrumental «Follaje en el invernadero», y varios llevan la firma compartida de los cuatro integrantes. La ficha lo clasifica como rock chileno y rock alternativo, y menciona influencias del grunge estadounidense. La masterización estuvo a cargo de Henríquez y Joe Blaney, quien volvería a trabajar con la banda en discos posteriores.'
@@ -2721,8 +2727,8 @@ const ALBUMS = [
   length: '54 min',
   issue: '',
   navLabel: 'MTV Unplugged Nirvana',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/mtvunpluggednirvana.jpg',
+  photoCaption: 'Nirvana durante la grabación del MTV Unplugged, 1993',
   resena: [
     'MTV Unplugged in New York es el primer álbum en vivo de Nirvana, publicado el 1 de noviembre de 1994 por DGC Records, unos siete meses después de la muerte de Kurt Cobain. Se grabó el 18 de noviembre de 1993 en Sony Music Studios, en Manhattan, y el programa se emitió por MTV el 16 de diciembre de ese año. Lo produjeron Alex Coletti, Scott Litt y la propia banda.',
     'Además de Cobain, Krist Novoselic y Dave Grohl, tocaron Pat Smear en guitarra y Lori Goldston en chelo; Curt y Cris Kirkwood, de Meat Puppets, participaron en tres temas. El repertorio incluye varias canciones menos conocidas y versiones de Meat Puppets, David Bowie, The Vaselines y Lead Belly. Debutó en el primer lugar del Billboard 200 y ganó el Grammy a mejor interpretación de música alternativa en 1996.'
@@ -2857,8 +2863,8 @@ const ALBUMS = [
   length: '51 min',
   issue: '',
   navLabel: 'La espada & la pared',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/espadapared.jpg',
+  photoCaption: 'Los Tres con las placas de La espada & la pared',
   resena: [
     'La espada & la pared salió el 17 de marzo de 1995. Se grabó en la primavera de 1994 en Studio Master (Santiago) y en los estudios El Pie y La Diosa Salvaje de Buenos Aires, con producción de Mario Breuer y Los Tres, y dirección artística de Leo García. La mezcla se hizo en New River Studio, en Estados Unidos.',
     'Además del cuarteto formado por Álvaro Henríquez, Ángel Parra, Roberto Lindl y Francisco Molina, participaron Antonio Restucci (mandolina), Cuti Aste (acordeón) y Buddy Richard, que canta en «Tu cariño se me va», un tema de su autoría. El disco incluye también una versión de «All Tomorrow\'s Parties», de Lou Reed. La ficha lo asocia con el rock and roll, el rockabilly, el pop rock y el blues rock.'
@@ -2942,8 +2948,8 @@ const ALBUMS = [
   length: '63 min',
   issue: '',
   navLabel: 'MTV Unplugged Los Tres',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/mtvunpluggedlostres.jpg',
+  photoCaption: 'Los Tres durante la grabación del MTV Unplugged, 1995',
   resena: [
     'Los Tres MTV Unplugged se grabó el 14 de septiembre de 1995 en los Post Edge Studios de Miami y se publicó el 15 de abril de 1996. La producción quedó en manos de la propia banda, y la mezcla la hicieron Los Tres junto a Joe Blaney. Los músicos fueron Álvaro Henríquez (guitarra acústica y voz), Ángel Parra (guitarra acústica y coros), Roberto Lindl (contrabajo y bajo acústico) y Francisco Molina (batería).',
     'El repertorio reúne quince temas, entre ellos «Traje desastre», «El arrepentido», «La vida que yo he pasado» y «Quién es la que viene allí». Colaboraron Cuti Aste (cítara y acordeón) y Antonio Restucci (mandolina). La ficha lo describe como una mezcla de folk rock, rockabilly, folclor latinoamericano, blues y pop rock.'
@@ -2986,8 +2992,8 @@ const ALBUMS = [
   length: '51 min',
   issue: '',
   navLabel: 'Fome',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/fome.jpg',
+  photoCaption: 'Los Tres, hacia 1997',
   resena: [
     'Fome es el cuarto álbum de estudio de Los Tres y salió el 25 de junio de 1997 por Columbia y Sony Music Chile. Se grabó ese año en Bearsville Studios, en Woodstock (Nueva York), con producción de la banda y de Joe Blaney, que ya había trabajado en el MTV Unplugged. Antes de entrar al estudio, el grupo grabó maquetas durante un retiro en el Cajón del Maipo.',
     'El disco tiene quince pistas. Los sencillos fueron «Bolsa de mareo», «Olor a gas» y «La torre de Babel», y en 1998 se sumó «Silencio». La portada reproduce un aviso de los años sesenta de la enciclopedia Monitor, de Salvat, y el título es un chilenismo que significa aburrido o soso. En 2008 la revista Rolling Stone Chile lo ubicó en el puesto 29 entre los mejores discos chilenos.'
@@ -3069,8 +3075,9 @@ const ALBUMS = [
   length: '44 min',
   issue: '',
   navLabel: 'La sangre en el cuerpo',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/sangrecuerpo.jpg',
+  photoCaption: 'Los Tres en un bar, hacia 1999',
+  photoPos: 'center 45%',
   resena: [
     'La sangre en el cuerpo salió el 17 de agosto de 1999 por Sony Music Chile. Se grabó entre junio y julio de ese año en Joe Music Studio y Big House Studio, en Nueva York, con técnicas de grabación analógica. Los productores fueron Joe Blaney, Álvaro Henríquez y Roberto Lindl, con Carmen Romero como productora ejecutiva.',
     'El disco tiene doce canciones, casi todas de Henríquez, con aportes de Lindl y Ángel Parra. Entre los invitados figuran Roberto Márquez, de Illapu (quena, quenacho, tiple y coros), y Julieta Venegas, que toca piano eléctrico en «No me gusta el sol». La ficha lo clasifica como rock alternativo.'
@@ -3230,8 +3237,8 @@ const ALBUMS = [
   length: '37 min',
   issue: '',
   navLabel: 'Hágalo usted mismo',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/hagaloustedmismo.jpg',
+  photoCaption: 'Los Tres en concierto, hacia 2006',
   resena: [
     'Hágalo usted mismo es el sexto álbum de estudio de Los Tres y salió el 3 de julio de 2006. Se grabó ese año en Bearsville Studios, en Woodstock (Nueva York), con producción de la banda, Joe Blaney y Emmanuel del Real. Aquí la formación aparece como trío, con Álvaro Henríquez, Ángel Parra y Roberto Lindl.',
     'Participaron varios músicos invitados, entre ellos Emmanuel del Real, Kenny White, Joselo Osses, Eyvind Kang, Jane Scarpantoni, Steve Jordan y Manuel Basualto. El disco tiene diez canciones, con «Camino» como primer sencillo, «Cerrar y abrir» como segundo y el tema que da título al álbum como tercero. La ficha lo ubica en el rock, el pop rock y el rockabilly.'
@@ -3309,8 +3316,8 @@ const ALBUMS = [
   length: '50 min',
   issue: '',
   navLabel: 'Coliumo',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/coliumo.jpg',
+  photoCaption: 'Los Tres, hacia 2010',
   resena: [
     'Coliumo salió el 22 de octubre de 2010. Se grabó en julio de ese año en Dreamland, en Woodstock (Nueva York), con producción de Joe Blaney y Los Tres, se mezcló en los Estudios Fluxivity de Williamsburg y se masterizó en Sterling Sound. El título rinde homenaje a la localidad de Coliumo, dañada por el terremoto y tsunami de 2010.',
     'El disco tiene dieciséis pistas, entre ellas dos instrumentales: «Coliumo» y «Marta». La formación fue Álvaro Henríquez, Roberto Lindl, Ángel Parra y Manuel Basualto en batería. Jerry Marotta tocó batería y percusión en algunos temas, y Tommy Mandel teclados en «Shusha». La ficha lo ubica en el rock chileno, el pop rock y la cueca.'
@@ -3454,8 +3461,8 @@ const ALBUMS = [
   length: '39 min',
   issue: '',
   navLabel: 'XCLNT',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/xclnt.jpg',
+  photoCaption: 'Los Tres, hacia 2026',
   resena: [
     'XCLNT salió el 10 de abril de 2026 por Universal Music Chile y es el octavo álbum de estudio de Los Tres. La prensa lo presentó como el primero con la formación original (Álvaro Henríquez, Ángel Parra, Roberto Lindl y Francisco Molina) en más de dos décadas. Se grabó en el estudio 2 de Abbey Road, en Londres, entre el 16 y el 22 de julio de 2025.',
     'La producción fue de Álvaro Henríquez, con Ellie Mc Ready como productora ejecutiva, y Diego Bustamante Ovalle estuvo a cargo de la ingeniería de grabación y la mezcla. Los sencillos fueron «Cantar y amar», «Como llegaste te vas» e «INRI», este último estrenado en mayo de 2026 con un videoclip animado por Punkrobot.'

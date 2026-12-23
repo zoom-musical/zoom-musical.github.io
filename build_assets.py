@@ -136,6 +136,30 @@ PRIS2 = carpeta('Los Prisioneros/Pateando')
 PRIS3 = carpeta('Los Prisioneros/La Cultura')
 PRIS4 = carpeta('Los Prisioneros/Corazones')
 
+F_DIRESTRAITS = carpeta('Dire Straits/1-')
+F_COMMUNIQUE = carpeta('Dire Straits/2-')
+F_MAKINGMOVIES = carpeta('Dire Straits/3-')
+F_LOVEOVERGOLD = carpeta('Dire Straits/4-')
+F_BROTHERSINARMS = carpeta('Dire Straits/5-')
+F_ONEVERYSTREET = carpeta('Dire Straits/6-')
+F_THESMITHS = carpeta('The Smiths/1-')
+F_MEATISMURDER = carpeta('The Smiths/2-')
+F_QUEENISDEAD = carpeta('The Smiths/3-')
+F_STRANGEWAYS = carpeta('The Smiths/4-')
+F_BLEACH = carpeta('Nirvana/1-')
+F_NEVERMIND = carpeta('Nirvana/2-')
+F_INUTERO = carpeta('Nirvana/3-')
+F_MTVUNPLUGGEDNIRVANA = carpeta('Nirvana/4-')
+F_LOSTRES = carpeta('Los Tres/1-')
+F_SEREMATAELSIGLO = carpeta('Los Tres/2-')
+F_ESPADAPARED = carpeta('Los Tres/3-')
+F_MTVUNPLUGGEDLOSTRES = carpeta('Los Tres/4-')
+F_FOME = carpeta('Los Tres/5-')
+F_SANGRECUERPO = carpeta('Los Tres/6-')
+F_HAGALOUSTEDMISMO = carpeta('Los Tres/7-')
+F_COLIUMO = carpeta('Los Tres/8-')
+F_XCLNT = carpeta('Los Tres/9-')
+
 # album -> de donde sale cada imagen (rutas relativas a esta carpeta)
 ALBUMES = {
     'revolver': {
@@ -394,6 +418,122 @@ ALBUMES = {
         'cover': carpeta('The Beatles/Rubber Soul') + '/rubber soul portada.jpeg',
         'fondo': carpeta('The Beatles/Rubber Soul') + '/exec-2d41f42d-eb7c-44e3-93e1-7ccc026a55e5.png',
         'foto': carpeta('The Beatles/Rubber Soul') + '/rubber soul foto 1.jpg',
+    },
+
+    # --- Dire Straits, The Smiths, Nirvana, Los Tres ---
+    'direstraits': {
+        'cover': F_DIRESTRAITS + '/dire straits portada.jpg',
+        'fondo': F_DIRESTRAITS + '/exec-bfe73557-ecff-49f8-ae2f-1b362b952d92.png',
+        'foto': F_DIRESTRAITS + '/dire straits foto.webp',
+    },
+    'communique': {
+        'cover': F_COMMUNIQUE + '/communique portada.jpeg',
+        'fondo': F_COMMUNIQUE + '/exec-b42d4e10-8aef-4060-a2e4-2760f3a9389b.png',
+        'foto': F_COMMUNIQUE + '/communique foto.jpg',
+    },
+    'makingmovies': {
+        'cover': F_MAKINGMOVIES + '/making movies.png',
+        'fondo': F_MAKINGMOVIES + '/exec-c39393d0-93cc-4104-8174-2c3f55264008.png',
+        'foto': F_MAKINGMOVIES + '/making movies foto.jpg',
+    },
+    'loveovergold': {
+        'cover': F_LOVEOVERGOLD + '/love over gold portada.jpeg',
+        'fondo': F_LOVEOVERGOLD + '/exec-ad3f3c7c-0eb2-436b-9983-b56a48559f72.png',
+        'foto': F_LOVEOVERGOLD + '/love over gold foto 2.jpeg',
+    },
+    'brothersinarms': {
+        'cover': F_BROTHERSINARMS + '/brothers in arms portada.jpeg',
+        'fondo': F_BROTHERSINARMS + '/exec-4daa5651-2caa-47f1-9a02-1bc0f07316ce.png',
+        'foto': F_BROTHERSINARMS + '/brothers in arms foto.jpg',
+    },
+    'oneverystreet': {
+        'cover': F_ONEVERYSTREET + '/on every street portada.jpeg',
+        'fondo': F_ONEVERYSTREET + '/exec-1c596055-e930-44b9-812f-cf537fb77e2c.png',
+        'foto': F_ONEVERYSTREET + '/on every street foto.jpg',
+    },
+    'thesmiths': {
+        'cover': F_THESMITHS + '/the smiths portada.jpeg',
+        'fondo': F_THESMITHS + '/exec-bb73997c-402e-45dd-b4d5-6ad13dd98c06.png',
+        'foto': F_THESMITHS + '/the smiths foto.jpg',
+    },
+    'meatismurder': {
+        'cover': F_MEATISMURDER + '/meat is murder portada.jpeg',
+        'fondo': F_MEATISMURDER + '/exec-9a9889e8-a05a-4145-b940-4c5f8c143624.png',
+        'foto': F_MEATISMURDER + '/meat is murder foto.jpg',
+    },
+    'queenisdead': {
+        'cover': F_QUEENISDEAD + '/the queen is dead portada.jpeg',
+        'fondo': F_QUEENISDEAD + '/exec-938c3474-0840-4c5c-9f44-d161a9238054.png',
+        'foto': F_QUEENISDEAD + '/the queen is dead foto.jpg',
+    },
+    'strangeways': {
+        'cover': F_STRANGEWAYS + '/strangeways here we come portada.jpeg',
+        'fondo': F_STRANGEWAYS + '/exec-325be141-fe96-4ffe-a476-072c3c3be1a1.png',
+        'foto': F_STRANGEWAYS + '/strangeways here we come foto.jpeg',
+    },
+    'bleach': {
+        'cover': F_BLEACH + '/bleach portada.jpeg',
+        'fondo': F_BLEACH + '/exec-07975b17-8d1c-45cd-af97-82fbff4fa0cb.png',
+        'foto': F_BLEACH + '/bleach foto.webp',
+    },
+    'nevermind': {
+        'cover': F_NEVERMIND + '/nevermind portada.jpg',
+        'fondo': F_NEVERMIND + '/exec-ea74fde0-a0f1-4a3e-b892-92694e5cece5.png',
+        'foto': F_NEVERMIND + '/nevermind foto.avif',
+    },
+    'inutero': {
+        'cover': F_INUTERO + '/in utero portada.jpeg',
+        'fondo': F_INUTERO + '/exec-bc911af3-f062-4229-a735-1eb2e0fc88e6.png',
+        'foto': F_INUTERO + '/in utero foto.avif',
+    },
+    'mtvunpluggednirvana': {
+        'cover': F_MTVUNPLUGGEDNIRVANA + '/nirvana mtv unplugged.jpeg',
+        'fondo': F_MTVUNPLUGGEDNIRVANA + '/exec-a166921e-6548-4484-9acb-7f89712c6138.png',
+        'foto': F_MTVUNPLUGGEDNIRVANA + '/nirvana mtv unplugged foto.jpg',
+    },
+    'lostres': {
+        'cover': F_LOSTRES + '/los tres debut portada.jpeg',
+        'fondo': F_LOSTRES + '/exec-c8448520-69f1-483c-b363-13ada15d7c42.png',
+        'foto': F_LOSTRES + '/los tres debut foto.webp',
+    },
+    'seremataelsiglo': {
+        'cover': F_SEREMATAELSIGLO + '/se remata el siglo portada.jpeg',
+        'fondo': F_SEREMATAELSIGLO + '/exec-118f5976-3ca2-49a9-b042-a3c94a22e70e.png',
+        'foto': F_SEREMATAELSIGLO + '/se remata el siglo foto.webp',
+    },
+    'espadapared': {
+        'fondo': F_ESPADAPARED + '/exec-140b13d0-708c-44bc-bdc4-a63516bde285.png',
+        'foto': F_ESPADAPARED + '/la espada y la pared foto.jpeg',
+    },
+    'mtvunpluggedlostres': {
+        'cover': F_MTVUNPLUGGEDLOSTRES + '/los tres unplugged portada.jpeg',
+        'fondo': F_MTVUNPLUGGEDLOSTRES + '/exec-214b71ea-3068-4df5-8407-9c017699033f.png',
+        'foto': F_MTVUNPLUGGEDLOSTRES + '/los tres unplugged foto.webp',
+    },
+    'fome': {
+        'cover': F_FOME + '/fome portada.webp',
+        'fondo': F_FOME + '/exec-4bf83534-3fe6-4c61-a800-7523afd0286f.png',
+        'foto': F_FOME + '/fome foto.jpeg',
+    },
+    'sangrecuerpo': {
+        'cover': F_SANGRECUERPO + '/la sangre en el cuerpo portada.jpeg',
+        'fondo': F_SANGRECUERPO + '/exec-135033b6-5df8-4f88-af97-bb64cb99624b.png',
+        'foto': F_SANGRECUERPO + '/la sangre en el cuerpo foto.avif',
+    },
+    'hagaloustedmismo': {
+        'cover': F_HAGALOUSTEDMISMO + '/hagalo usted mismo portada.jpeg',
+        'fondo': F_HAGALOUSTEDMISMO + '/exec-fdd5ce98-05a2-415e-9040-93839b111506.png',
+        'foto': F_HAGALOUSTEDMISMO + '/hagalo usted mismo foto.jpg',
+    },
+    'coliumo': {
+        'cover': F_COLIUMO + '/coliumo portada.jpeg',
+        'fondo': F_COLIUMO + '/exec-bea4debd-98d5-455a-940b-35aaa1414488.png',
+        'foto': F_COLIUMO + '/coliumo foto.jpg',
+    },
+    'xclnt': {
+        'cover': F_XCLNT + '/xclnt portada.jpeg',
+        'fondo': F_XCLNT + '/exec-cd6179f4-042c-4c0e-879d-e775deed9b09.png',
+        'foto': F_XCLNT + '/xclnt foto.jpg',
     },
 
     # --- MAQUETAS: las agrega maqueta.py, solo con la portada ---
