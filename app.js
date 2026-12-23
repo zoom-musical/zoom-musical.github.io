@@ -14,13 +14,21 @@ const byId = (id) => ALBUMS.find(a => a.id === id);
 /* Version de las imagenes. Subir este numero cuando se reemplace una
    portada o una foto, si no el navegador sigue mostrando la vieja.
    En el archivo portable las rutas son data: y no se les agrega nada. */
-const ASSET_V = 26;
+const ASSET_V = 27;
 const conVersion = (ruta) =>
   ruta.startsWith('data:') ? ruta : ruta + '?v=' + ASSET_V;
 
 /* portada: una sola fuente de verdad para home y ficha */
 const coverHTML = (a) =>
   `<img src="${conVersion(a.cover)}" alt="Portada de ${a.title}, de ${a.artist}">`;
+/* discos sin portada todavia (maquetas): imagen de reemplazo en vez de icono roto */
+document.addEventListener('error', (e) => {
+  const i = e.target;
+  if (i && i.tagName === 'IMG' && /assets\/covers\//.test(i.getAttribute('src') || '')
+      && !/pendiente\.svg/.test(i.getAttribute('src'))) {
+    i.src = 'assets/covers/pendiente.svg';
+  }
+}, true);
 let current = null;              // id del album abierto (null = home)
 let enRanking = false;           // true mientras se ve la seccion Ranking
 const SWITCH_MS = 300;           // debe calzar con el fade de styles.css

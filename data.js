@@ -462,7 +462,6 @@ const ALBUMS = [
   length: '44 min',
   issue: '',
   navLabel: 'The Doors',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -505,7 +504,6 @@ const ALBUMS = [
   length: '35 min',
   issue: '',
   navLabel: 'Strange Days',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -646,7 +644,6 @@ const ALBUMS = [
   length: '33 min',
   issue: '',
   navLabel: 'Waiting for the Sun',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -849,7 +846,6 @@ const ALBUMS = [
   length: '34 min',
   issue: '',
   navLabel: 'The Soft Parade',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1008,7 +1004,6 @@ const ALBUMS = [
   length: '37 min',
   issue: '',
   navLabel: 'Morrison Hotel',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1123,7 +1118,6 @@ const ALBUMS = [
   length: '48 min',
   issue: '',
   navLabel: 'L.A. Woman',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1532,7 +1526,6 @@ const ALBUMS = [
   length: '38 min',
   issue: '',
   navLabel: 'Outlandos d’Amour',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1709,7 +1702,6 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Off the Wall',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1751,7 +1743,6 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Reggatta de Blanc',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1832,7 +1823,6 @@ const ALBUMS = [
   length: '38 min',
   issue: '',
   navLabel: 'Zenyatta Mondatta',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1875,7 +1865,6 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'Boy',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1918,7 +1907,6 @@ const ALBUMS = [
   length: '39 min',
   issue: '',
   navLabel: 'Wadu-Wadu',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -1963,7 +1951,6 @@ const ALBUMS = [
   length: '41 min',
   issue: '',
   navLabel: 'Ghost in the Machine',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2006,7 +1993,6 @@ const ALBUMS = [
   length: '41 min',
   issue: '',
   navLabel: 'October',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2049,7 +2035,6 @@ const ALBUMS = [
   length: '48 min',
   issue: '',
   navLabel: 'Face Value',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2207,7 +2192,6 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Thriller',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2248,7 +2232,6 @@ const ALBUMS = [
   length: '39 min',
   issue: '',
   navLabel: 'Recrudece',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2291,7 +2274,6 @@ const ALBUMS = [
   length: '45 min',
   issue: '',
   navLabel: 'Hello, I Must Be Going!',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2413,7 +2395,6 @@ const ALBUMS = [
   length: '51 min',
   issue: '',
   navLabel: 'Kill ’Em All',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2455,7 +2436,6 @@ const ALBUMS = [
   length: '38 min',
   issue: '',
   navLabel: 'Agujero interior',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2496,7 +2476,6 @@ const ALBUMS = [
   length: '45 min',
   issue: '',
   navLabel: 'Corpiños en la madrugada',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2538,7 +2517,6 @@ const ALBUMS = [
   length: '40 min',
   issue: '',
   navLabel: 'Synchronicity',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2580,7 +2558,6 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'War',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2622,7 +2599,6 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'The Hurting',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2822,7 +2798,6 @@ const ALBUMS = [
   length: '47 min',
   issue: '',
   navLabel: 'Ride the Lightning',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2862,7 +2837,6 @@ const ALBUMS = [
   length: '32 min',
   issue: '',
   navLabel: 'Relax',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2901,7 +2875,6 @@ const ALBUMS = [
   length: '34 min',
   issue: '',
   navLabel: 'GIT',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -2940,7 +2913,6 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'The Unforgettable Fire',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3102,7 +3074,6 @@ const ALBUMS = [
   length: '34 min',
   issue: '',
   navLabel: 'Locura',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3140,7 +3111,6 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'El álbum negro',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3178,7 +3148,6 @@ const ALBUMS = [
   length: '38 min',
   issue: '',
   navLabel: 'Divididos por la felicidad',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3218,7 +3187,6 @@ const ALBUMS = [
   length: '46 min',
   issue: '',
   navLabel: 'No Jacket Required',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3260,7 +3228,6 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Songs from the Big Chair',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3417,7 +3384,6 @@ const ALBUMS = [
   length: '55 min',
   issue: '',
   navLabel: 'Master of Puppets',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3457,7 +3423,6 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'GIT 3',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3495,7 +3460,6 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'Llegando los monos',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3704,7 +3668,6 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'Bad',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3746,7 +3709,6 @@ const ALBUMS = [
   length: '45 min',
   issue: '',
   navLabel: 'Superficies de placer',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3787,7 +3749,6 @@ const ALBUMS = [
   length: '39 min',
   issue: '',
   navLabel: 'After Chabón',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3829,7 +3790,6 @@ const ALBUMS = [
   length: '50 min',
   issue: '',
   navLabel: 'The Joshua Tree',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3912,7 +3872,6 @@ const ALBUMS = [
   length: '65 min',
   issue: '',
   navLabel: '...And Justice for All',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3957,7 +3916,6 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Primera sangre',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -3995,7 +3953,6 @@ const ALBUMS = [
   length: '72 min',
   issue: '',
   navLabel: 'Rattle and Hum',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4121,7 +4078,6 @@ const ALBUMS = [
   length: '60 min',
   issue: '',
   navLabel: '...But Seriously',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4163,7 +4119,6 @@ const ALBUMS = [
   length: '50 min',
   issue: '',
   navLabel: 'The Seeds of Love',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4320,7 +4275,6 @@ const ALBUMS = [
   length: '54 min',
   issue: '',
   navLabel: 'Facelift',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4485,7 +4439,6 @@ const ALBUMS = [
   length: '63 min',
   issue: '',
   navLabel: 'Metallica',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4527,7 +4480,6 @@ const ALBUMS = [
   length: '77 min',
   issue: '',
   navLabel: 'Dangerous',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4571,7 +4523,6 @@ const ALBUMS = [
   length: '55 min',
   issue: '',
   navLabel: 'Achtung Baby',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4654,7 +4605,6 @@ const ALBUMS = [
   length: '58 min',
   issue: '',
   navLabel: 'Dirt',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4697,7 +4647,6 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Distorsión',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4738,7 +4687,6 @@ const ALBUMS = [
   length: '51 min',
   issue: '',
   navLabel: 'Colores santos',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4860,7 +4808,6 @@ const ALBUMS = [
   length: '54 min',
   issue: '',
   navLabel: 'Amor amarillo',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4901,7 +4848,6 @@ const ALBUMS = [
   length: '51 min',
   issue: '',
   navLabel: 'Zooropa',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4941,7 +4887,6 @@ const ALBUMS = [
   length: '67 min',
   issue: '',
   navLabel: 'Both Sides',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -4982,7 +4927,6 @@ const ALBUMS = [
   length: '47 min',
   issue: '',
   navLabel: 'Elemental',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5158,7 +5102,6 @@ const ALBUMS = [
   length: '31 min',
   issue: '',
   navLabel: 'Jar of Flies',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5195,7 +5138,6 @@ const ALBUMS = [
   length: '52 min',
   issue: '',
   navLabel: 'Definitely Maybe',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5364,7 +5306,6 @@ const ALBUMS = [
   length: '65 min',
   issue: '',
   navLabel: 'Alice in Chains',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5406,7 +5347,6 @@ const ALBUMS = [
   length: '50 min',
   issue: '',
   navLabel: '(What’s the Story) Morning Glory?',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5448,7 +5388,6 @@ const ALBUMS = [
   length: '50 min',
   issue: '',
   navLabel: 'Raoul and the Kings of Spain',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5577,7 +5516,6 @@ const ALBUMS = [
   length: '71 min',
   issue: '',
   navLabel: 'MTV Unplugged Alice in Chains',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5620,7 +5558,6 @@ const ALBUMS = [
   length: '61 min',
   issue: '',
   navLabel: 'Dance into the Light',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5707,7 +5644,6 @@ const ALBUMS = [
   length: '72 min',
   issue: '',
   navLabel: 'Be Here Now',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5749,7 +5685,6 @@ const ALBUMS = [
   length: '60 min',
   issue: '',
   navLabel: 'Pop',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5791,7 +5726,6 @@ const ALBUMS = [
   length: '137 min',
   issue: '',
   navLabel: 'Garage Inc.',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5892,7 +5826,6 @@ const ALBUMS = [
   length: '69 min',
   issue: '',
   navLabel: 'Bocanada',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5937,7 +5870,6 @@ const ALBUMS = [
   length: '48 min',
   issue: '',
   navLabel: 'Standing on the Shoulder of Giants',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -5977,7 +5909,6 @@ const ALBUMS = [
   length: '49 min',
   issue: '',
   navLabel: 'All That You Can’t Leave Behind',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6018,7 +5949,6 @@ const ALBUMS = [
   length: '77 min',
   issue: '',
   navLabel: 'Invincible',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6064,7 +5994,6 @@ const ALBUMS = [
   length: '77 min',
   issue: '',
   navLabel: 'Heathen Chemistry',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6106,7 +6035,6 @@ const ALBUMS = [
   length: '71 min',
   issue: '',
   navLabel: 'Siempre es hoy',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6153,7 +6081,6 @@ const ALBUMS = [
   length: '57 min',
   issue: '',
   navLabel: 'Testify',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6233,7 +6160,6 @@ const ALBUMS = [
   length: '49 min',
   issue: '',
   navLabel: 'How to Dismantle an Atomic Bomb',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6274,7 +6200,6 @@ const ALBUMS = [
   length: '55 min',
   issue: '',
   navLabel: 'Everybody Loves a Happy Ending',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6316,7 +6241,6 @@ const ALBUMS = [
   length: '43 min',
   issue: '',
   navLabel: 'Don’t Believe the Truth',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6396,7 +6320,6 @@ const ALBUMS = [
   length: '56 min',
   issue: '',
   navLabel: 'Ahí vamos',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6439,7 +6362,6 @@ const ALBUMS = [
   length: '46 min',
   issue: '',
   navLabel: 'Dig Out Your Soul',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6480,7 +6402,6 @@ const ALBUMS = [
   length: '56 min',
   issue: '',
   navLabel: 'Fuerza natural',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6524,7 +6445,6 @@ const ALBUMS = [
   length: '54 min',
   issue: '',
   navLabel: 'No Line on the Horizon',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6610,7 +6530,6 @@ const ALBUMS = [
   length: '57 min',
   issue: '',
   navLabel: 'Going Back',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6677,7 +6596,6 @@ const ALBUMS = [
   length: '34 min',
   issue: '',
   navLabel: 'Xscape',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6715,7 +6633,6 @@ const ALBUMS = [
   length: '48 min',
   issue: '',
   navLabel: 'Songs of Innocence',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
@@ -6756,7 +6673,6 @@ const ALBUMS = [
   length: '51 min',
   issue: '',
   navLabel: 'Songs of Experience',
-  oculto: true,
   photo: '',
   photoCaption: '',
   resena: [
