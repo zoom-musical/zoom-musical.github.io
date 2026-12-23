@@ -244,129 +244,59 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## Yendo de la cama al living (Charly García, 1982)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto "Charly García, hacia AAAA": el ano es el del disco, sin verificar
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: Duracion de ficha 34:34. Lados no indicados en la fuente.
 
 ## Clics modernos (Charly García, 1983)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto sin verificar: "En el estudio, hacia 1983" (se ve un estudio, no se identifica a las personas)
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: Duracion: ficha 33:04, suma de temas 34:24. Discografica: texto dice SG Discos, ficha Ariola. Lados no indicados.
 
 ## Piano bar (Charly García, 1984)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto sin verificar: no se sabe quienes salen en la foto; el pie es generico
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: Edicion original 35:02; la reedicion de 2004 agrega una cancion extra (excluida). Lados no indicados.
 
 ## Parte de la religión (Charly García, 1987)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto "Charly García, hacia AAAA": el ano es el del disco, sin verificar
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: FECHA: la ficha dice 10 de agosto de 1987, pero una referencia de Discogs en la misma pagina esta fechada el 28 de mayo de 1987. Lados no indicados.
 
 ## Cómo conseguir chicas (Charly García, 1989)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto "Charly García, hacia AAAA": el ano es el del disco, sin verificar
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: La pagina de Wikipedia tiene aviso de falta de referencias. Generos reducidos a 4. Lados no indicados.
 
 ## Filosofía barata y zapatos de goma (Charly García, 1990)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto "Charly García, hacia AAAA": el ano es el del disco, sin verificar
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: Lados no indicados.
 
 ## La hija de la lágrima (Charly García, 1994)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto "Charly García, hacia AAAA": el ano es el del disco, sin verificar
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: Ficha 68:54, suma de la tabla 68:31. Hay dos temas llamados Atlantis (el segundo es version extendida). Lados no indicados.
 
 ## Say No More (Charly García, 1996)
 
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
+- Pie de foto "Charly García, hacia AAAA": el ano es el del disco, sin verificar
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
 - Nota de fuentes: Fuente principal en ingles. AllMusic da 25 de marzo de 1997 (probablemente otra edicion). Duracion 55:33. Lados no indicados.
-
-## El aguante (Charly García, 1998)
-
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
-- Edicion de la revista (no aplica, sin revista)
-- Datos tomados de internet (ver notas)
-- Nota de fuentes: Ficha 48:40, suma de temas 48:43. Lados no indicados.
-
-## Influencia (Charly García, 2002)
-
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
-- Edicion de la revista (no aplica, sin revista)
-- Datos tomados de internet (ver notas)
-- Nota de fuentes: FECHA EXACTA NO VERIFICADA: Wikipedia solo da el año 2002; otras fuentes sugieren mayo o 2 de julio de 2002. Se deja vacia. La duracion 43:11 incluye remix y version acustica. Lados no indicados.
-
-## Rock and Roll YO (Charly García, 2003)
-
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
-- Edicion de la revista (no aplica, sin revista)
-- Datos tomados de internet (ver notas)
-- Nota de fuentes: Lista suma 38:41, ficha dice 38:38. No se indica estudio de grabacion. Lados no indicados.
-
-## Kill Gil (Charly García, 2010)
-
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
-- Edicion de la revista (no aplica, sin revista)
-- Datos tomados de internet (ver notas)
-- Nota de fuentes: Tracklist = version CD 2010 (11 temas). La primera tirada CD+DVD tiene otro orden. Fecha de grabacion inconsistente en la pagina. Discografica confusa. Lados no indicados.
-
-## Random (Charly García, 2017)
-
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
-- Edicion de la revista (no aplica, sin revista)
-- Datos tomados de internet (ver notas)
-- Nota de fuentes: Certificacion inconsistente en la pagina (no usada). Lados no indicados.
-
-## La lógica del escorpión (Charly García, 2024)
-
-- Portada
-- Fondo (foto de fondo)
-- Foto del recuadro de la resena y su pie
-- Edicion de la revista (no aplica, sin revista)
-- Datos tomados de internet (ver notas)
-- Nota de fuentes: La pagina tiene aviso de que necesita wikificacion. No indica estudio ni fechas de grabacion. Lados no indicados.
 
 ## Los Tres (Los Tres, 1991)
 
@@ -419,3 +349,12 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Datos tomados de internet (ver notas)
 - Pie de foto: el anio ("hacia AAAA") es el del disco, no se pudo verificar cuando se tomo la foto
 - Nota de fuentes: Verificado en Wikipedia, 24horas, The Clinic y Emol. Genero vacio porque la ficha no trae campo de genero. Duracion 39:06.
+
+## Hello! MTV Unplugged (Charly García, 1995)
+
+- Fecha exacta de lanzamiento (Wikipedia en espanol no la trae; fuentes secundarias dicen agosto de 1995, sin verificar)
+- Wikipedia en ingles: no se encontro pagina, no se pudo contrastar
+- Pie de foto sin verificar: no se sabe quienes salen en la foto ni su fecha; el pie es generico
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de es.wikipedia: grabacion 4 de mayo de 1995 en Miami, duracion 61:54, disco de oro en Argentina
+

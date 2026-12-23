@@ -1527,8 +1527,8 @@ const ALBUMS = [
   length: '35 min',
   issue: '',
   navLabel: 'Yendo de la cama al living',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/yendocama.jpg',
+  photoCaption: 'Charly García, hacia 1982',
   resena: [
     'Es el primer disco de Charly García como solista. Lo grabó en agosto de 1982 en los estudios ION y Panda, con producción suya, y se publicó en octubre de ese año, en el último tramo de la dictadura argentina y poco después de la Guerra de Malvinas.',
     'Reunió a varios músicos conocidos: Luis Alberto Spinetta y Pedro Aznar tocan en el disco, y cantan junto a Charly en «Peluca telefónica». Nito Mestre aparece en «Superhéroes» y León Gieco en «Yo no quiero volverme tan loco», acreditado con otro nombre por una restricción contractual. Llegó al primer lugar de ventas en Argentina, Chile y Uruguay en 1982.'
@@ -1606,8 +1606,8 @@ const ALBUMS = [
   length: '33 min',
   issue: '',
   navLabel: 'Clics modernos',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/clicsmodernos.jpg',
+  photoCaption: 'En el estudio, hacia 1983',
   resena: [
     'Charly García grabó y mezcló este segundo disco solista en 1983 en los estudios Electric Lady de Nueva York, junto al ingeniero Joe Blaney, con quien lo produjo. Salió en noviembre de ese año, en los últimos meses de la dictadura cívico-militar argentina.',
     'Participaron Pedro Aznar (bajo fretless y voces), Larry Carlton (guitarra eléctrica en tres temas) y Casey Scheuerell (batería). En los teclados y la programación se usaron equipos como Roland Jupiter-6, caja de ritmos TR-808 y sampleador Emulator I. Rolling Stone lo ubicó en el puesto 2 de los 100 mejores discos del rock argentino (2013).'
@@ -1763,8 +1763,8 @@ const ALBUMS = [
   length: '35 min',
   issue: '',
   navLabel: 'Piano bar',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/pianobar.jpg',
+  photoCaption: 'Imagen de la época de Piano Bar, 1984',
   resena: [
     'Es el tercer disco solista de Charly García. Se grabó en los estudios ION de Buenos Aires, casi en vivo y con poca sobregrabación, y se mezcló ese año en Electric Lady Studios de Nueva York. Lo produjo con Joe Blaney.',
     'La banda fue Fito Páez (teclados), Pablo Guyot (guitarras), Alfredo Toth (bajo) y Willy Iturri (batería). En «Rap del exilio» suman Daniel Melingo en saxofón y Fabiana Cantilo en coros, y «Total interferencia» está escrita junto a Spinetta. Fue número uno en ventas en Argentina con certificación de oro.'
@@ -2166,8 +2166,9 @@ const ALBUMS = [
   length: '39 min',
   issue: '',
   navLabel: 'Parte de la religión',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/partereligion.jpg',
+  photoCaption: 'Charly García, hacia 1987',
+  photoPos: 'center 30%',
   resena: [
     'Es el cuarto disco solista de Charly García, producido por él y Joe Blaney. Se grabó en 1987 en Estudios Panda (Buenos Aires), Sigla (Río de Janeiro) y Chung King House of Metal y Electric Lady (Nueva York). García toca casi todos los instrumentos, salvo la batería.',
     'Entre los invitados están Fabiana Cantilo, Daniel Melingo, David Lebón (solos de guitarra) y Os Paralamas do Sucesso en «Rap de las hormigas». «Rezo por vos» nació de sesiones de mediados de los ochenta para un disco a dúo con Spinetta, y «El karma de vivir al sur» está dedicada a su hijo Miguel.'
@@ -2285,8 +2286,8 @@ const ALBUMS = [
   length: '37 min',
   issue: '',
   navLabel: 'Cómo conseguir chicas',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/comoconseguirchicas.jpg',
+  photoCaption: 'Charly García, hacia 1989',
   resena: [
     'Es el quinto disco solista de Charly García, producido con Joe Blaney y grabado en octubre y noviembre de 1988 en los estudios ION y Panda de Buenos Aires y en Electric Lady de Nueva York. Salió en marzo de 1989 por Sony Music.',
     'Wikipedia lo describe como una reunión de canciones sueltas que García no había llegado a grabar, algunas por inconclusas o por no encajar en otros discos. Entre los invitados figuran Herbert Vianna (voz en «Zocacola»), L. Shankar (violín en «No me verás en el subte»), Fabiana Cantilo, Claudio Gabis y Mario Serra.'
@@ -2402,8 +2403,9 @@ const ALBUMS = [
   length: '42 min',
   issue: '',
   navLabel: 'Filosofía barata y zapatos de goma',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/filosofiabarata.jpg',
+  photoCaption: 'Charly García, hacia 1990',
+  photoPos: 'center 30%',
   resena: [
     'Es el sexto disco solista de Charly García. Lo grabó entre enero y julio de 1990 en los estudios ION y Panda de Buenos Aires, con Joe Blaney como coproductor, y fue el último disco que hicieron juntos. García escribió el material después de que su pareja, Marisa Pederneiras, lo dejara en 1989.',
     'Casi todos los instrumentos del núcleo del disco los toca él, con aportes de Hilda Lizarazu, Fernando Samalea, Fabián Quintiero y otros, e invitados como Pedro Aznar, Andrés Calamaro, Fabiana Cantilo y Nito Mestre. Incluye una versión del Himno Nacional Argentino que derivó en un juicio por ofensa a los símbolos nacionales, finalmente autorizada, y obtuvo disco de platino.'
@@ -2770,8 +2772,9 @@ const ALBUMS = [
   length: '69 min',
   issue: '',
   navLabel: 'La hija de la lágrima',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/hijalagrima.jpg',
+  photoCaption: 'Charly García, hacia 1994',
+  photoPos: 'center 25%',
   resena: [
     'Es el séptimo disco solista de Charly García y se presentó como ópera rock. Se grabó en 1994 en varios estudios de Buenos Aires, con producción suya, y se mezcló en Chung King House of Metal (Nueva York) con Joe Blaney. Se estrenó en vivo en septiembre de 1994 con diez funciones en el Teatro Ópera.',
     'Participan Fernando Samalea (batería), María Gabriela Epumer, Juanse, Fabián Quintiero e Illya Kuryaki and the Valderramas, entre otros. La idea surgió, según la anécdota recogida, de una discusión entre dos mujeres que oyó en Barcelona, una de las cuales dijo ser «la hija de la lágrima». «Chipi Chipi» se escribió en diez minutos a pedido de un ejecutivo de Sony que quería un tema comercial.'
@@ -2894,6 +2897,51 @@ const ALBUMS = [
   cover: 'assets/covers/espadapared.jpg'
 },
 
+/* ---------- HELLO! MTV UNPLUGGED */
+{
+  id: 'hellomtv',
+  artist: 'Charly García',
+  title: 'Hello! MTV Unplugged',
+  year: 1995,
+  released: '',
+  genre: 'Rock &middot; Pop',
+  length: '62 min',
+  issue: '',
+  navLabel: 'Hello! MTV Unplugged',
+  photo: 'assets/photos/hellomtv.jpg',
+  photoCaption: 'Imagen de la época de Hello! MTV Unplugged, 1995',
+  photoPos: 'center 35%',
+  resena: [
+    'Es el tercer disco en vivo de Charly García. Se grabó el 4 de mayo de 1995 en los estudios de MTV en Miami, para el ciclo Unplugged, y lo produjeron el propio Charly y Joe Blaney.',
+    'Para el concierto volvió a juntar a su banda y sumó a los hermanos Di Salvo, en violín y chelo, para darle un sonido acústico con cuerdas. El repertorio recorre su obra, con versiones nuevas de «Yendo de la cama al living» y «Rezo por vos», y un medley que reúne tres temas de Serú Girán. En Argentina recibió disco de oro, y tras el show la banda se disolvió después de una pelea.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Yendo de la cama al living', '4:22'],
+      ['Rezo por vos', '4:48'],
+      ['Fanky', '4:27'],
+      ['Pasajera en trance', '3:23'],
+      ['Medley Serú Girán: Serú Girán / Eiti Leda / Viernes 3 AM', '6:56'],
+      ['Cerca de la revolución', '5:06'],
+      ['Promesas sobre el bidet', '3:06'],
+      ['No soy un extraño', '4:22'],
+      ['Los dinosaurios', '3:40'],
+      ['Chipi Chipi', '3:43'],
+      ['La sal no sala', '4:44'],
+      ['Nos siguen pegando abajo (Pecado mortal)', '3:21'],
+      ['Ojos de videotape', '4:06'],
+      ['Demoliendo hoteles', '5:29'],
+      ['Fifteen Forever', '2:52']
+    ]}
+  ],
+  picks: [
+    ['Yendo de la cama al living', 'Abre el disco con una versión renovada del tema de su primer álbum solista.'],
+    ['Rezo por vos', 'Canción que compuso junto a Luis Alberto Spinetta, tocada aquí en formato acústico.'],
+    ['Medley Serú Girán: Serú Girán / Eiti Leda / Viernes 3 AM', 'Tres temas de su etapa en Serú Girán unidos en un solo bloque, el más largo del concierto.']
+  ],
+  cover: 'assets/covers/hellomtv.jpg'
+},
+
 /* ---------- SAY NO MORE (MAQUETA) */
 {
   id: 'saynomore',
@@ -2905,8 +2953,8 @@ const ALBUMS = [
   length: '56 min',
   issue: '',
   navLabel: 'Say No More',
-  photo: '',
-  photoCaption: '',
+  photo: 'assets/photos/saynomore.jpg',
+  photoCaption: 'Charly García, hacia 1996',
   resena: [
     'Es el octavo disco solista de Charly García, publicado por Sony Music y producido por él. Según la Wikipedia en inglés se grabó en Say No More Studios, en Madrid, sin un guion claro ni una lista de canciones definida, y mezcla temas propios con piezas instrumentales escritas para la película Geisha que quedaron fuera de la banda sonora.',
     'Andrés Calamaro coescribió la letra de «Necesito un gol», y Mercedes Sosa inspiró «Cuchillos», salió en su video y la regrabó en Alta fidelidad (1997). El disco fue mal recibido en su momento y con los años se volvió de culto.'
@@ -3025,45 +3073,6 @@ const ALBUMS = [
   cover: 'assets/covers/fome.jpg'
 },
 
-/* ---------- EL AGUANTE (MAQUETA) */
-{
-  id: 'elaguante',
-  artist: 'Charly García',
-  title: 'El aguante',
-  year: 1998,
-  released: '26 de diciembre de 1998',
-  genre: 'Pop rock &middot; Art rock &middot; Rock experimental',
-  length: '49 min',
-  issue: '',
-  navLabel: 'El aguante',
-  photo: '',
-  photoCaption: '',
-  resena: [
-    'Es el noveno disco solista de Charly García y llegó después de Alta fidelidad (1997), el disco con Mercedes Sosa. Se grabó entre 1997 y 1998 (Criteria Studio, Miami, y CineArte, Madrid, según la ficha) y se presentó el 26 de diciembre de 1998 en el estadio Obras Sanitarias.',
-    'Incluye versiones de The Byrds («No estaría mal») y Small Faces («Soldado de lata»), una adaptación de «Roll Over Beethoven» de Chuck Berry y un tema a dúo con Joaquín Sabina, «Tu arma en el sur». «Kill my mother» está dedicada a su madre, Carmen Moreno, con quien estaba distanciado entonces. Participa la Orquesta Sinfónica de Madrid.'
-  ],
-  tracks: [
-    { side: null, items: [
-      ['El Aguante', ''],
-      ['Kill my mother', ''],
-      ['Pedro trabaja en el cine', ''],
-      ['No estaría mal', ''],
-      ['Soldado de lata', ''],
-      ['Correte Beethoven', ''],
-      ['Tu arma en el sur', ''],
-      ['Dos edificios dorados', ''],
-      ['Uno a uno', ''],
-      ['Lo que ves es lo que hay (Todo el mundo quiere olvidar)', '']
-    ]}
-  ],
-  picks: [
-    ['El Aguante', 'Tema que abre y da título al disco, con coros de integrantes de Menudo.'],
-    ['Tu arma en el sur', 'A dúo con Joaquín Sabina, escrita originalmente para un disco de Fabiana Cantilo.'],
-    ['Kill my mother', 'Dedicada a su madre, con casi nueve minutos de duración.']
-  ],
-  cover: 'assets/covers/elaguante.jpg'
-},
-
 /* ---------- LA SANGRE EN EL CUERPO (MAQUETA) */
 {
   id: 'sangrecuerpo',
@@ -3106,48 +3115,6 @@ const ALBUMS = [
   cover: 'assets/covers/sangrecuerpo.jpg'
 },
 
-/* ---------- INFLUENCIA (MAQUETA) */
-{
-  id: 'influencia',
-  artist: 'Charly García',
-  title: 'Influencia',
-  year: 2002,
-  released: '',
-  genre: 'Pop rock &middot; Rock alternativo &middot; Dance alternativo',
-  length: '43 min',
-  issue: '',
-  navLabel: 'Influencia',
-  photo: '',
-  photoCaption: '',
-  resena: [
-    'Es el décimo disco solista de Charly García, editado en 2002 por EMI y producido por él. Se grabó en Circo Beat y en el estudio móvil Say No More. García conoció al guitarrista Tony Sheridan en Londres en 2001, y este aportó guitarras y voces a «I\'m not in love».',
-    'Fue presentado en tres fechas en el Luna Park. Ese año ganó varios premios Gardel, entre ellos Álbum del Año y el Gardel de Oro, y obtuvo disco de platino en Argentina. El artículo lo ubica como un renacer de su carrera tras Say No More (1996).'
-  ],
-  tracks: [
-    { side: null, items: [
-      ['Tu vicio', ''],
-      ['I\'m not in love', ''],
-      ['Influencia', ''],
-      ['Encuentro con el diablo', ''],
-      ['El amor espera', ''],
-      ['Película sordomuda', ''],
-      ['Mi nena', ''],
-      ['Tu vicio (Góspel)', ''],
-      ['Demasiado ego (One to one)', ''],
-      ['Influenza', ''],
-      ['I\'m not in love (Acústico)', ''],
-      ['I\'m not in love (Remix)', ''],
-      ['Happy and real', '']
-    ]}
-  ],
-  picks: [
-    ['I\'m not in love', 'Con Tony Sheridan en guitarra y voces.'],
-    ['Tu vicio', 'El tema que abre el disco.'],
-    ['Influencia', 'El tema que da nombre al disco.']
-  ],
-  cover: 'assets/covers/influencia.jpg'
-},
-
 /* ---------- LOS PRISIONEROS (MAQUETA) */
 {
   id: 'losprisioneros2003',
@@ -3165,46 +3132,6 @@ const ALBUMS = [
   tracks: [],
   picks: [],
   cover: 'assets/covers/losprisioneros2003.jpg'
-},
-
-/* ---------- ROCK AND ROLL YO (MAQUETA) */
-{
-  id: 'rocknrollyo',
-  artist: 'Charly García',
-  title: 'Rock and Roll YO',
-  year: 2003,
-  released: '30 de octubre de 2003',
-  genre: 'Hard rock &middot; Rock experimental &middot; Tango rock',
-  length: '39 min',
-  issue: '',
-  navLabel: 'Rock and Roll YO',
-  photo: '',
-  photoCaption: '',
-  resena: [
-    'Es el undécimo disco solista de Charly García y el segundo que grabó para EMI. Wikipedia lo describe como una mezcla de descartes de Influencia (2002) con elementos del caos planificado de Say No More (1996). «Cretino» se compuso en la época de Clics modernos pero recién se grabó aquí.',
-    'Participan Tonio Silva Peña (batería), Kiuge Hayashida (guitarra), Carlos González (bajo) e Hilda Lizarazu (voz en «VSD»). Está dedicado a María Gabriela Epumer, exguitarrista y amiga de García, fallecida en junio de 2003. «Asesíname» sonó como cortina de la telenovela Resistiré, y el disco obtuvo certificación de oro.'
-  ],
-  tracks: [
-    { side: null, items: [
-      ['Dileando con un alma (Que no puedo entender)', ''],
-      ['Rehén', ''],
-      ['Asesíname', ''],
-      ['Linda bailarina', ''],
-      ['Asesíname Stone', ''],
-      ['VSD', ''],
-      ['Tango', ''],
-      ['Cretino', ''],
-      ['Rock and Roll YO', ''],
-      ['Wonder (Love\'s in need of love today)', ''],
-      ['Dealer (Reprise)', '']
-    ]}
-  ],
-  picks: [
-    ['Asesíname', 'Su difusión creció al usarse en una telenovela.'],
-    ['VSD', 'Escrita con Joaquín Sabina, con Hilda Lizarazu en la voz.'],
-    ['Wonder (Love\'s in need of love today)', 'Versión de un tema de Stevie Wonder.']
-  ],
-  cover: 'assets/covers/rocknrollyo.jpg'
 },
 
 /* ---------- MANZANA (MAQUETA) */
@@ -3263,46 +3190,6 @@ const ALBUMS = [
     ['Hágalo usted mismo', 'Tema homónimo, tercer sencillo, escrito por Henríquez y Parra.']
   ],
   cover: 'assets/covers/hagaloustedmismo.jpg'
-},
-
-/* ---------- KILL GIL (MAQUETA) */
-{
-  id: 'killgil',
-  artist: 'Charly García',
-  title: 'Kill Gil',
-  year: 2010,
-  released: '22 de diciembre de 2010',
-  genre: 'Hard rock &middot; Lo-fi &middot; Rock experimental &middot; Rock alternativo',
-  length: '40 min',
-  issue: '',
-  navLabel: 'Kill Gil',
-  photo: '',
-  photoCaption: '',
-  resena: [
-    'Es el duodécimo disco solista de Charly García. Las canciones se filtraron en 2007 como demos sin terminar y el disco se editó en diciembre de 2010 con mejor mezcla y arreglos; dos temas de la versión filtrada no entraron. García lo describió como una miniópera cuya historia gira en torno a un joven que planea un atentado en Nueva York.',
-    'Lo produjeron García y Andrew Loog Oldham. Participan Carlos González (bajo), Kiuge Hayashida (guitarra), Tonio Silva Peña (batería) y Palito Ortega, que canta en «Corazón de hormigón». Desde el título hasta la portada alude a Kill Bill de Tarantino.'
-  ],
-  tracks: [
-    { side: null, items: [
-      ['No importa', ''],
-      ['King Kong', ''],
-      ['Pastillas', ''],
-      ['Transformación', ''],
-      ['Los fantasmas', ''],
-      ['Corazón de hormigón', ''],
-      ['Mirando las ruedas', ''],
-      ['Break it Up', ''],
-      ['Happy and Real', ''],
-      ['In The City That Never Sleeps', ''],
-      ['Telepáticamente', '']
-    ]}
-  ],
-  picks: [
-    ['No importa', 'El tema que abre la edición en CD.'],
-    ['Corazón de hormigón', 'Con Palito Ortega en la voz.'],
-    ['Telepáticamente', 'El cierre del disco, de más de cinco minutos.']
-  ],
-  cover: 'assets/covers/killgil.jpg'
 },
 
 /* ---------- COLIUMO (MAQUETA) */
@@ -3367,87 +3254,6 @@ const ALBUMS = [
   tracks: [],
   picks: [],
   cover: 'assets/covers/endlessriver.jpg'
-},
-
-/* ---------- RANDOM (MAQUETA) */
-{
-  id: 'random',
-  artist: 'Charly García',
-  title: 'Random',
-  year: 2017,
-  released: '24 de febrero de 2017',
-  genre: 'Pop rock',
-  length: '34 min',
-  issue: '',
-  navLabel: 'Random',
-  photo: '',
-  photoCaption: '',
-  resena: [
-    'Es el decimotercer disco solista de Charly García y el séptimo para Sony Music. Se grabó en el estudio móvil Say No More y en los estudios Cathedral, Los Pájaros y Nosfer. Nelson Pombal, guitarrista y productor, se sumó al proyecto a partir de las demos de Charly. Joe Blaney mezcló el primer tema y Ted Jensen lo masterizó.',
-    'Participan Fernando Samalea (batería y percusión), Rosario Ortega (coros) y Kiuge Hayashida (guitarra eléctrica en cuatro temas). Se editó poco después de dos internaciones de García en diciembre de 2016. «La máquina de ser feliz» se publicó como adelanto el 25 de enero de 2017. Llegó al primer lugar en Argentina y ganó varios premios Gardel 2018, incluido Álbum del Año.'
-  ],
-  tracks: [
-    { side: null, items: [
-      ['La máquina de ser feliz', ''],
-      ['Ella es tan Kubrick', ''],
-      ['Primavera', ''],
-      ['Rivalidad', ''],
-      ['Otro', ''],
-      ['Lluvia', ''],
-      ['Believe', ''],
-      ['Amigos de Dios', ''],
-      ['Spector', ''],
-      ['Mundo B', '']
-    ]}
-  ],
-  picks: [
-    ['La máquina de ser feliz', 'El primer sencillo, publicado el 25 de enero de 2017.'],
-    ['Lluvia', 'Segundo sencillo del disco.'],
-    ['Ella es tan Kubrick', 'Tema con guitarra de Kiuge Hayashida.']
-  ],
-  cover: 'assets/covers/random.jpg'
-},
-
-/* ---------- LA LÓGICA DEL ESCORPIÓN (MAQUETA) */
-{
-  id: 'logicaescorpion',
-  artist: 'Charly García',
-  title: 'La lógica del escorpión',
-  year: 2024,
-  released: '11 de septiembre de 2024',
-  genre: 'Rock',
-  length: '34 min',
-  issue: '',
-  navLabel: 'La lógica del escorpión',
-  photo: '',
-  photoCaption: '',
-  resena: [
-    'Es el decimocuarto disco de estudio de Charly García y su primer lanzamiento desde Random (2017). Salió el 11 de septiembre de 2024, en vinilo a las 16:00 y en plataformas digitales a las 21:00. Se basa en la fábula del escorpión y la rana, y la pista 12 es un relato de esa fábula.',
-    'Tiene invitados como David Lebón, Pedro Aznar y Fito Páez, y la voz de Luis Alberto Spinetta en «La pelícana y el androide» proviene de una grabación demo previa. «Te recuerdo invierno» nunca se había grabado en estudio. Debutó en el primer puesto de la lista de CAPIF y Rolling Stone Argentina lo ubicó quinto entre los mejores discos nacionales de 2024.'
-  ],
-  tracks: [
-    { side: null, items: [
-      ['Rompela', ''],
-      ['Yo ya sé', ''],
-      ['El club de los 27', ''],
-      ['La medicina N° 9', ''],
-      ['Te recuerdo invierno', ''],
-      ['Autofemicidio', ''],
-      ['América', ''],
-      ['Juan Represión', ''],
-      ['Estrellas al caer', ''],
-      ['La pelícana y el androide', ''],
-      ['Watching the Wheels', ''],
-      ['La lógica del escorpión', ''],
-      ['Rock and Roll Star', '']
-    ]}
-  ],
-  picks: [
-    ['El club de los 27', 'Con David Lebón.'],
-    ['América', 'Con Pedro Aznar.'],
-    ['Rock and Roll Star', 'Cierre del disco, con Fito Páez.']
-  ],
-  cover: 'assets/covers/logicaescorpion.jpg'
 },
 
 /* ---------- XCLNT (MAQUETA) */

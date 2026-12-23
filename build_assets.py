@@ -159,6 +159,15 @@ F_SANGRECUERPO = carpeta('Los Tres/6-')
 F_HAGALOUSTEDMISMO = carpeta('Los Tres/7-')
 F_COLIUMO = carpeta('Los Tres/8-')
 F_XCLNT = carpeta('Los Tres/9-')
+F_YENDOCAMA = carpeta('Charly García/01-')
+F_CLICSMODERNOS = carpeta('Charly García/02-')
+F_PIANOBAR = carpeta('Charly García/03-')
+F_PARTERELIGION = carpeta('Charly García/04-')
+F_COMOCONSEGUIRCHICAS = carpeta('Charly García/05-')
+F_FILOSOFIABARATA = carpeta('Charly García/06-')
+F_HIJALAGRIMA = carpeta('Charly García/07-')
+F_HELLOMTV = carpeta('Charly García/08-')
+F_SAYNOMORE = carpeta('Charly García/09-')
 
 # album -> de donde sale cada imagen (rutas relativas a esta carpeta)
 ALBUMES = {
@@ -538,6 +547,51 @@ ALBUMES = {
     },
 
     # --- MAQUETAS: las agrega maqueta.py, solo con la portada ---
+    'yendocama': {
+        'cover': F_YENDOCAMA + '/yendo de la cama al living portada.jpeg',
+        'fondo': F_YENDOCAMA + '/exec-abe4b460-5f8e-4108-894c-88aa5a92eecf.png',
+        'foto': F_YENDOCAMA + '/yendo de la cama al living foto.jpg',
+    },
+    'clicsmodernos': {
+        'cover': F_CLICSMODERNOS + '/clics modernos portada.jpeg',
+        'fondo': F_CLICSMODERNOS + '/exec-ab4b5616-2212-4ba6-ac1a-1cbcc9af23d8.png',
+        'foto': F_CLICSMODERNOS + '/clics modernos foto.jpg',
+    },
+    'pianobar': {
+        'cover': F_PIANOBAR + '/piano bar.jpeg',
+        'fondo': F_PIANOBAR + '/exec-deec6706-0482-4942-84c6-cecd20a5cbb0.png',
+        'foto': F_PIANOBAR + '/piano bar foto.png',
+    },
+    'partereligion': {
+        'cover': F_PARTERELIGION + '/parte de la religion portada.jpeg',
+        'fondo': F_PARTERELIGION + '/exec-3e8f8265-42a3-4614-a8bf-51f16e5f6907.png',
+        'foto': F_PARTERELIGION + '/parte de la religion foto.jpeg',
+    },
+    'comoconseguirchicas': {
+        'cover': F_COMOCONSEGUIRCHICAS + '/como conseguir chicas portada.avif',
+        'fondo': F_COMOCONSEGUIRCHICAS + '/exec-8920ecd9-ab9f-4800-aeea-a2acc39c94de.png',
+        'foto': F_COMOCONSEGUIRCHICAS + '/como conseguir chicas foto.jpg',
+    },
+    'filosofiabarata': {
+        'cover': F_FILOSOFIABARATA + '/filosofia barata y zapatos de goma portada.jpeg',
+        'fondo': F_FILOSOFIABARATA + '/exec-13152ebf-4f3d-489c-aed6-b598fb073227.png',
+        'foto': F_FILOSOFIABARATA + '/filosofia barata y zapatos de goma foto.jpeg',
+    },
+    'hijalagrima': {
+        'cover': F_HIJALAGRIMA + '/la hija de la lagrima portada.jpeg',
+        'fondo': F_HIJALAGRIMA + '/exec-49548cef-dc44-4ba0-ba5e-9826605f4036.png',
+        'foto': F_HIJALAGRIMA + '/la hija de la lagrima foto.jpeg',
+    },
+    'hellomtv': {
+        'cover': F_HELLOMTV + '/hello mtv unplugged portada.jpeg',
+        'fondo': F_HELLOMTV + '/exec-ebc5a53f-c58b-49f2-85bf-cefe8c651b8a.png',
+        'foto': F_HELLOMTV + '/hello mtv unplugged foto.jpeg',
+    },
+    'saynomore': {
+        'cover': F_SAYNOMORE + '/say no more portada.jpg',
+        'fondo': F_SAYNOMORE + '/exec-c58c8f41-d83c-4f18-8b6a-0557681ebf55.png',
+        'foto': F_SAYNOMORE + '/say no more foto.webp',
+    },
     # (fin de maquetas)
 }
 

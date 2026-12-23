@@ -1126,214 +1126,140 @@ body[data-theme="mtvunpluggednirvana"]{
   --velo-1:rgba(8,10,18,0.55); --velo-2:rgba(8,10,18,0.82);
 }
 
-/* ---------- TEMA: YENDO DE LA CAMA AL LIVING (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: YENDO DE LA CAMA AL LIVING ---------- */
 body[data-theme="yendocama"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#a54a1d; --accent2:#e3733b;
+  --on-accent:#fff7ed;
+  --ink-accent:#e3733b;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/yendocama.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: CLICS MODERNOS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: CLICS MODERNOS ---------- */
 body[data-theme="clicsmodernos"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#241e19; --bg2:#171310;
+  --ink:#f2ede0; --ink-dim:#a49f95;
+  --paper:#ebe9e8; --paper-ink:#1f1c19; --paper-dim:#605c57;
+  --accent:#93541a; --accent2:#df7c20;
+  --on-accent:#fff7ed;
+  --ink-accent:#df7c20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/clicsmodernos.jpg');
+  --velo-1:rgba(15,13,10,0.55); --velo-2:rgba(15,13,10,0.82);
 }
 
-/* ---------- TEMA: PIANO BAR (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: PIANO BAR ---------- */
 body[data-theme="pianobar"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#716114; --accent2:#dfbf20;
+  --on-accent:#fff7ed;
+  --ink-accent:#dfbf20;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/pianobar.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: PARTE DE LA RELIGIÓN (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: PARTE DE LA RELIGIÓN ---------- */
 body[data-theme="partereligion"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#b63920; --accent2:#e76e55;
+  --on-accent:#fff7ed;
+  --ink-accent:#e76e55;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/partereligion.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: CÓMO CONSEGUIR CHICAS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: CÓMO CONSEGUIR CHICAS ---------- */
 body[data-theme="comoconseguirchicas"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13242a; --bg2:#0c171a;
+  --ink:#f2ede0; --ink-dim:#9da19b;
+  --paper:#e5ebee; --paper-ink:#142024; --paper-dim:#4f6269;
+  --accent:#a54a1d; --accent2:#e47944;
+  --on-accent:#fff7ed;
+  --ink-accent:#e47944;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/comoconseguirchicas.jpg');
+  --velo-1:rgba(8,15,18,0.55); --velo-2:rgba(8,15,18,0.82);
 }
 
-/* ---------- TEMA: FILOSOFÍA BARATA Y ZAPATOS DE GOMA (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: FILOSOFÍA BARATA Y ZAPATOS DE GOMA ---------- */
 body[data-theme="filosofiabarata"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1913; --bg2:#1a0f0c;
+  --ink:#f2ede0; --ink-dim:#a69c92;
+  --paper:#eee7e5; --paper-ink:#241814; --paper-dim:#69554f;
+  --accent:#c72323; --accent2:#e96767;
+  --on-accent:#fff7ed;
+  --ink-accent:#e96767;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/filosofiabarata.jpg');
+  --velo-1:rgba(18,10,8,0.55); --velo-2:rgba(18,10,8,0.82);
 }
 
-/* ---------- TEMA: LA HIJA DE LA LÁGRIMA (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LA HIJA DE LA LÁGRIMA ---------- */
 body[data-theme="hijalagrima"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13192a; --bg2:#0c0f1a;
+  --ink:#f2ede0; --ink-dim:#9d9c9b;
+  --paper:#e5e7ee; --paper-ink:#141824; --paper-dim:#4f5569;
+  --accent:#2644d9; --accent2:#798cec;
+  --on-accent:#fff7ed;
+  --ink-accent:#798cec;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/hijalagrima.jpg');
+  --velo-1:rgba(8,10,18,0.55); --velo-2:rgba(8,10,18,0.82);
 }
 
-/* ---------- TEMA: SAY NO MORE (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: SAY NO MORE ---------- */
 body[data-theme="saynomore"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a131f; --bg2:#1a0c13;
+  --ink:#f2ede0; --ink-dim:#a69a97;
+  --paper:#eee5e9; --paper-ink:#24141c; --paper-dim:#694f5c;
+  --accent:#1f66ad; --accent2:#4494e4;
+  --on-accent:#fff7ed;
+  --ink-accent:#4494e4;
+  --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
-}
-
-/* ---------- TEMA: EL AGUANTE (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="elaguante"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
-}
-
-/* ---------- TEMA: INFLUENCIA (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="influencia"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
-}
-
-/* ---------- TEMA: ROCK AND ROLL YO (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="rocknrollyo"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
-}
-
-/* ---------- TEMA: KILL GIL (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="killgil"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
-}
-
-/* ---------- TEMA: RANDOM (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="random"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
-}
-
-/* ---------- TEMA: LA LÓGICA DEL ESCORPIÓN (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="logicaescorpion"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --fondo:url('assets/backgrounds/saynomore.jpg');
+  --velo-1:rgba(18,8,13,0.55); --velo-2:rgba(18,8,13,0.82);
 }
 
 /* ---------- TEMA: LOS TRES ---------- */
@@ -1487,6 +1413,23 @@ body[data-theme="xclnt"]{
   --cover-radius:2px;
   --fondo:url('assets/backgrounds/xclnt.jpg');
   --velo-1:rgba(8,15,18,0.55); --velo-2:rgba(8,15,18,0.82);
+}
+
+/* ---------- TEMA: HELLO! MTV UNPLUGGED ---------- */
+body[data-theme="hellomtv"]{
+  --bg:#19132a; --bg2:#0f0c1a;
+  --ink:#f2ede0; --ink-dim:#a09a9b;
+  --paper:#e7e5ee; --paper-ink:#181424; --paper-dim:#554f69;
+  --accent:#6226d9; --accent2:#9f79ec;
+  --on-accent:#fff7ed;
+  --ink-accent:#9f79ec;
+  --line:rgba(242,237,224,0.24);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Abril Fatface', serif;
+  --title-style:italic;
+  --cover-radius:2px;
+  --fondo:url('assets/backgrounds/hellomtv.jpg');
+  --velo-1:rgba(10,8,18,0.55); --velo-2:rgba(10,8,18,0.82);
 }
 
 /* =========================== BASE =========================== */

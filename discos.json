@@ -301,7 +301,7 @@
     "disco": "Yendo de la cama al living",
     "anio": 1982,
     "carpeta": "grupos/Charly García/01-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "finalcut",
@@ -317,7 +317,7 @@
     "disco": "Clics modernos",
     "anio": 1983,
     "carpeta": "grupos/Charly García/02-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "soda84",
@@ -349,7 +349,7 @@
     "disco": "Piano bar",
     "anio": 1984,
     "carpeta": "grupos/Charly García/03-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "nadapersonal",
@@ -429,7 +429,7 @@
     "disco": "Parte de la religión",
     "anio": 1987,
     "carpeta": "grupos/Charly García/04-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "doblevida",
@@ -453,7 +453,7 @@
     "disco": "Cómo conseguir chicas",
     "anio": 1989,
     "carpeta": "grupos/Charly García/05-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "cancionanimal",
@@ -477,7 +477,7 @@
     "disco": "Filosofía barata y zapatos de goma",
     "anio": 1990,
     "carpeta": "grupos/Charly García/06-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "oneverystreet",
@@ -549,7 +549,7 @@
     "disco": "La hija de la lágrima",
     "anio": 1994,
     "carpeta": "grupos/Charly García/07-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "suenostereo",
@@ -568,12 +568,20 @@
     "estado": "publicado"
   },
   {
+    "id": "hellomtv",
+    "banda": "Charly García",
+    "disco": "Hello! MTV Unplugged",
+    "anio": 1995,
+    "carpeta": "Charly García/08-",
+    "estado": "publicado"
+  },
+  {
     "id": "saynomore",
     "banda": "Charly García",
     "disco": "Say No More",
     "anio": 1996,
     "carpeta": "grupos/Charly García/08-",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "mtvunpluggedlostres",
@@ -592,14 +600,6 @@
     "estado": "publicado"
   },
   {
-    "id": "elaguante",
-    "banda": "Charly García",
-    "disco": "El aguante",
-    "anio": 1998,
-    "carpeta": "grupos/Charly García/09-",
-    "estado": "maqueta"
-  },
-  {
     "id": "sangrecuerpo",
     "banda": "Los Tres",
     "disco": "La sangre en el cuerpo",
@@ -608,27 +608,11 @@
     "estado": "publicado"
   },
   {
-    "id": "influencia",
-    "banda": "Charly García",
-    "disco": "Influencia",
-    "anio": 2002,
-    "carpeta": "grupos/Charly García/10-",
-    "estado": "maqueta"
-  },
-  {
     "id": "losprisioneros2003",
     "banda": "Los Prisioneros",
     "disco": "Los Prisioneros",
     "anio": 2003,
     "carpeta": "Los Prisioneros/Los Prisioneros",
-    "estado": "maqueta"
-  },
-  {
-    "id": "rocknrollyo",
-    "banda": "Charly García",
-    "disco": "Rock and Roll YO",
-    "anio": 2003,
-    "carpeta": "grupos/Charly García/11-",
     "estado": "maqueta"
   },
   {
@@ -648,14 +632,6 @@
     "estado": "publicado"
   },
   {
-    "id": "killgil",
-    "banda": "Charly García",
-    "disco": "Kill Gil",
-    "anio": 2010,
-    "carpeta": "grupos/Charly García/12-",
-    "estado": "maqueta"
-  },
-  {
     "id": "coliumo",
     "banda": "Los Tres",
     "disco": "Coliumo",
@@ -669,22 +645,6 @@
     "disco": "The Endless River",
     "anio": 2014,
     "carpeta": "Pink Floyd/The Endless",
-    "estado": "maqueta"
-  },
-  {
-    "id": "random",
-    "banda": "Charly García",
-    "disco": "Random",
-    "anio": 2017,
-    "carpeta": "grupos/Charly García/13-",
-    "estado": "maqueta"
-  },
-  {
-    "id": "logicaescorpion",
-    "banda": "Charly García",
-    "disco": "La lógica del escorpión",
-    "anio": 2024,
-    "carpeta": "grupos/Charly García/14-",
     "estado": "maqueta"
   },
   {
