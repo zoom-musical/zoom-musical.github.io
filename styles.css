@@ -2057,7 +2057,9 @@ body[data-theme="nadapersonal"] .h-sec .zsel,
 body[data-theme="cancionanimal"] .h-sec .zsel{ --z-color:currentColor; }
 
 /* ---------- nota del album (estrellas) ---------- */
-.nota{ margin-top:18px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; color:var(--ink); }
+.nota{ margin-top:18px; color:var(--ink); }
+.nota-lab{ margin:0 0 8px; font:600 11px/1 'Oswald', sans-serif; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-dim); }
+.nota-row{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
 .estrellas{ display:flex; gap:4px; touch-action:none; cursor:pointer; user-select:none; -webkit-user-select:none; }
 .estrella{
   width:34px; height:34px; --p:0%;
