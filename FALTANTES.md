@@ -383,7 +383,6 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 ## La espada & la pared (Los Tres, 1995)
 
 - Datos tomados de internet (ver notas)
-- Portada: no hay archivo en la carpeta (hay dos fondos generados; se uso el de la silla con el abrigo, el otro es el del camino de abedules)
 - Nota de fuentes: Infobox 50:46, suma de 13 pistas 50:59 (51 min). Sin confirmar si Tu cariño se me va, All Tomorrow's Parties y La espada (0:40) son del disco original o bonus; la pagina los lista en el tracklist principal.
 
 ## MTV Unplugged Los Tres (Los Tres, 1996)

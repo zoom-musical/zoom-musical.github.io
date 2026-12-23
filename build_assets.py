@@ -502,7 +502,8 @@ ALBUMES = {
         'foto': F_SEREMATAELSIGLO + '/se remata el siglo foto.webp',
     },
     'espadapared': {
-        'fondo': F_ESPADAPARED + '/exec-140b13d0-708c-44bc-bdc4-a63516bde285.png',
+        'cover': F_ESPADAPARED + '/la espada y la pared portada.jpeg',
+        'fondo': F_ESPADAPARED + '/exec-94cf59b5-2366-43b9-b3c4-70fac857e360.png',
         'foto': F_ESPADAPARED + '/la espada y la pared foto.jpeg',
     },
     'mtvunpluggedlostres': {

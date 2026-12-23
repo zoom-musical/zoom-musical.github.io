@@ -1375,9 +1375,9 @@ body[data-theme="espadapared"]{
   --bg:#2a1f13; --bg2:#1a130c;
   --ink:#f2ede0; --ink-dim:#a69f92;
   --paper:#eee9e5; --paper-ink:#241c14; --paper-dim:#695c4f;
-  --accent:#93571a; --accent2:#df8020;
+  --accent:#825e17; --accent2:#df9f20;
   --on-accent:#fff7ed;
-  --ink-accent:#df8020;
+  --ink-accent:#df9f20;
   --line:rgba(242,237,224,0.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
