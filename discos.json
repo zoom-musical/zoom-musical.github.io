@@ -80,6 +80,22 @@
     "estado": "publicado"
   },
   {
+    "id": "thedoors",
+    "banda": "The Doors",
+    "disco": "The Doors",
+    "anio": 1967,
+    "carpeta": "grupos/The Doors/1-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "strangedays",
+    "banda": "The Doors",
+    "disco": "Strange Days",
+    "anio": 1967,
+    "carpeta": "grupos/The Doors/2-",
+    "estado": "maqueta"
+  },
+  {
     "id": "whitealbum",
     "banda": "The Beatles",
     "disco": "The Beatles (White Album)",
@@ -94,6 +110,14 @@
     "anio": 1968,
     "carpeta": "Pink Floyd/A Saucerful",
     "estado": "publicado"
+  },
+  {
+    "id": "waitingforthesun",
+    "banda": "The Doors",
+    "disco": "Waiting for the Sun",
+    "anio": 1968,
+    "carpeta": "grupos/The Doors/3-",
+    "estado": "maqueta"
   },
   {
     "id": "abbeyroad",
@@ -136,6 +160,14 @@
     "estado": "publicado"
   },
   {
+    "id": "softparade",
+    "banda": "The Doors",
+    "disco": "The Soft Parade",
+    "anio": 1969,
+    "carpeta": "grupos/The Doors/4-",
+    "estado": "maqueta"
+  },
+  {
     "id": "letitbe",
     "banda": "The Beatles",
     "disco": "Let It Be",
@@ -160,6 +192,14 @@
     "estado": "publicado"
   },
   {
+    "id": "morrisonhotel",
+    "banda": "The Doors",
+    "disco": "Morrison Hotel",
+    "anio": 1970,
+    "carpeta": "grupos/The Doors/5-",
+    "estado": "maqueta"
+  },
+  {
     "id": "meddle",
     "banda": "Pink Floyd",
     "disco": "Meddle",
@@ -174,6 +214,14 @@
     "anio": 1971,
     "carpeta": "Led Zeppelin/Led Zeppelin IV (",
     "estado": "publicado"
+  },
+  {
+    "id": "lawoman",
+    "banda": "The Doors",
+    "disco": "L.A. Woman",
+    "anio": 1971,
+    "carpeta": "grupos/The Doors/6-",
+    "estado": "maqueta"
   },
   {
     "id": "obscured",
@@ -248,6 +296,14 @@
     "estado": "publicado"
   },
   {
+    "id": "outlandosdamour",
+    "banda": "The Police",
+    "disco": "Outlandos d’Amour",
+    "anio": 1978,
+    "carpeta": "grupos/The Police/1-",
+    "estado": "maqueta"
+  },
+  {
     "id": "wall",
     "banda": "Pink Floyd",
     "disco": "The Wall",
@@ -272,12 +328,76 @@
     "estado": "publicado"
   },
   {
+    "id": "offthewall",
+    "banda": "Michael Jackson",
+    "disco": "Off the Wall",
+    "anio": 1979,
+    "carpeta": "grupos/Michael Jackson/05-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "reggattadeblanc",
+    "banda": "The Police",
+    "disco": "Reggatta de Blanc",
+    "anio": 1979,
+    "carpeta": "grupos/The Police/2-",
+    "estado": "maqueta"
+  },
+  {
     "id": "makingmovies",
     "banda": "Dire Straits",
     "disco": "Making Movies",
     "anio": 1980,
     "carpeta": "grupos/Dire Straits/3-",
     "estado": "publicado"
+  },
+  {
+    "id": "zenyattamondatta",
+    "banda": "The Police",
+    "disco": "Zenyatta Mondatta",
+    "anio": 1980,
+    "carpeta": "grupos/The Police/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "boy",
+    "banda": "U2",
+    "disco": "Boy",
+    "anio": 1980,
+    "carpeta": "grupos/U2/01-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "waduwadu",
+    "banda": "Virus",
+    "disco": "Wadu-Wadu",
+    "anio": 1981,
+    "carpeta": "grupos/Virus/1-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "ghostinthemachine",
+    "banda": "The Police",
+    "disco": "Ghost in the Machine",
+    "anio": 1981,
+    "carpeta": "grupos/The Police/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "october",
+    "banda": "U2",
+    "disco": "October",
+    "anio": 1981,
+    "carpeta": "grupos/U2/02-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "facevalue",
+    "banda": "Phil Collins",
+    "disco": "Face Value",
+    "anio": 1981,
+    "carpeta": "grupos/Phil Collins/1-",
+    "estado": "maqueta"
   },
   {
     "id": "coda",
@@ -304,6 +424,30 @@
     "estado": "publicado"
   },
   {
+    "id": "thriller",
+    "banda": "Michael Jackson",
+    "disco": "Thriller",
+    "anio": 1982,
+    "carpeta": "grupos/Michael Jackson/06-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "recrudece",
+    "banda": "Virus",
+    "disco": "Recrudece",
+    "anio": 1982,
+    "carpeta": "grupos/Virus/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "hellomustbegoing",
+    "banda": "Phil Collins",
+    "disco": "Hello, I Must Be Going!",
+    "anio": 1982,
+    "carpeta": "grupos/Phil Collins/2-",
+    "estado": "maqueta"
+  },
+  {
     "id": "finalcut",
     "banda": "Pink Floyd",
     "disco": "The Final Cut",
@@ -318,6 +462,54 @@
     "anio": 1983,
     "carpeta": "grupos/Charly García/02-",
     "estado": "publicado"
+  },
+  {
+    "id": "killemall",
+    "banda": "Metallica",
+    "disco": "Kill ’Em All",
+    "anio": 1983,
+    "carpeta": "grupos/Metallica/01-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "agujerointerior",
+    "banda": "Virus",
+    "disco": "Agujero interior",
+    "anio": 1983,
+    "carpeta": "grupos/Virus/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "corpinos",
+    "banda": "Sumo",
+    "disco": "Corpiños en la madrugada",
+    "anio": 1983,
+    "carpeta": "grupos/Sumo/1-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "synchronicity",
+    "banda": "The Police",
+    "disco": "Synchronicity",
+    "anio": 1983,
+    "carpeta": "grupos/The Police/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "war",
+    "banda": "U2",
+    "disco": "War",
+    "anio": 1983,
+    "carpeta": "grupos/U2/03-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "thehurting",
+    "banda": "Tears for Fears",
+    "disco": "The Hurting",
+    "anio": 1983,
+    "carpeta": "grupos/Tears for Fears/1-",
+    "estado": "maqueta"
   },
   {
     "id": "soda84",
@@ -352,6 +544,38 @@
     "estado": "publicado"
   },
   {
+    "id": "ridethelightning",
+    "banda": "Metallica",
+    "disco": "Ride the Lightning",
+    "anio": 1984,
+    "carpeta": "grupos/Metallica/02-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "relax",
+    "banda": "Virus",
+    "disco": "Relax",
+    "anio": 1984,
+    "carpeta": "grupos/Virus/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "git",
+    "banda": "G.I.T.",
+    "disco": "GIT",
+    "anio": 1984,
+    "carpeta": "grupos/G.I.T./",
+    "estado": "maqueta"
+  },
+  {
+    "id": "unforgettablefire",
+    "banda": "U2",
+    "disco": "The Unforgettable Fire",
+    "anio": 1984,
+    "carpeta": "grupos/U2/04-",
+    "estado": "maqueta"
+  },
+  {
     "id": "nadapersonal",
     "banda": "Soda Stereo",
     "disco": "Nada Personal",
@@ -376,6 +600,46 @@
     "estado": "publicado"
   },
   {
+    "id": "locura",
+    "banda": "Virus",
+    "disco": "Locura",
+    "anio": 1985,
+    "carpeta": "grupos/Virus/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "elalbumnegro",
+    "banda": "G.I.T.",
+    "disco": "El álbum negro",
+    "anio": 1985,
+    "carpeta": "grupos/G.I.T./",
+    "estado": "maqueta"
+  },
+  {
+    "id": "divididosporlafelicidad",
+    "banda": "Sumo",
+    "disco": "Divididos por la felicidad",
+    "anio": 1985,
+    "carpeta": "grupos/Sumo/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "nojacketrequired",
+    "banda": "Phil Collins",
+    "disco": "No Jacket Required",
+    "anio": 1985,
+    "carpeta": "grupos/Phil Collins/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "songsfromthebigchair",
+    "banda": "Tears for Fears",
+    "disco": "Songs from the Big Chair",
+    "anio": 1985,
+    "carpeta": "grupos/Tears for Fears/2-",
+    "estado": "maqueta"
+  },
+  {
     "id": "signos",
     "banda": "Soda Stereo",
     "disco": "Signos",
@@ -398,6 +662,30 @@
     "anio": 1986,
     "carpeta": "grupos/The Smiths/3-",
     "estado": "publicado"
+  },
+  {
+    "id": "masterofpuppets",
+    "banda": "Metallica",
+    "disco": "Master of Puppets",
+    "anio": 1986,
+    "carpeta": "grupos/Metallica/03-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "git3",
+    "banda": "G.I.T.",
+    "disco": "GIT 3",
+    "anio": 1986,
+    "carpeta": "grupos/G.I.T./",
+    "estado": "maqueta"
+  },
+  {
+    "id": "llegandolosmonos",
+    "banda": "Sumo",
+    "disco": "Llegando los monos",
+    "anio": 1986,
+    "carpeta": "grupos/Sumo/3-",
+    "estado": "maqueta"
   },
   {
     "id": "momentary",
@@ -432,12 +720,68 @@
     "estado": "publicado"
   },
   {
+    "id": "bad",
+    "banda": "Michael Jackson",
+    "disco": "Bad",
+    "anio": 1987,
+    "carpeta": "grupos/Michael Jackson/07-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "superficiesdeplacer",
+    "banda": "Virus",
+    "disco": "Superficies de placer",
+    "anio": 1987,
+    "carpeta": "grupos/Virus/6-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "afterchabon",
+    "banda": "Sumo",
+    "disco": "After Chabón",
+    "anio": 1987,
+    "carpeta": "grupos/Sumo/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "joshuatree",
+    "banda": "U2",
+    "disco": "The Joshua Tree",
+    "anio": 1987,
+    "carpeta": "grupos/U2/05-",
+    "estado": "maqueta"
+  },
+  {
     "id": "doblevida",
     "banda": "Soda Stereo",
     "disco": "Doble Vida",
     "anio": 1988,
     "carpeta": "Soda Stereo/4-",
     "estado": "publicado"
+  },
+  {
+    "id": "andjusticeforall",
+    "banda": "Metallica",
+    "disco": "...And Justice for All",
+    "anio": 1988,
+    "carpeta": "grupos/Metallica/04-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "primerasangre",
+    "banda": "G.I.T.",
+    "disco": "Primera sangre",
+    "anio": 1988,
+    "carpeta": "grupos/G.I.T./",
+    "estado": "maqueta"
+  },
+  {
+    "id": "rattleandhum",
+    "banda": "U2",
+    "disco": "Rattle and Hum",
+    "anio": 1988,
+    "carpeta": "grupos/U2/06-",
+    "estado": "maqueta"
   },
   {
     "id": "bleach",
@@ -454,6 +798,22 @@
     "anio": 1989,
     "carpeta": "grupos/Charly García/05-",
     "estado": "publicado"
+  },
+  {
+    "id": "butseriously",
+    "banda": "Phil Collins",
+    "disco": "...But Seriously",
+    "anio": 1989,
+    "carpeta": "grupos/Phil Collins/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "theseedsoflove",
+    "banda": "Tears for Fears",
+    "disco": "The Seeds of Love",
+    "anio": 1989,
+    "carpeta": "grupos/Tears for Fears/3-",
+    "estado": "maqueta"
   },
   {
     "id": "cancionanimal",
@@ -480,6 +840,14 @@
     "estado": "publicado"
   },
   {
+    "id": "facelift",
+    "banda": "Alice in Chains",
+    "disco": "Facelift",
+    "anio": 1990,
+    "carpeta": "grupos/Alice in Chains/1-",
+    "estado": "maqueta"
+  },
+  {
     "id": "oneverystreet",
     "banda": "Dire Straits",
     "disco": "On Every Street",
@@ -504,12 +872,60 @@
     "estado": "publicado"
   },
   {
+    "id": "metallica",
+    "banda": "Metallica",
+    "disco": "Metallica",
+    "anio": 1991,
+    "carpeta": "grupos/Metallica/05-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "dangerous",
+    "banda": "Michael Jackson",
+    "disco": "Dangerous",
+    "anio": 1991,
+    "carpeta": "grupos/Michael Jackson/08-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "achtungbaby",
+    "banda": "U2",
+    "disco": "Achtung Baby",
+    "anio": 1991,
+    "carpeta": "grupos/U2/07-",
+    "estado": "maqueta"
+  },
+  {
     "id": "dynamo",
     "banda": "Soda Stereo",
     "disco": "Dynamo",
     "anio": 1992,
     "carpeta": "Soda Stereo/6-",
     "estado": "publicado"
+  },
+  {
+    "id": "dirt",
+    "banda": "Alice in Chains",
+    "disco": "Dirt",
+    "anio": 1992,
+    "carpeta": "grupos/Alice in Chains/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "distorsion",
+    "banda": "G.I.T.",
+    "disco": "Distorsión",
+    "anio": 1992,
+    "carpeta": "grupos/G.I.T./",
+    "estado": "maqueta"
+  },
+  {
+    "id": "coloressantos",
+    "banda": "Gustavo Cerati",
+    "disco": "Colores santos",
+    "anio": 1992,
+    "carpeta": "grupos/Gustavo Cerati/",
+    "estado": "maqueta"
   },
   {
     "id": "inutero",
@@ -526,6 +942,38 @@
     "anio": 1993,
     "carpeta": "grupos/Los Tres/2-",
     "estado": "publicado"
+  },
+  {
+    "id": "amoramarillo",
+    "banda": "Gustavo Cerati",
+    "disco": "Amor amarillo",
+    "anio": 1993,
+    "carpeta": "grupos/Gustavo Cerati/1-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "zooropa",
+    "banda": "U2",
+    "disco": "Zooropa",
+    "anio": 1993,
+    "carpeta": "grupos/U2/08-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "bothsides",
+    "banda": "Phil Collins",
+    "disco": "Both Sides",
+    "anio": 1993,
+    "carpeta": "grupos/Phil Collins/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "elemental",
+    "banda": "Tears for Fears",
+    "disco": "Elemental",
+    "anio": 1993,
+    "carpeta": "grupos/Tears for Fears/4-",
+    "estado": "maqueta"
   },
   {
     "id": "divisionbell",
@@ -552,6 +1000,22 @@
     "estado": "publicado"
   },
   {
+    "id": "jarofflies",
+    "banda": "Alice in Chains",
+    "disco": "Jar of Flies",
+    "anio": 1994,
+    "carpeta": "grupos/Alice in Chains/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "definitelymaybe",
+    "banda": "Oasis",
+    "disco": "Definitely Maybe",
+    "anio": 1994,
+    "carpeta": "grupos/Oasis/1-",
+    "estado": "maqueta"
+  },
+  {
     "id": "suenostereo",
     "banda": "Soda Stereo",
     "disco": "Sueño Stereo",
@@ -576,6 +1040,30 @@
     "estado": "publicado"
   },
   {
+    "id": "aliceinchains",
+    "banda": "Alice in Chains",
+    "disco": "Alice in Chains",
+    "anio": 1995,
+    "carpeta": "grupos/Alice in Chains/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "morningglory",
+    "banda": "Oasis",
+    "disco": "(What’s the Story) Morning Glory?",
+    "anio": 1995,
+    "carpeta": "grupos/Oasis/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "raoulandthekings",
+    "banda": "Tears for Fears",
+    "disco": "Raoul and the Kings of Spain",
+    "anio": 1995,
+    "carpeta": "grupos/Tears for Fears/5-",
+    "estado": "maqueta"
+  },
+  {
     "id": "saynomore",
     "banda": "Charly García",
     "disco": "Say No More",
@@ -592,6 +1080,22 @@
     "estado": "publicado"
   },
   {
+    "id": "mtvunpluggedaic",
+    "banda": "Alice in Chains",
+    "disco": "MTV Unplugged Alice in Chains",
+    "anio": 1996,
+    "carpeta": "grupos/Alice in Chains/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "danceintothelight",
+    "banda": "Phil Collins",
+    "disco": "Dance into the Light",
+    "anio": 1996,
+    "carpeta": "grupos/Phil Collins/6-",
+    "estado": "maqueta"
+  },
+  {
     "id": "fome",
     "banda": "Los Tres",
     "disco": "Fome",
@@ -600,12 +1104,92 @@
     "estado": "publicado"
   },
   {
+    "id": "beherenow",
+    "banda": "Oasis",
+    "disco": "Be Here Now",
+    "anio": 1997,
+    "carpeta": "grupos/Oasis/3-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "pop",
+    "banda": "U2",
+    "disco": "Pop",
+    "anio": 1997,
+    "carpeta": "grupos/U2/09-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "garageinc",
+    "banda": "Metallica",
+    "disco": "Garage Inc.",
+    "anio": 1998,
+    "carpeta": "grupos/Metallica/08-",
+    "estado": "maqueta"
+  },
+  {
     "id": "sangrecuerpo",
     "banda": "Los Tres",
     "disco": "La sangre en el cuerpo",
     "anio": 1999,
     "carpeta": "grupos/Los Tres/6-",
     "estado": "publicado"
+  },
+  {
+    "id": "bocanada",
+    "banda": "Gustavo Cerati",
+    "disco": "Bocanada",
+    "anio": 1999,
+    "carpeta": "grupos/Gustavo Cerati/2-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "shouldersofgiants",
+    "banda": "Oasis",
+    "disco": "Standing on the Shoulder of Giants",
+    "anio": 2000,
+    "carpeta": "grupos/Oasis/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "allthatyoucantleavebehind",
+    "banda": "U2",
+    "disco": "All That You Can’t Leave Behind",
+    "anio": 2000,
+    "carpeta": "grupos/U2/10-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "invincible",
+    "banda": "Michael Jackson",
+    "disco": "Invincible",
+    "anio": 2001,
+    "carpeta": "grupos/Michael Jackson/11-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "heathenchemistry",
+    "banda": "Oasis",
+    "disco": "Heathen Chemistry",
+    "anio": 2002,
+    "carpeta": "grupos/Oasis/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "siempreeshoy",
+    "banda": "Gustavo Cerati",
+    "disco": "Siempre es hoy",
+    "anio": 2002,
+    "carpeta": "grupos/Gustavo Cerati/4-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "testify",
+    "banda": "Phil Collins",
+    "disco": "Testify",
+    "anio": 2002,
+    "carpeta": "grupos/Phil Collins/7-",
+    "estado": "maqueta"
   },
   {
     "id": "losprisioneros2003",
@@ -624,12 +1208,68 @@
     "estado": "maqueta"
   },
   {
+    "id": "howtodismantle",
+    "banda": "U2",
+    "disco": "How to Dismantle an Atomic Bomb",
+    "anio": 2004,
+    "carpeta": "grupos/U2/11-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "everybodylovesahappyending",
+    "banda": "Tears for Fears",
+    "disco": "Everybody Loves a Happy Ending",
+    "anio": 2004,
+    "carpeta": "grupos/Tears for Fears/6-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "dontbelievethetruth",
+    "banda": "Oasis",
+    "disco": "Don’t Believe the Truth",
+    "anio": 2005,
+    "carpeta": "grupos/Oasis/6-",
+    "estado": "maqueta"
+  },
+  {
     "id": "hagaloustedmismo",
     "banda": "Los Tres",
     "disco": "Hágalo usted mismo",
     "anio": 2006,
     "carpeta": "grupos/Los Tres/7-",
     "estado": "publicado"
+  },
+  {
+    "id": "ahivamos",
+    "banda": "Gustavo Cerati",
+    "disco": "Ahí vamos",
+    "anio": 2006,
+    "carpeta": "grupos/Gustavo Cerati/5-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "digoutyoursoul",
+    "banda": "Oasis",
+    "disco": "Dig Out Your Soul",
+    "anio": 2008,
+    "carpeta": "grupos/Oasis/7-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "fuerzanatural",
+    "banda": "Gustavo Cerati",
+    "disco": "Fuerza natural",
+    "anio": 2009,
+    "carpeta": "grupos/Gustavo Cerati/6-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "nolinehorizon",
+    "banda": "U2",
+    "disco": "No Line on the Horizon",
+    "anio": 2009,
+    "carpeta": "grupos/U2/12-",
+    "estado": "maqueta"
   },
   {
     "id": "coliumo",
@@ -640,11 +1280,43 @@
     "estado": "publicado"
   },
   {
+    "id": "goingback",
+    "banda": "Phil Collins",
+    "disco": "Going Back",
+    "anio": 2010,
+    "carpeta": "grupos/Phil Collins/8-",
+    "estado": "maqueta"
+  },
+  {
     "id": "endlessriver",
     "banda": "Pink Floyd",
     "disco": "The Endless River",
     "anio": 2014,
     "carpeta": "Pink Floyd/The Endless",
+    "estado": "maqueta"
+  },
+  {
+    "id": "xscape",
+    "banda": "Michael Jackson",
+    "disco": "Xscape",
+    "anio": 2014,
+    "carpeta": "grupos/Michael Jackson/",
+    "estado": "maqueta"
+  },
+  {
+    "id": "songsofinnocence",
+    "banda": "U2",
+    "disco": "Songs of Innocence",
+    "anio": 2014,
+    "carpeta": "grupos/U2/13-",
+    "estado": "maqueta"
+  },
+  {
+    "id": "songsofexperience",
+    "banda": "U2",
+    "disco": "Songs of Experience",
+    "anio": 2017,
+    "carpeta": "grupos/U2/14-",
     "estado": "maqueta"
   },
   {

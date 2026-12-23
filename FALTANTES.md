@@ -358,3 +358,755 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de es.wikipedia: grabacion 4 de mayo de 1995 en Miami, duracion 61:54, disco de oro en Argentina
 
+## Facelift (Alice in Chains, 1990)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+
+## Dirt (Alice in Chains, 1992)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+
+## Jar of Flies (Alice in Chains, 1994)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia lo clasifica como EP (tercer EP de la banda); la maqueta lo trata como disco. Genero tomado del infobox de en.wikipedia. Pagina en espanol no consultada.
+
+## Alice in Chains (Alice in Chains, 1995)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha: 31 oct 1995 es el lanzamiento en vinilo (Wikipedia en); en otros formatos fue el 7 de nov de 1995. Pagina en espanol no consultada.
+
+## MTV Unplugged Alice in Chains (Alice in Chains, 1996)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: En Wikipedia el titulo es "Unplugged" (el pedido decia MTV Unplugged Alice in Chains). Duracion: 71:26 (CD); el DVD dura 73:00. Pagina en espanol no consultada.
+
+## Kill ’Em All (Metallica, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Genero: Wikipedia lista Thrash metal y Speed metal. El titulo "(Anesthesia) – Pulling Teeth" lleva raya larga en Wikipedia (se respeta el titulo exacto). Pagina en espanol no consultada.
+
+## Ride the Lightning (Metallica, 1984)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Pagina en espanol no consultada.
+
+## Master of Puppets (Metallica, 1986)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Pagina en espanol no consultada.
+
+## ...And Justice for All (Metallica, 1988)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en lista los lados A a D con 2, 2, 3 y 2 temas. Total: infobox 65:24, pie de tracklist 65:25. Pagina en espanol no consultada.
+
+## Metallica (Metallica, 1991)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en trae vinilo doble (lados no detallados en el tracklist), por eso side=null. Duracion: infobox 62:40, pie del tracklist 62:31 (ambos redondean a 63). Edicion japonesa con bonus track "So What" excluida. Pagina en espanol no consultada.
+
+## Garage Inc. (Metallica, 1998)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Disco 1: el tema 7 figura en Wikipedia como "Mercyful Fate" (medley, de la banda homonima); se dejo ese titulo. Wikipedia no da lados de vinilo. Fecha: Wikipedia solo da 24 nov 1998 en el infobox. Pagina en espanol no consultada.
+
+## The Doors (The Doors, 1967)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (el servidor bloqueo las consultas). Genero: Wikipedia lista psychedelic rock, art rock y psychedelia.
+
+## Strange Days (The Doors, 1967)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). La pagina en ingles no lista genero en el cuadro; se tomo de la seccion Composition (acid rock, psychedelic rock, psychedelic pop, psychedelia).
+
+## Waiting for the Sun (The Doors, 1968)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles dice que algunas fuentes dan el dia 12 en vez del 3 de julio; se uso el 3 (coincide con la version en espanol). Las ventas (7 millones) son de 2015 segun Wikipedia.
+
+## The Soft Parade (The Doors, 1969)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+
+## Morrison Hotel (The Doors, 1970)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: El genero 'Blues rock, psychedelia, R&B' sale del cuadro de Wikipedia en ingles (puede cambiar). Wikipedia titula los lados como 'Hard Rock Cafe' (A) y 'Morrison Hotel' (B).
+
+## L.A. Woman (The Doors, 1971)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). Se uso la pagina en ingles 'L.A. Woman' (puede mostrar aviso de desambiguacion). Duracion tomada del cuadro (48:25).
+
+## Off the Wall (Michael Jackson, 1979)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha en espanol e ingles coinciden (10 de agosto de 1979).
+
+## Thriller (Michael Jackson, 1982)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). La certificacion en EE.UU. aparece con un caracter ilegible tras el 34 (probable media unidad), por eso se escribio 'mas de 34'. Duracion 42:16.
+
+## Bad (Michael Jackson, 1987)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). Duracion: 43:28 en LP y 48:08 en CD (el CD agrega 'Leave Me Alone'); se uso la del LP original de 10 temas. Certificacion EE.UU. con caracter ilegible tras el 11 (probable media unidad), se escribio 'mas de 11'.
+
+## Dangerous (Michael Jackson, 1991)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). Certificacion EE.UU. con caracter ilegible tras el 8 (probable media unidad), se escribio 'mas de ocho'.
+
+## Invincible (Michael Jackson, 2001)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). Edicion estandar de 16 temas (77:01).
+
+## Xscape (Michael Jackson, 2014)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: No se pudo consultar la Wikipedia en espanol (bloqueo del servidor). Wikipedia en ingles se contradice en el periodo de grabacion de los temas originales (1980-1999 en la introduccion, 1980-2001 en Background), por eso la resena no lo menciona. Duracion estandar 34:25. 'Hologram' se describe en Wikipedia como ilusion de Pepper's ghost.
+
+## Wadu-Wadu (Virus, 1981)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha de publicación (27 de noviembre de 1981) tomada solo de Wikipedia en español; el texto dice también 'a finales de 1981'. No se encontró página individual en Wikipedia en inglés. Duración 39:21 (ficha de Wikipedia).
+
+## Recrudece (Virus, 1982)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta 'junio de 1982' (sin día), por eso released queda vacío. El orden de lados A/B viene de la lista de Wikipedia. Duración 38:51 en la ficha (suma de lados 39:02); se redondea a 39 min. No se encontró página individual en inglés.
+
+## Agujero interior (Virus, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Se cita solo Wikipedia en español. Las ediciones en CD de 1995 agregan un bonus track (no incluido en la lista). La fuente nombra productores Peyronel y también 'producido por Carlos Rodríguez Ares' en los créditos.
+
+## Relax (Virus, 1984)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta 'octubre de 1984' (sin día), released queda vacío. Se cita solo Wikipedia en español.
+
+## Locura (Virus, 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Se cita solo Wikipedia en español. La ficha dice grabación 'octubre de 1985' y fecha de salida 25 de octubre de 1985 (cercanas; el texto sobre la grabación y mezcla en Nueva York no da fechas más precisas). Géneros tomados de la ficha, que cita RateYourMusic.
+
+## Superficies de placer (Virus, 1987)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Se cita solo Wikipedia en español. El título del primer tema aparece con marcado roto en la fuente ('Mirada Speed'); se tomó 'Mirada Speed' de la lista de singles. Sin día de grabación exacto.
+
+## GIT (G.I.T., 1984)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta 'agosto de 1984' (sin día). Discrepancia de duración en la misma página: ficha 32:17, total de la lista 33:31 y suma de pistas 33:37; se usó 34 min por coincidir los dos últimos. Fuente secundaria no consultada con éxito (Discogs/Rock.com.ar). No se encontró página en inglés. El disco no tiene nombre propio; se titula GIT.
+
+## El álbum negro (G.I.T., 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: La fuente no da duración total; la suma de las pistas es 36:25 (no se usa, queda vacío). Wikipedia lo titula GIT Volumen 2 y dice que se lo llama 'el álbum negro'. El tercer pick no está destacado por la fuente; se eligió por posición. Fuente secundaria no consultada con éxito.
+
+## GIT 3 (G.I.T., 1986)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta 'septiembre de 1986' (sin día). Sin duración total en la fuente; la suma de pistas da 34:10 (queda vacío). Los picks 2 y 3 no están destacados por la fuente (solo «Es por amor» lo está). La mención de 'tres discos' es de la fuente. Fuente secundaria no consultada con éxito.
+
+## Primera sangre (G.I.T., 1988)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta 'septiembre de 1988' (sin día). Sin duración total en la fuente; la suma de pistas da 37:32 (queda vacío). Discrepancias: una búsqueda web (Qobuz, fuente secundaria) indica edición en Latinoamérica por Ariola el 4 de julio de 1988, y musica.com lo fecha en 1987; no verificado. Sello BMG según Wikipedia. El título del tema 7 sigue la lista de Wikipedia, que advierte que la gráfica dice 'Fotos Reveladas' pero el disco trae 'Mujer Peruana'. AllMusic solo figura en los resultados de búsqueda, no se leyó.
+
+## Distorsión (G.I.T., 1992)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta '1992' (sin día ni mes). Sin duración en la ficha; la suma de las 11 pistas listadas da 44:26 y una búsqueda web (fuente secundaria) habla de 45 min, sin verificar, por eso queda vacío. Si la 'toma II' de 'Ya sé' integraba la edición original no está confirmado (la lista de Wikipedia la incluye, sin lados).
+
+## Corpiños en la madrugada (Sumo, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Es un demo en casete, no un álbum oficial. Solo consta 'grabado en octubre de 1983' y 'editado en 1983' (sin día ni mes de publicación), por eso released queda vacío. La pista 'Warm Mist' (1982) solo está en la reedición de 1993. Wikipedia numera los lados 'Lado 1 y 2'; aquí se pusieron como Lado A y Lado B. Duración 45:26 (original), suma de lados 23:29+21:57. Wikipedia lo clasifica como 'demo'. Fuente secundaria citada por Wikipedia (Discogs) no consultada directamente.
+
+## Divididos por la felicidad (Sumo, 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Se cita solo Wikipedia en español (fecha 23 de marzo de 1985 apoyada en una nota de Rolling Stone). La ficha da certificación de platino por 60.000 copias; no es dato del texto. No se encontró página individual en inglés.
+
+## Llegando los monos (Sumo, 1986)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Se cita solo Wikipedia en español. El pick 3 no está destacado por la fuente (se eligió por posición). Duración 43:08. No se encontró página individual en inglés.
+
+## After Chabón (Sumo, 1987)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Solo consta 'editado en 1987' (sin día ni mes), released queda vacío. Los picks no están destacados por la fuente, se tomaron los que tienen artículo propio. Duración 39:03 en la ficha. No se encontró página individual en inglés.
+
+## Definitely Maybe (Oasis, 1994)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: en 52:00 (es, edicion estandar) y 51:57 (en infobox); se usa 52 min. Edicion de vinilo (doble LP) tiene orden y temas distintos; se uso la lista de CD. Wikipedia en espanol da genero Britpop y neopsicodelia; en ingles Britpop y rock (se uso en).
+
+## (What’s the Story) Morning Glory? (Oasis, 1995)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Las pistas 6 y 11 no tienen titulo en Wikipedia ('The Swamp Song, Excerpt 1/2' segun la nota); se usaron esos nombres. Duracion 50:06 (en) y 50:09 (es). La pagina en trae datos de 2025 y 2026 (certificaciones); no se uso ninguna cifra de certificacion posterior a 1995 salvo premios.
+
+## Be Here Now (Oasis, 1997)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: 71:31 (en) y 72:00 (es); se uso 72 min. Wikipedia en espanol agrega neopsicodelia como genero; en ingles solo Britpop (se uso en). Sobre el 'fin del Britpop' solo se menciona de forma general; no se uso. Pistas sin lados de vinilo en la fuente.
+
+## Standing on the Shoulder of Giants (Oasis, 2000)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 47:53 (en) y 47:41 (es). 16th-fastest-selling segun en. Detalle del Chateau y politica sin drogas: tomado de la pagina en (seccion de grabacion, leido solo parcialmente).
+
+## Heathen Chemistry (Oasis, 2002)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: en da 76:36 incluyendo el silencio previo a la pista oculta 'The Cage' (47:54 sin ese silencio); es da 43:15 y 76:52 con hidden track. Se uso 77 min (edicion estandar con pista oculta). The Cage aparece como pista oculta 12. Certificacion BPI: '4 1/2 platino' tal como aparece en el texto de en (simbolo roto en la descarga, interpretado como 4 1/2).
+
+## Don’t Believe the Truth (Oasis, 2005)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 42:52 en ambas. 'Let There Be Love' es la pista 11 (ultima) segun la lista. Sardy produjo 'gran parte'/'much of' segun la pagina de Dig Out Your Soul; aqui se dice solo que lo contrato.
+
+## Dig Out Your Soul (Oasis, 2008)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 45:51 en ambas. Fecha de publicacion igual en en y es. Pista 'Ain't Got Nothin'' aparece con plantilla de apostrofe en la fuente; se normalizo.
+
+## Outlandos d’Amour (The Police, 1978)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 38:14 en ambas. La pista 9 aparece como 'Be My Girl / Sally' (medley; la fuente usa raya); se normalizo. 'Roxanne' fue primero sencillo en abril de 1978; el texto dice que no entro a listas (Wikipedia: 'failed to chart'). Wikipedia en espanol da tambien post-punk; en ingles no (se uso en).
+
+## Reggatta de Blanc (The Police, 1979)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 41:52 (en) y 41:50 (es). Wikipedia en espanol no da genero en la ficha leida. 'Fall Out' no es parte del disco, solo se menciona la idea de regrabarlo.
+
+## Zenyatta Mondatta (The Police, 1980)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol: la pagina 'Zenyatta Mondatta' es un redireccionamiento a 'Zenyatta Mondatta' con acento (no leida); solo se uso en. Duracion 38:16 (en). Titulo de portada estilizado 'Zenyatta Mondatta'. Datos de presupuesto y estudio: pagina en.
+
+## Ghost in the Machine (The Police, 1981)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 41:03 en ambas. Fecha de grabacion: en dice enero a julio de 1981 (infobox) y enero a septiembre en el texto; es dice enero a octubre; se uso 'enero y julio' (infobox en). Titulo 'Omegaman' se estiliza como 'Omegaman' con omega griega en la fuente; se normalizo a ASCII.
+
+## Synchronicity (The Police, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha: en dice 17 de junio de 1983; es dice 1 de junio de 1983; se uso 17 de junio (en). Duracion: 39:42 (edicion original en vinilo) y 44:20 (cassette y CD); se uso 40 min y se excluyo 'Murder by Numbers' (bonus en cassette y CD). Wikipedia es da genero pop rock y new wave. Titulo atribuido a Jung y Koestler: en dice que el titulo se inspiro en Koestler (lead) y en Jung (seccion de grabacion); se menciono ambos. 'Wrapped Around Your Finger' con sintetizadores: la fuente dice que el sinte conduce canciones enteras (Synchronicity I y Wrapped Around Your Finger).
+
+## Colores santos (Gustavo Cerati, 1992)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: La pagina en espanol existe; en ingles no hay pagina propia (no se encontro). Autoria: Wikipedia lo acredita a Gustavo Cerati y Daniel Melero (el articulo dice que es el primer disco de Cerati y el quinto de Melero), produccion de ambos. Duracion 50:37. Genero de la ficha en espanol. Un segundo disco, Colores Santos: The Remixes (1995), existe aparte y no se uso.
+
+## Amor amarillo (Gustavo Cerati, 1993)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Torteval: Wikipedia dice que solo esta en la primera y tercera edicion; se incluyo porque figura en la lista de ambas paginas, pero la edicion 'estandar' es ambigua (10 o 11 temas). Duracion: es 54:14 (11 temas), en 54:40; se uso es. Certificacion platino (60 000) solo en la ficha en espanol; el articulo en ingles no la cita. Discografica: es Sony Music, en RCA International. Fecha 1 nov 1993 coincide en ambas. 'Pulsar como punto de partida de Bocanada' viene del articulo de Bocanada.
+
+## Bocanada (Gustavo Cerati, 1999)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: es 69:29, en 69:19 (ambas redondean a 69 min). Genero: lista de la ficha en espanol; en ingles es distinta (dream pop, trip hop, psicodelia, art rock, downtempo). Discografica: es BMG Ariola, en BMG International. La url exacta de la pagina en espanol es la usada por la API (titulo 'Bocanada'). Singles adicionales (Tabu, Engana, Rio Babel) aparecen solo en ingles/videos.
+
+## Siempre es hoy (Gustavo Cerati, 2002)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: es 71:03, en 71:05 (en su tracklist suma 70:48); ambas dan 71 min. Genero: lista de la ficha en espanol (en ingles: pop rock, musica electronica, art pop). Grammy: la pagina dice nominado a 'mejor album latino de rock alternativo' (ano siguiente); la cita en es es una busqueda de Google, el articulo en ingles lo repite sin mas fuente. Cerati dijo que eligio 17 de unas 40 canciones (articulo en ingles). Allmusic: 3 estrellas (es) vs 3,5 (en), no se uso.
+
+## Ahí vamos (Gustavo Cerati, 2006)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: es 55:55 (se uso, redondea a 56 min), en 56:34 en la ficha y 56:59 en la lista. Hay conflicto de premios: la pagina en espanol dice que 'Crimen' gano mejor cancion de rock en los Grammy Latinos; la en ingles dice que 'La excepcion' gano mejor cancion de rock en 2007 y que 'Crimen' gano esa categoria en 2006 (se uso solo lo de 'Crimen' 2006 y el album ganando mejor album de rock solista, que viene solo de en). Certificaciones: platino doble Argentina (80 000), Chile platino, Mexico oro; solo se uso platino y oro. Fecha del 2.o single: es 28 ago 2006, texto dice septiembre. Generos distintos en en.
+
+## Fuerza natural (Gustavo Cerati, 2009)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Titulos: la pagina en espanol los escribe con mayusculas (Deja Vu, Amor sin Rodeos, He Visto a Lucy); se normalizaron a mayuscula de oracion y se uso 'Deja vu' con tilde segun el nombre del articulo/en ingles. Duracion: es 56:19, en 56:11 (lista); ambas 56 min. Fecha: 1 sept 2009 (Espana 18 mayo 2010). Certificacion: es dice oro por 20 000 en la primera semana y luego platino (40 000); en dice oro por 40 000 en la primera semana; no se uso la cifra. Los 'tres premios Grammy Latino' vienen solo del articulo en espanol sin cita. 'Hidden track' # - Numeral incluido como tema 14. Genero: lista es.
+
+## Boy (U2, 1980)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles da 20 de octubre de 1980 como fecha de lanzamiento en el Reino Unido; no distingue una fecha propia para Irlanda. Pagina en espanol no consultada.
+
+## October (U2, 1981)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada.
+
+## War (U2, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada.
+
+## The Unforgettable Fire (U2, 1984)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada.
+
+## The Joshua Tree (U2, 1987)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada.
+
+## Rattle and Hum (U2, 1988)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles lista las 17 pistas en un solo bloque, sin indicar cual va en cada disco, por eso side = null. Pagina en espanol no consultada. Fecha: 10 oct 1988 sin distincion por pais.
+
+## Achtung Baby (U2, 1991)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada.
+
+## Zooropa (U2, 1993)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada. Orden de los sencillos (Numb primero) no verificado explicitamente; la lista de Wikipedia solo los nombra en ese orden.
+
+## Pop (U2, 1997)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada. Bonus track japones 'Holy Joe' excluido.
+
+## All That You Can’t Leave Behind (U2, 2000)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion: infobox dice 49:25 y la tabla de pistas 49:05; ambas dan 49 min. Wikipedia en ingles no distingue fecha propia para Irlanda. Pagina en espanol no consultada. 'The Ground Beneath Her Feet' (edicion internacional) excluida.
+
+## How to Dismantle an Atomic Bomb (U2, 2004)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha dada es la del Reino Unido; Wikipedia en ingles no da fecha propia para Irlanda. Pagina en espanol no consultada. Bonus track 'Fast Cars' (CD Reino Unido, Irlanda y Japon) excluido.
+
+## No Line on the Horizon (U2, 2009)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Duracion 53:44 redondeada a 54. 'Get On Your Boots' como primer sencillo no verificado explicitamente (Wikipedia lo lista primero en el infobox). Pista 'Fez – Being Born' lleva raya en el titulo oficial. Bonus 'No Line on the Horizon 2' excluido. Pagina en espanol no consultada.
+
+## Songs of Innocence (U2, 2014)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Fecha dada es la del lanzamiento digital; la edicion fisica salio el 13 de octubre de 2014. Pagina en espanol no consultada. Bonus (vinilo y deluxe) excluidos. Descripcion de 'The Miracle' como homenaje a los Ramones es inferencia por el titulo y la mencion de Wikipedia a los Ramones como inspiracion; verificar.
+
+## Songs of Experience (U2, 2017)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Pagina en espanol no consultada. Bonus de la edicion deluxe excluidos. La fecha de lanzamiento planeada (fines de 2016) se infiere del orden del texto de Wikipedia.
+
+## Face Value (Phil Collins, 1981)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. 'Over the Rainbow' (0:32) es pista oculta no listada en la edicion original, excluida de tracks. Genero: Wikipedia en lista cuatro.
+
+## Hello, I Must Be Going! (Phil Collins, 1982)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. La pagina 'Hello, I Must Be Going' es una desambiguacion; se uso la del disco.
+
+## No Jacket Required (Phil Collins, 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. 'We Said Hello Goodbye' es bonus en CD, excluido.
+
+## ...But Seriously (Phil Collins, 1989)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Duracion: 59:42 en CD (54:25 en LP); se uso el CD y su lista de 12 temas. El LP original omitia 'Heat on the Street' y 'Saturday Night and Sunday Morning' y tenia otro orden.
+
+## Both Sides (Phil Collins, 1993)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. La pagina en ingles dice que Collins lo hizo 'entirely on his own' pero aclara que es un error creer que toco todos los instrumentos (las guitarras son sonidos generados por computadora tocados desde teclado). Parte del parrafo sobre su matrimonio aparece cortado en el texto fuente; se redacto de forma prudente.
+
+## Dance into the Light (Phil Collins, 1996)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Fecha de 21 de octubre de 1996 corresponde al Reino Unido (Face Value Records). 60:33 redondeado a 61 min.
+
+## Testify (Phil Collins, 2002)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Las ediciones de Japon y Australia agregan 'High Flying Angel' (excluida).
+
+## Going Back (Phil Collins, 2010)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Duracion 57:16 coincide con Testify (verificada sumando las 18 pistas de Going Back: 57:16). La pagina en ingles esta en 'Going Back (album)'.
+
+## The Hurting (Tears for Fears, 1983)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Fecha 11 de marzo de 1983 (cita avisos de Smash Hits y Record Mirror). Generos: los cinco que lista Wikipedia.
+
+## Songs from the Big Chair (Tears for Fears, 1985)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Fecha UK 1 de marzo de 1985 (US 11 de marzo). El titulo de la pista 7 se transcribe como en Wikipedia.
+
+## The Seeds of Love (Tears for Fears, 1989)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Wikipedia en ingles no especifica lados para este disco (se dejo un solo bloque). Bonus de la reedicion de 1999 excluidos.
+
+## Elemental (Tears for Fears, 1993)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. No tiene bonus tracks en reediciones segun Wikipedia.
+
+## Raoul and the Kings of Spain (Tears for Fears, 1995)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Bonus de 2009 y 2020 excluidos. El titulo 'Los Reyes Catolicos' lleva tilde en Wikipedia.
+
+## Everybody Loves a Happy Ending (Tears for Fears, 2004)
+
+- Portada
+- Fondo (foto de fondo)
+- Foto del recuadro de la resena y su pie
+- Edicion de la revista (no aplica, sin revista)
+- Datos tomados de internet (ver notas)
+- Nota de fuentes: Wikipedia en espanol no consultada. Fecha: primero salio en EE.UU. el 14 de septiembre de 2004; se uso el 7 de marzo de 2005 por ser la del Reino Unido (pais de origen). Bonus de ediciones britanica, francesa e italiana excluidos.

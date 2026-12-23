@@ -113,7 +113,7 @@ MEDDLE = carpeta('Pink Floyd/Meddle')
 DARKSIDE = carpeta('Pink Floyd/Dark side')
 WYWH = carpeta('Pink Floyd/Wish you')
 ANIMALS = carpeta('Pink Floyd/Animals')
-WALL = carpeta('Pink Floyd/The Wall')
+WALL = carpeta('Grupos Listos/Pink Floyd/The Wall')
 FINALCUT = carpeta('Pink Floyd/The Final Cut')
 PIPER = carpeta('Pink Floyd/The Piper')
 SAUCER = carpeta('Pink Floyd/A Saucerful')
@@ -273,6 +273,8 @@ ALBUMES = {
     },
     'wall': {
         'cover': WALL + '/Portada_Pink_Floyd_The_Wall_1979.jpg',
+        'fondo': WALL + '/exec-4dab6952-6f50-441c-b2bc-00d2e04d2f2a.png',
+        'foto': WALL + '/pink-floyd-the-wall-kids.jpg',
     },
     'finalcut': {
         # PROVISORIO: no llego archivo de portada, esto es un recorte de la
