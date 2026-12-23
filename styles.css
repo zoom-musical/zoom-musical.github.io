@@ -2055,3 +2055,25 @@ body.is-switching main{ opacity:0; transform:translateY(10px); }
 body[data-theme="soda84"] .h-sec .zsel,
 body[data-theme="nadapersonal"] .h-sec .zsel,
 body[data-theme="cancionanimal"] .h-sec .zsel{ --z-color:currentColor; }
+
+/* ---------- nota del album (estrellas) ---------- */
+.nota{ margin-top:18px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; color:var(--ink); }
+.estrellas{ display:flex; gap:4px; touch-action:none; cursor:pointer; user-select:none; -webkit-user-select:none; }
+.estrella{
+  width:34px; height:34px; --p:0%;
+  background:linear-gradient(90deg, var(--ink-accent) var(--p), color-mix(in srgb, var(--ink) 24%, transparent) var(--p));
+  -webkit-mask:url(assets/estrella.svg) center/contain no-repeat;
+          mask:url(assets/estrella.svg) center/contain no-repeat;
+}
+.estrellas.previa .estrella{ filter:brightness(1.12); }
+.estrellas:focus-visible{ outline:2px solid var(--ink-accent); outline-offset:4px; border-radius:4px; }
+.nota-num{ display:flex; align-items:baseline; gap:6px; font:700 22px/1 var(--font-display, 'Archivo Black', sans-serif); }
+.nota-num input{
+  width:3.2ch; background:transparent; border:0; border-bottom:2px solid var(--line);
+  color:var(--ink); font:inherit; text-align:center; padding:0 0 2px; border-radius:0;
+}
+.nota-num input::placeholder{ color:var(--ink-dim); }
+.nota-num input:focus{ outline:none; border-bottom-color:var(--ink-accent); }
+.nota-num .de{ color:var(--ink-dim); font-size:16px; }
+.nota-borrar{ background:none; border:0; color:var(--ink-dim); font:12px sans-serif; text-decoration:underline; cursor:pointer; padding:0; }
+.nota-borrar[hidden]{ display:none; }

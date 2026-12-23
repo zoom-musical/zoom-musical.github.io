@@ -244,6 +244,7 @@ function cerrarBurger(){
 
 /* ------------------------------------------- pintar la ficha */
 function paint(a){
+  cargarNota(a.id);
   el('cover').innerHTML  = coverHTML(a);
   el('artist').innerHTML = a.artist;
   el('title').innerHTML  = a.title;
@@ -419,7 +420,85 @@ function buildCatalogTexts(){
     ' mundos. Elige uno y la revista entera se vuelve de su color.';
 }
 
+/* ------------------------------------------- nota del album (estrellas)
+   La nota de cada album se guarda solo en este navegador (localStorage). */
+const NOTA_CLAVE = id => 'zm-nota-' + id;
+let notaVal = 0;
+
+function notaLeer(id){
+  try { const v = parseFloat(localStorage.getItem(NOTA_CLAVE(id))); return v > 0 && v <= 5 ? v : 0; }
+  catch (e) { return 0; }
+}
+function notaGuardar(id, v){
+  try { v ? localStorage.setItem(NOTA_CLAVE(id), String(v)) : localStorage.removeItem(NOTA_CLAVE(id)); }
+  catch (e) { /* sin almacenamiento: la nota vale solo mientras la pagina esta abierta */ }
+}
+const notaFmt = v => v.toFixed(1).replace('.', ',');
+const notaRedondear = v => Math.round(Math.max(0, Math.min(5, v)) * 10) / 10;
+
+function notaPintar(v){
+  [...el('stars').children].forEach((s, i) =>
+    s.style.setProperty('--p', Math.max(0, Math.min(1, v - i)) * 100 + '%'));
+}
+function notaMostrar(v){
+  notaPintar(v);
+  el('notaIn').value = v ? notaFmt(v) : '';
+}
+function notaFijar(v, guardar = true){
+  notaVal = notaRedondear(v);
+  notaMostrar(notaVal);
+  el('stars').setAttribute('aria-valuenow', notaVal);
+  el('stars').setAttribute('aria-valuetext', notaVal ? notaFmt(notaVal) + ' de 5' : 'sin nota');
+  el('notaBorrar').hidden = !notaVal;
+  if (guardar && current) notaGuardar(current, notaVal);
+}
+function cargarNota(id){ notaFijar(notaLeer(id), false); }
+
+function iniciarNota(){
+  const st = el('stars'), est = [...st.children];
+  let arrastre = false;
+  const desdeX = x => {
+    const r = st.getBoundingClientRect();
+    const w = est[0].getBoundingClientRect().width;
+    const paso = est[1].getBoundingClientRect().left - est[0].getBoundingClientRect().left;
+    const rel = x - r.left;
+    const i = Math.max(0, Math.min(4, Math.floor(rel / paso)));
+    const f = Math.max(0, Math.min(1, (rel - i * paso) / w));
+    return Math.max(0.1, notaRedondear(i + f));
+  };
+  /* mouse: la nota cambia al pasar el puntero y el clic la deja; al salir vuelve a la guardada.
+     tactil: toca o arrastra */
+  st.addEventListener('pointermove', e => {
+    if (e.pointerType === 'mouse') { notaMostrar(desdeX(e.clientX)); st.classList.add('previa'); }
+    else if (arrastre) notaFijar(desdeX(e.clientX));
+  });
+  st.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse') { arrastre = true; st.setPointerCapture(e.pointerId); }
+    notaFijar(desdeX(e.clientX));
+    st.classList.remove('previa');
+  });
+  st.addEventListener('pointerup', () => { arrastre = false; });
+  st.addEventListener('pointercancel', () => { arrastre = false; });
+  st.addEventListener('pointerleave', e => {
+    if (e.pointerType === 'mouse') { notaMostrar(notaVal); st.classList.remove('previa'); }
+  });
+  st.addEventListener('keydown', e => {
+    const d = { ArrowRight: 0.1, ArrowUp: 0.1, ArrowLeft: -0.1, ArrowDown: -0.1 }[e.key];
+    if (d) { e.preventDefault(); notaFijar(notaVal + (e.shiftKey ? d * 5 : d)); }
+  });
+  const inp = el('notaIn');
+  inp.addEventListener('input', () => {
+    const v = parseFloat(inp.value.replace(',', '.'));
+    if (!isNaN(v) && v >= 0 && v <= 5) { notaVal = notaRedondear(v); notaPintar(notaVal); el('notaBorrar').hidden = !notaVal; }
+  });
+  inp.addEventListener('change', () => notaFijar(parseFloat(inp.value.replace(',', '.')) || 0));
+  inp.addEventListener('blur', () => notaFijar(parseFloat(inp.value.replace(',', '.')) || 0));
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') inp.blur(); });
+  el('notaBorrar').addEventListener('click', () => notaFijar(0));
+}
+
 /* ------------------------------------------- arranque */
+iniciarNota();
 buildCatalogTexts();
 buildGrid();
 buildSwitcher();
