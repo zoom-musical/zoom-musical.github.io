@@ -371,48 +371,119 @@ function showRanking(push = true){
   if (push) history.pushState({ id: null, ranking: true }, '', '#ranking');
 }
 
+/* Ranking general: las notas de todos los visitantes viven en Supabase
+   (ver supabase/setup.sql). La clave "publishable" es publica por diseno:
+   la tabla no se puede leer ni escribir directo, solo las dos funciones. */
+const SUPA_URL = 'https://fywaqopjwcmhyinnzetz.supabase.co';
+const SUPA_KEY = 'sb_publishable_vlyNv6ucUT9HDzH26ZPXpA_0V1dXNq_';
+const supaRpc = (fn, body) => fetch(SUPA_URL + '/rest/v1/rpc/' + fn, {
+  method: 'POST',
+  headers: { apikey: SUPA_KEY, 'Content-Type': 'application/json' },
+  body: JSON.stringify(body || {})
+});
+function dispositivo(){
+  try {
+    let d = localStorage.getItem('zm-dispositivo');
+    if (!d){ d = crypto.randomUUID(); localStorage.setItem('zm-dispositivo', d); }
+    return d;
+  } catch (e) { return null; }
+}
+const envios = {};
+function enviarNota(id, v){
+  const d = dispositivo();
+  if (!d) return;
+  clearTimeout(envios[id]);
+  envios[id] = setTimeout(() => {
+    supaRpc('votar', { p_dispositivo: d, p_album: id, p_nota: v || null }).catch(() => {});
+  }, 700);
+}
+/* una sola vez: sube las notas que este navegador ya tenia guardadas */
+function subirNotasPrevias(){
+  try {
+    if (localStorage.getItem('zm-subido')) return;
+    ALBUMS.forEach(a => { const v = notaLeer(a.id); if (v) enviarNota(a.id, v); });
+    localStorage.setItem('zm-subido', '1');
+  } catch (e) { /* sin almacenamiento */ }
+}
+
+let rankModo = 'general';
+const rankGeneral = { lista: null, error: false };
+
 function buildRanking(){
-  const lista = ALBUMS.map(a => ({ a, n: notaLeer(a.id) })).filter(x => x.n > 0)
-    .sort((x, y) => y.n - x.n || x.a.year - y.a.year);
+  el('ranking').innerHTML = `
+    <header class="rk-head">
+      <p class="kicker">Ranking</p>
+      <h2 class="home-title" id="rkTitulo">Los discos mejor valorados</h2>
+      <div class="rk-tabs" role="tablist">
+        <button type="button" role="tab" data-rk="general" aria-selected="${rankModo === 'general'}">General</button>
+        <button type="button" role="tab" data-rk="mio" aria-selected="${rankModo === 'mio'}">Mi ranking</button>
+      </div>
+    </header>
+    <div id="rkCuerpo"></div>`;
+  if (rankModo === 'mio') return pintarRanking(
+    ALBUMS.map(a => ({ a, n: notaLeer(a.id) })).filter(x => x.n > 0), 'mio');
+  const cuerpo = el('rkCuerpo');
+  if (rankGeneral.lista){ pintarRankingGeneral(); return; }
+  cuerpo.innerHTML = '<p class="rk-aviso">Cargando el ranking&hellip;</p>';
+  supaRpc('ranking').then(r => r.ok ? r.json() : Promise.reject())
+    .then(rows => { rankGeneral.lista = rows; rankGeneral.error = false; })
+    .catch(() => { rankGeneral.error = true; })
+    .then(() => { if (enRanking && rankModo === 'general') pintarRankingGeneral(); });
+}
+function pintarRankingGeneral(){
+  if (rankGeneral.error || !rankGeneral.lista){
+    el('rkCuerpo').innerHTML = '<p class="rk-aviso">No se pudo cargar el ranking general. Prueba de nuevo en un momento.</p>';
+    rankGeneral.error = false; rankGeneral.lista = null;
+    return;
+  }
+  const lista = rankGeneral.lista
+    .map(r => ({ a: byId(r.album), n: Number(r.promedio), v: Number(r.votos) })).filter(x => x.a);
+  pintarRanking(lista, 'general');
+  rankGeneral.lista = null;   /* cada vez que se abre, se pide de nuevo */
+}
+
+function pintarRanking(lista, modo){
+  lista.sort((x, y) => y.n - x.n || (y.v || 0) - (x.v || 0) || x.a.year - y.a.year);
   /* empates comparten puesto */
-  lista.forEach((x, i) => { x.pos = i && lista[i - 1].n === x.n ? lista[i - 1].pos : i + 1; });
+  lista.forEach((x, i) => { x.pos = i && lista[i - 1].n === x.n && (lista[i - 1].v || 0) === (x.v || 0) ? lista[i - 1].pos : i + 1; });
   const n = lista.length;
   const prom = n ? lista.reduce((s, x) => s + x.n, 0) / n : 0;
+  const votos = lista.reduce((s, x) => s + (x.v || 0), 0);
+  const plural = (k, u, p) => k === 1 ? u : p;
+  const pie = (x) => x.v ? `<span class="rk-votos">${x.v} ${plural(x.v, 'voto', 'votos')}</span>` : '';
   const score = (x) => `<span class="rk-score" style="--v:${x.n * 20}%"><b>${notaFmt(x.n)}</b></span>`;
   const tarjeta = (x) => `
     <button type="button" class="rk-top rk-top-${Math.min(x.pos, 3)}" data-album="${x.a.id}">
       <span class="rk-medal">${x.pos}</span>
       <span class="cover">${coverHTML(x.a)}</span>
-      <span class="rk-info"><span class="card-artist">${x.a.artist}</span><span class="rk-tit">${x.a.title}</span><span class="rk-ano">${x.a.year}</span></span>
+      <span class="rk-info"><span class="card-artist">${x.a.artist}</span><span class="rk-tit">${x.a.title}</span><span class="rk-ano">${x.a.year}${x.v ? ' &middot; ' + x.v + ' ' + plural(x.v, 'voto', 'votos') : ''}</span></span>
       ${score(x)}
     </button>`;
   const fila = (x) => `
     <li><button type="button" class="rk-row" data-album="${x.a.id}">
       <span class="rk-pos">${x.pos}</span>
       <span class="cover">${coverHTML(x.a)}</span>
-      <span class="rk-info"><span class="rk-tit">${x.a.title}</span><span class="card-artist">${x.a.artist} &middot; ${x.a.year}</span></span>
+      <span class="rk-info"><span class="rk-tit">${x.a.title}</span><span class="card-artist">${x.a.artist} &middot; ${x.a.year}${x.v ? ' &middot; ' + x.v + ' ' + plural(x.v, 'voto', 'votos') : ''}</span></span>
       <span class="rk-bar" aria-hidden="true"><i style="width:${x.n * 20}%"></i></span>
       ${score(x)}
     </button></li>`;
-  el('ranking').innerHTML = `
-    <header class="rk-head">
-      <p class="kicker">Tu ranking</p>
-      <h2 class="home-title" id="rkTitulo">Tus discos, de mejor a peor</h2>
-      <p class="home-lead">Se arma con las notas que pones en cada &aacute;lbum. Solo lo ves t&uacute;: las notas quedan guardadas en este navegador.</p>
-    </header>
+  const general = modo === 'general';
+  const stats = general
+    ? [[n, plural(n, 'disco con notas', 'discos con notas')], [votos, plural(votos, 'voto en total', 'votos en total')], [n ? notaFmt(lista[0].n) : '', 'mejor promedio']]
+    : [[n, plural(n, '&aacute;lbum evaluado', '&aacute;lbumes evaluados')], [notaFmt(prom), 'nota promedio'], [n ? notaFmt(lista[0].n) : '', 'nota m&aacute;s alta']];
+  el('rkCuerpo').innerHTML = `
+    <p class="rk-nota">${general
+      ? 'Promedio de las notas de todos los visitantes. Cada navegador cuenta un voto por disco, y la nota se env&iacute;a de forma an&oacute;nima.'
+      : 'Tus propias notas, de mejor a peor. Se guardan en este navegador.'}</p>
     ${n ? `
-    <ul class="rk-stats">
-      <li><b>${n}</b><span>${n === 1 ? '&aacute;lbum evaluado' : '&aacute;lbumes evaluados'}</span></li>
-      <li><b>${notaFmt(prom)}</b><span>nota promedio</span></li>
-      <li><b>${notaFmt(lista[0].n)}</b><span>nota m&aacute;s alta</span></li>
-    </ul>
+    <ul class="rk-stats">${stats.map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join('')}</ul>
     <div class="rk-podio${lista.slice(0, 3).map(x => x.pos).join() === '1,2,3' ? ' rk-clasico' : ''}">${lista.filter(x => x.pos <= 3).map(tarjeta).join('')}</div>
     ${lista.some(x => x.pos > 3) ? `<ol class="rk-list" start="4">${lista.filter(x => x.pos > 3).map(fila).join('')}</ol>` : ''}
     ` : `
     <div class="rk-vacio">
       <div class="rk-estrellas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <p>Todav&iacute;a no has evaluado ning&uacute;n disco.</p>
-      <p class="rk-sub">Abre un &aacute;lbum y ponle nota con las estrellas. Aparecer&aacute; aqu&iacute;, ordenado.</p>
+      <p>${general ? 'Todav&iacute;a nadie ha evaluado discos.' : 'Todav&iacute;a no has evaluado ning&uacute;n disco.'}</p>
+      <p class="rk-sub">Abre un &aacute;lbum y ponle nota con las estrellas. ${general ? 'Tu nota ser&aacute; la primera.' : 'Aparecer&aacute; aqu&iacute;, ordenado.'}</p>
       <button type="button" class="rk-btn" data-go-home>Explorar discos</button>
     </div>`}`;
 }
@@ -433,6 +504,9 @@ document.addEventListener('click', (e) => {
     if (!abierto) abrirMenu(null);
     return;
   }
+
+  const tab = e.target.closest('[data-rk]');
+  if (tab){ rankModo = tab.dataset.rk; buildRanking(); return; }
 
   const item = e.target.closest('[data-menu]');
   if (item && item.dataset.menu === 'ranking'){ abrirMenu(null); cerrarBurger(); showRanking(); return; }
@@ -503,6 +577,7 @@ function notaLeer(id){
   catch (e) { return 0; }
 }
 function notaGuardar(id, v){
+  enviarNota(id, v);
   try { v ? localStorage.setItem(NOTA_CLAVE(id), String(v)) : localStorage.removeItem(NOTA_CLAVE(id)); }
   catch (e) { /* sin almacenamiento: la nota vale solo mientras la pagina esta abierta */ }
 }
@@ -572,6 +647,7 @@ function iniciarNota(){
 
 /* ------------------------------------------- arranque */
 iniciarNota();
+subirNotasPrevias();
 buildCatalogTexts();
 buildGrid();
 buildSwitcher();
