@@ -578,7 +578,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta 'junio de 1982' (sin día), por eso released queda vacío. El orden de lados A/B viene de la lista de Wikipedia. Duración 38:51 en la ficha (suma de lados 39:02); se redondea a 39 min. No se encontró página individual en inglés.
+- Nota de fuentes: Se cargó 'junio de 1982' (solo mes y año, sin día; búsqueda en varias fuentes no halló el día). El orden de lados A/B viene de la lista de Wikipedia. Duración 38:51 en la ficha (suma de lados 39:02); se redondea a 39 min. No se encontró página individual en inglés.
 
 ## Agujero interior (Virus, 1983)
 
@@ -596,7 +596,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta 'octubre de 1984' (sin día), released queda vacío. Se cita solo Wikipedia en español.
+- Nota de fuentes: Se cargó 'octubre de 1984' (solo mes y año; Río Negro dice 'últimos días de octubre', sin día). Se cita solo Wikipedia en español.
 
 ## Locura (Virus, 1985)
 
@@ -623,7 +623,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta 'agosto de 1984' (sin día). Discrepancia de duración en la misma página: ficha 32:17, total de la lista 33:31 y suma de pistas 33:37; se usó 34 min por coincidir los dos últimos. Fuente secundaria no consultada con éxito (Discogs/Rock.com.ar). No se encontró página en inglés. El disco no tiene nombre propio; se titula GIT.
+- Nota de fuentes: Se cargó 'agosto de 1984' (solo mes y año, sin día; solo Wikipedia en español lo da). Discrepancia de duración en la misma página: ficha 32:17, total de la lista 33:31 y suma de pistas 33:37; se usó 34 min por coincidir los dos últimos. Fuente secundaria no consultada con éxito (Discogs/Rock.com.ar). No se encontró página en inglés. El disco no tiene nombre propio; se titula GIT.
 
 ## El álbum negro (G.I.T., 1985)
 
@@ -641,7 +641,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta 'septiembre de 1986' (sin día). Sin duración total en la fuente; la suma de pistas da 34:10 (queda vacío). Los picks 2 y 3 no están destacados por la fuente (solo «Es por amor» lo está). La mención de 'tres discos' es de la fuente. Fuente secundaria no consultada con éxito.
+- Nota de fuentes: Se cargó 'septiembre de 1986' (solo mes y año, sin día; solo Wikipedia en español lo da). Sin duración total en la fuente; la suma de pistas da 34:10 (queda vacío). Los picks 2 y 3 no están destacados por la fuente (solo «Es por amor» lo está). La mención de 'tres discos' es de la fuente. Fuente secundaria no consultada con éxito.
 
 ## Primera sangre (G.I.T., 1988)
 
@@ -659,7 +659,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta '1992' (sin día ni mes). Sin duración en la ficha; la suma de las 11 pistas listadas da 44:26 y una búsqueda web (fuente secundaria) habla de 45 min, sin verificar, por eso queda vacío. Si la 'toma II' de 'Ya sé' integraba la edición original no está confirmado (la lista de Wikipedia la incluye, sin lados).
+- Nota de fuentes: Se cargó 'noviembre de 1992' (mes y año, dato dado por el usuario; las fuentes consultadas solo traen 1992). Sin duración en la ficha; la suma de las 11 pistas listadas da 44:26 y una búsqueda web (fuente secundaria) habla de 45 min, sin verificar, por eso queda vacío. Si la 'toma II' de 'Ya sé' integraba la edición original no está confirmado (la lista de Wikipedia la incluye, sin lados).
 
 ## Corpiños en la madrugada (Sumo, 1983)
 
@@ -695,7 +695,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta 'editado en 1987' (sin día ni mes), released queda vacío. Los picks no están destacados por la fuente, se tomaron los que tienen artículo propio. Duración 39:03 en la ficha. No se encontró página individual en inglés.
+- Nota de fuentes: Se cargó '29 de abril de 1987' por decisión del usuario (Qobuz y Spotify; puede ser fecha de catálogo digital, no confirmada en otra fuente). Los picks no están destacados por la fuente, se tomaron los que tienen artículo propio. Duración 39:03 en la ficha. No se encontró página individual en inglés.
 
 ## Definitely Maybe (Oasis, 1994)
 
