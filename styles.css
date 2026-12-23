@@ -2175,10 +2175,5 @@ body[data-theme="cancionanimal"] .h-sec .zsel{ --z-color:currentColor; }
   .rk-stats b{ font-size:26px; }
 }
 
-.rk-tabs{ display:inline-flex; gap:4px; margin-top:22px; padding:4px; border-radius:999px;
-  background:color-mix(in srgb, var(--ink) 8%, transparent); border:1px solid color-mix(in srgb, var(--ink) 14%, transparent); }
-.rk-tabs button{ cursor:pointer; border:0; border-radius:999px; padding:10px 24px; background:transparent; color:var(--ink-dim);
-  font:600 13px 'Oswald',sans-serif; letter-spacing:.16em; text-transform:uppercase; transition:background .25s, color .25s; }
-.rk-tabs button[aria-selected="true"]{ background:var(--accent); color:#fff; }
 .rk-nota{ text-align:center; margin:0 auto 26px; max-width:52ch; font-size:15px; color:var(--ink-dim); }
 .rk-aviso{ text-align:center; color:var(--ink-dim); padding:40px 0; }

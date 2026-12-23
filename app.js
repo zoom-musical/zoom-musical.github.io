@@ -406,7 +406,8 @@ function subirNotasPrevias(){
   } catch (e) { /* sin almacenamiento */ }
 }
 
-let rankModo = 'general';
+/* un disco entra al ranking general solo con al menos este numero de votos */
+const RANK_MIN_VOTOS = 3;
 const rankGeneral = { lista: null, error: false };
 
 function buildRanking(){
@@ -414,21 +415,15 @@ function buildRanking(){
     <header class="rk-head">
       <p class="kicker">Ranking</p>
       <h2 class="home-title" id="rkTitulo">Los discos mejor valorados</h2>
-      <div class="rk-tabs" role="tablist">
-        <button type="button" role="tab" data-rk="general" aria-selected="${rankModo === 'general'}">General</button>
-        <button type="button" role="tab" data-rk="mio" aria-selected="${rankModo === 'mio'}">Mi ranking</button>
-      </div>
     </header>
     <div id="rkCuerpo"></div>`;
-  if (rankModo === 'mio') return pintarRanking(
-    ALBUMS.map(a => ({ a, n: notaLeer(a.id) })).filter(x => x.n > 0), 'mio');
   const cuerpo = el('rkCuerpo');
   if (rankGeneral.lista){ pintarRankingGeneral(); return; }
   cuerpo.innerHTML = '<p class="rk-aviso">Cargando el ranking&hellip;</p>';
   supaRpc('ranking').then(r => r.ok ? r.json() : Promise.reject())
     .then(rows => { rankGeneral.lista = rows; rankGeneral.error = false; })
     .catch(() => { rankGeneral.error = true; })
-    .then(() => { if (enRanking && rankModo === 'general') pintarRankingGeneral(); });
+    .then(() => { if (enRanking) pintarRankingGeneral(); });
 }
 function pintarRankingGeneral(){
   if (rankGeneral.error || !rankGeneral.lista){
@@ -436,13 +431,14 @@ function pintarRankingGeneral(){
     rankGeneral.error = false; rankGeneral.lista = null;
     return;
   }
-  const lista = rankGeneral.lista
+  const todos = rankGeneral.lista
     .map(r => ({ a: byId(r.album), n: Number(r.promedio), v: Number(r.votos) })).filter(x => x.a);
-  pintarRanking(lista, 'general');
+  const lista = todos.filter(x => x.v >= RANK_MIN_VOTOS);
+  pintarRanking(lista, 'general', todos.length - lista.length);
   rankGeneral.lista = null;   /* cada vez que se abre, se pide de nuevo */
 }
 
-function pintarRanking(lista, modo){
+function pintarRanking(lista, modo, enEspera = 0){
   lista.sort((x, y) => y.n - x.n || (y.v || 0) - (x.v || 0) || x.a.year - y.a.year);
   /* empates comparten puesto */
   lista.forEach((x, i) => { x.pos = i && lista[i - 1].n === x.n && (lista[i - 1].v || 0) === (x.v || 0) ? lista[i - 1].pos : i + 1; });
@@ -473,7 +469,7 @@ function pintarRanking(lista, modo){
     : [[n, plural(n, '&aacute;lbum evaluado', '&aacute;lbumes evaluados')], [notaFmt(prom), 'nota promedio'], [n ? notaFmt(lista[0].n) : '', 'nota m&aacute;s alta']];
   el('rkCuerpo').innerHTML = `
     <p class="rk-nota">${general
-      ? 'Promedio de las notas de todos los visitantes. Cada navegador cuenta un voto por disco, y la nota se env&iacute;a de forma an&oacute;nima.'
+      ? `Promedio de las notas de todos los visitantes. Un disco aparece cuando tiene al menos ${RANK_MIN_VOTOS} votos. Cada navegador cuenta un voto por disco, y la nota se env&iacute;a de forma an&oacute;nima.${enEspera ? ` Hay ${enEspera} ${enEspera === 1 ? 'disco' : 'discos'} con notas que todav&iacute;a no ${enEspera === 1 ? 'llega' : 'llegan'} al m&iacute;nimo.` : ''}`
       : 'Tus propias notas, de mejor a peor. Se guardan en este navegador.'}</p>
     ${n ? `
     <ul class="rk-stats">${stats.map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join('')}</ul>
@@ -482,8 +478,8 @@ function pintarRanking(lista, modo){
     ` : `
     <div class="rk-vacio">
       <div class="rk-estrellas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <p>${general ? 'Todav&iacute;a nadie ha evaluado discos.' : 'Todav&iacute;a no has evaluado ning&uacute;n disco.'}</p>
-      <p class="rk-sub">Abre un &aacute;lbum y ponle nota con las estrellas. ${general ? 'Tu nota ser&aacute; la primera.' : 'Aparecer&aacute; aqu&iacute;, ordenado.'}</p>
+      <p>${general ? `Todav&iacute;a ning&uacute;n disco tiene ${RANK_MIN_VOTOS} votos.` : 'Todav&iacute;a no has evaluado ning&uacute;n disco.'}</p>
+      <p class="rk-sub">Abre un &aacute;lbum y ponle nota con las estrellas. ${general ? 'Tu nota suma para el ranking.' : 'Aparecer&aacute; aqu&iacute;, ordenado.'}</p>
       <button type="button" class="rk-btn" data-go-home>Explorar discos</button>
     </div>`}`;
 }
@@ -504,9 +500,6 @@ document.addEventListener('click', (e) => {
     if (!abierto) abrirMenu(null);
     return;
   }
-
-  const tab = e.target.closest('[data-rk]');
-  if (tab){ rankModo = tab.dataset.rk; buildRanking(); return; }
 
   const item = e.target.closest('[data-menu]');
   if (item && item.dataset.menu === 'ranking'){ abrirMenu(null); cerrarBurger(); showRanking(); return; }
