@@ -650,7 +650,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Foto del recuadro de la resena y su pie
 - Edicion de la revista (no aplica, sin revista)
 - Datos tomados de internet (ver notas)
-- Nota de fuentes: Solo consta 'septiembre de 1988' (sin día). Sin duración total en la fuente; la suma de pistas da 37:32 (queda vacío). Discrepancias: una búsqueda web (Qobuz, fuente secundaria) indica edición en Latinoamérica por Ariola el 4 de julio de 1988, y musica.com lo fecha en 1987; no verificado. Sello BMG según Wikipedia. El título del tema 7 sigue la lista de Wikipedia, que advierte que la gráfica dice 'Fotos Reveladas' pero el disco trae 'Mujer Peruana'. AllMusic solo figura en los resultados de búsqueda, no se leyó.
+- Nota de fuentes: Se cargó 'septiembre de 1988' (mes y año, Wikipedia en español; Qobuz da 4 de julio de 1988, no confirmado). Sin duración total en la fuente; la suma de pistas da 37:32 (queda vacío). Discrepancias: una búsqueda web (Qobuz, fuente secundaria) indica edición en Latinoamérica por Ariola el 4 de julio de 1988, y musica.com lo fecha en 1987; no verificado. Sello BMG según Wikipedia. El título del tema 7 sigue la lista de Wikipedia, que advierte que la gráfica dice 'Fotos Reveladas' pero el disco trae 'Mujer Peruana'. AllMusic solo figura en los resultados de búsqueda, no se leyó.
 
 ## Distorsión (G.I.T., 1992)
 

@@ -3911,7 +3911,7 @@ const ALBUMS = [
   artist: 'G.I.T.',
   title: 'Primera sangre',
   year: 1988,
-  released: '',
+  released: 'septiembre de 1988',
   genre: 'Pop rock &middot; New wave',
   length: '',
   issue: '',
