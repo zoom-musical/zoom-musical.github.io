@@ -2081,3 +2081,96 @@ body[data-theme="cancionanimal"] .h-sec .zsel{ --z-color:currentColor; }
 .nota-num .de{ color:var(--ink-dim); font-size:16px; }
 .nota-borrar{ background:none; border:0; color:var(--ink-dim); font:12px sans-serif; text-decoration:underline; cursor:pointer; padding:0; }
 .nota-borrar[hidden]{ display:none; }
+
+/* ---------- ranking (notas de este navegador) ---------- */
+.rank{ padding:26px 0 40px; }
+.rk-head{ text-align:center; margin-bottom:30px; }
+.rk-head .home-lead{ margin:14px auto 0; }
+.rk-stats{
+  list-style:none; margin:0 auto 34px; padding:0; max-width:620px;
+  display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
+}
+.rk-stats li{
+  text-align:center; padding:16px 10px; border-radius:16px;
+  background:color-mix(in srgb, var(--ink) 7%, transparent);
+  border:1px solid color-mix(in srgb, var(--ink) 14%, transparent);
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+}
+.rk-stats b{ display:block; font:400 34px/1 var(--font-title); color:var(--ink); }
+.rk-stats span{ display:block; margin-top:6px; font:500 11px 'Oswald',sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-dim); }
+
+.rk-podio{ max-width:880px; margin-left:auto; margin-right:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:18px; align-items:end; margin-bottom:26px; }
+.rk-podio:has(.rk-top:only-child){ grid-template-columns:minmax(0,320px); justify-content:center; }
+.rk-top{
+  position:relative; display:flex; flex-direction:column; gap:12px; text-align:left; cursor:pointer; color:inherit;
+  padding:14px 14px 18px; border-radius:20px; font:inherit;
+  background:linear-gradient(180deg, color-mix(in srgb, var(--ink) 10%, transparent), color-mix(in srgb, var(--ink) 4%, transparent));
+  border:1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+  transition:transform .35s cubic-bezier(.2,.8,.3,1), border-color .3s;
+}
+.rk-top:hover{ transform:translateY(-6px); border-color:var(--accent); }
+.rk-top-1{ padding-bottom:22px; border-color:color-mix(in srgb, var(--accent2) 60%, transparent); box-shadow:0 18px 50px color-mix(in srgb, var(--accent2) 22%, transparent); }
+.rk-clasico .rk-top-1{ order:2; } .rk-clasico .rk-top-2{ order:1; } .rk-clasico .rk-top-3{ order:3; }
+.rk-top .cover, .rk-row .cover{ display:block; }
+.rk-top .cover{ width:100%; box-shadow:0 14px 34px rgba(0,0,0,.5); }
+.rk-medal{
+  position:absolute; top:-12px; left:-8px; z-index:2; width:38px; height:38px; border-radius:50%;
+  display:grid; place-items:center; font:400 20px/1 var(--font-title); color:#1a1405;
+  background:#c8ccd2; box-shadow:0 4px 12px rgba(0,0,0,.4);
+}
+.rk-top-1 .rk-medal{ background:linear-gradient(135deg,#ffe38a,#e0a82e); width:44px; height:44px; font-size:24px; }
+.rk-top-3 .rk-medal{ background:linear-gradient(135deg,#e6b184,#b46f3a); }
+.rk-info{ display:flex; flex-direction:column; gap:2px; min-width:0; }
+.rk-tit{ font:400 20px/1.1 var(--font-title); font-style:var(--title-style); }
+.rk-ano{ font-size:13px; color:var(--ink-dim); }
+.rk-score{
+  --v:0%; flex:none; width:54px; height:54px; border-radius:50%; display:grid; place-items:center;
+  background:conic-gradient(var(--accent2) var(--v), color-mix(in srgb, var(--ink) 16%, transparent) 0);
+  position:relative;
+}
+.rk-score::before{ content:''; position:absolute; inset:5px; border-radius:50%; background:var(--bg); }
+.rk-score b{ position:relative; font:700 15px 'Oswald',sans-serif; color:var(--ink); }
+.rk-top .rk-score{ position:absolute; right:12px; bottom:14px; top:auto; }
+.rk-top .rk-info{ padding-right:62px; }
+
+.rk-list{ list-style:none; max-width:880px; margin:0 auto; padding:0; display:flex; flex-direction:column; gap:10px; }
+.rk-row{
+  width:100%; display:grid; grid-template-columns:44px 64px minmax(0,1fr) minmax(60px,180px) auto; gap:16px; align-items:center;
+  padding:10px 16px 10px 8px; border-radius:16px; cursor:pointer; text-align:left; color:inherit; font:inherit;
+  background:color-mix(in srgb, var(--ink) 5%, transparent);
+  border:1px solid color-mix(in srgb, var(--ink) 11%, transparent);
+  transition:transform .25s ease, background .25s, border-color .25s;
+}
+.rk-row:hover{ transform:translateX(5px); background:color-mix(in srgb, var(--ink) 9%, transparent); border-color:var(--accent); }
+.rk-pos{ text-align:center; font:400 28px/1 var(--font-title); color:var(--ink-dim); }
+.rk-row .cover{ width:64px; box-shadow:0 6px 16px rgba(0,0,0,.45); }
+.rk-row .rk-tit{ font-size:18px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.rk-bar{ height:6px; border-radius:3px; background:color-mix(in srgb, var(--ink) 14%, transparent); overflow:hidden; }
+.rk-bar i{ display:block; height:100%; border-radius:3px; background:linear-gradient(90deg, var(--accent), var(--accent2)); }
+
+.rk-vacio{ text-align:center; padding:46px 20px 30px; max-width:480px; margin:0 auto; border-radius:22px;
+  border:1px dashed color-mix(in srgb, var(--ink) 25%, transparent); }
+.rk-vacio p{ margin:0 0 8px; font:400 24px var(--font-title); }
+.rk-vacio .rk-sub{ font:16px 'Bitter',serif; color:var(--ink-dim); margin-bottom:22px; }
+.rk-estrellas{ display:flex; justify-content:center; gap:6px; margin-bottom:18px; }
+.rk-estrellas i{ width:30px; height:30px; background:color-mix(in srgb, var(--ink) 24%, transparent);
+  -webkit-mask:url(assets/estrella.svg) center/contain no-repeat; mask:url(assets/estrella.svg) center/contain no-repeat; }
+.rk-btn{ cursor:pointer; border:0; border-radius:999px; padding:12px 26px; font:600 13px 'Oswald',sans-serif; letter-spacing:.16em; text-transform:uppercase;
+  background:var(--accent); color:#fff; transition:transform .2s, filter .2s; }
+.rk-btn:hover{ transform:translateY(-2px); filter:brightness(1.1); }
+.sw-item[aria-current="page"]{ border-bottom-color:var(--accent); }
+
+@media (max-width:760px){
+  .rk-podio{ grid-template-columns:1fr; gap:22px; }
+  .rk-top{ flex-direction:row; align-items:center; padding:12px 12px 12px 14px; }
+  .rk-clasico .rk-top-1,.rk-clasico .rk-top-2,.rk-clasico .rk-top-3{ order:0; }
+  .rk-top-1{ padding-bottom:12px; }
+  .rk-top .cover{ width:92px; flex:none; }
+  .rk-top .rk-info{ padding-right:0; flex:1; }
+  .rk-top .rk-score{ position:relative; right:auto; bottom:auto; }
+  .rk-medal{ top:-10px; left:-6px; }
+  .rk-row{ grid-template-columns:30px 52px minmax(0,1fr) auto; gap:12px; }
+  .rk-row .cover{ width:52px; }
+  .rk-bar{ display:none; }
+  .rk-stats b{ font-size:26px; }
+}

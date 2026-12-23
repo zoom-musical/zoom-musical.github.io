@@ -22,6 +22,7 @@ const conVersion = (ruta) =>
 const coverHTML = (a) =>
   `<img src="${conVersion(a.cover)}" alt="Portada de ${a.title}, de ${a.artist}">`;
 let current = null;              // id del album abierto (null = home)
+let enRanking = false;           // true mientras se ve la seccion Ranking
 const SWITCH_MS = 300;           // debe calzar con el fade de styles.css
 
 /* ------------------------------------------------ home: grilla */
@@ -126,7 +127,7 @@ function cfGo(n){
     if (e.target.closest('.cf-next')){ cfGo(cf.c + 1); cfPlay(); }
   });
   document.addEventListener('keydown', (e) => {
-    if (current !== null || !cf.list.length) return;
+    if (current !== null || el('home').hidden || !cf.list.length) return;
     if (e.target.closest('input, textarea')) return;
     if (e.key === 'ArrowRight'){ cfGo(cf.c + 1); cfPlay(); }
     if (e.key === 'ArrowLeft'){ cfGo(cf.c - 1); cfPlay(); }
@@ -148,7 +149,7 @@ const MENU = [
   { id: 'solistas',  label: 'Solistas',  tipo: 'pendiente' },
   { id: 'decadas',   label: 'Décadas',   tipo: 'panel' },
   { id: 'generos',   label: 'Géneros',   tipo: 'pendiente' },
-  { id: 'ranking',   label: 'Ranking',   tipo: 'pendiente' },
+  { id: 'ranking',   label: 'Ranking',   tipo: 'ranking' },
   { id: 'buscar',    label: 'Buscar',    tipo: 'buscar',    icono: 'lupa' },
   { id: 'instagram', label: 'Instagram', tipo: 'pendiente', icono: 'instagram' }
 ];
@@ -230,6 +231,7 @@ function abrirMenu(id){
 function markSwitcher(){
   el('switcher').querySelectorAll('.sw-item').forEach(b => {
     b.setAttribute('aria-expanded', String(b.dataset.menu === menuAbierto));
+    if (b.dataset.menu === 'ranking') b.setAttribute('aria-current', enRanking ? 'page' : 'false');
   });
   el('swPanel').querySelectorAll('[data-album]').forEach(b => {
     b.setAttribute('aria-current', String(b.dataset.album === current));
@@ -327,7 +329,9 @@ function openAlbum(id, push = true){
     current = id;
     setTheme(id);
     paint(a);
+    enRanking = false;
     el('home').hidden = true;
+    el('ranking').hidden = true;
     el('album').hidden = false;
     markSwitcher();
     document.title = `${a.artist} - ${a.title} | Zoom Musical`;
@@ -336,16 +340,81 @@ function openAlbum(id, push = true){
 }
 
 function goHome(push = true){
-  if (current === null) return;
+  if (current === null && !enRanking) return;
   transition(() => {
     current = null;
+    enRanking = false;
     setTheme('home');
     el('album').hidden = true;
+    el('ranking').hidden = true;
     el('home').hidden = false;
     markSwitcher();
     document.title = 'Zoom Musical - Discos que marcaron una época';
   });
   if (push) history.pushState({ id: null }, '', '#');
+}
+
+/* ------------------------------------------- ranking (notas de este navegador) */
+function showRanking(push = true){
+  if (enRanking) return;
+  transition(() => {
+    current = null;
+    enRanking = true;
+    setTheme('home');
+    buildRanking();
+    el('album').hidden = true;
+    el('home').hidden = true;
+    el('ranking').hidden = false;
+    markSwitcher();
+    document.title = 'Ranking | Zoom Musical';
+  });
+  if (push) history.pushState({ id: null, ranking: true }, '', '#ranking');
+}
+
+function buildRanking(){
+  const lista = ALBUMS.map(a => ({ a, n: notaLeer(a.id) })).filter(x => x.n > 0)
+    .sort((x, y) => y.n - x.n || x.a.year - y.a.year);
+  /* empates comparten puesto */
+  lista.forEach((x, i) => { x.pos = i && lista[i - 1].n === x.n ? lista[i - 1].pos : i + 1; });
+  const n = lista.length;
+  const prom = n ? lista.reduce((s, x) => s + x.n, 0) / n : 0;
+  const score = (x) => `<span class="rk-score" style="--v:${x.n * 20}%"><b>${notaFmt(x.n)}</b></span>`;
+  const tarjeta = (x) => `
+    <button type="button" class="rk-top rk-top-${Math.min(x.pos, 3)}" data-album="${x.a.id}">
+      <span class="rk-medal">${x.pos}</span>
+      <span class="cover">${coverHTML(x.a)}</span>
+      <span class="rk-info"><span class="card-artist">${x.a.artist}</span><span class="rk-tit">${x.a.title}</span><span class="rk-ano">${x.a.year}</span></span>
+      ${score(x)}
+    </button>`;
+  const fila = (x) => `
+    <li><button type="button" class="rk-row" data-album="${x.a.id}">
+      <span class="rk-pos">${x.pos}</span>
+      <span class="cover">${coverHTML(x.a)}</span>
+      <span class="rk-info"><span class="rk-tit">${x.a.title}</span><span class="card-artist">${x.a.artist} &middot; ${x.a.year}</span></span>
+      <span class="rk-bar" aria-hidden="true"><i style="width:${x.n * 20}%"></i></span>
+      ${score(x)}
+    </button></li>`;
+  el('ranking').innerHTML = `
+    <header class="rk-head">
+      <p class="kicker">Tu ranking</p>
+      <h2 class="home-title" id="rkTitulo">Tus discos, de mejor a peor</h2>
+      <p class="home-lead">Se arma con las notas que pones en cada &aacute;lbum. Solo lo ves t&uacute;: las notas quedan guardadas en este navegador.</p>
+    </header>
+    ${n ? `
+    <ul class="rk-stats">
+      <li><b>${n}</b><span>${n === 1 ? '&aacute;lbum evaluado' : '&aacute;lbumes evaluados'}</span></li>
+      <li><b>${notaFmt(prom)}</b><span>nota promedio</span></li>
+      <li><b>${notaFmt(lista[0].n)}</b><span>nota m&aacute;s alta</span></li>
+    </ul>
+    <div class="rk-podio${lista.slice(0, 3).map(x => x.pos).join() === '1,2,3' ? ' rk-clasico' : ''}">${lista.filter(x => x.pos <= 3).map(tarjeta).join('')}</div>
+    ${lista.some(x => x.pos > 3) ? `<ol class="rk-list" start="4">${lista.filter(x => x.pos > 3).map(fila).join('')}</ol>` : ''}
+    ` : `
+    <div class="rk-vacio">
+      <div class="rk-estrellas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <p>Todav&iacute;a no has evaluado ning&uacute;n disco.</p>
+      <p class="rk-sub">Abre un &aacute;lbum y ponle nota con las estrellas. Aparecer&aacute; aqu&iacute;, ordenado.</p>
+      <button type="button" class="rk-btn" data-go-home>Explorar discos</button>
+    </div>`}`;
 }
 
 /* ------------------------------------------- eventos */
@@ -366,6 +435,7 @@ document.addEventListener('click', (e) => {
   }
 
   const item = e.target.closest('[data-menu]');
+  if (item && item.dataset.menu === 'ranking'){ abrirMenu(null); cerrarBurger(); showRanking(); return; }
   if (item){ abrirMenu(item.dataset.menu); return; }
 
   const chip = e.target.closest('[data-chip]');
@@ -397,7 +467,10 @@ document.addEventListener('keydown', (e) => {
 
 window.addEventListener('popstate', () => {
   const id = location.hash.slice(1);
-  byId(id) ? openAlbum(id, false) : goHome(false);
+  if (id === 'ranking'){
+    if (current !== null){ current = null; el('album').hidden = true; }
+    el('home').hidden = true; enRanking = false; showRanking(false);
+  } else byId(id) ? openAlbum(id, false) : goHome(false);
 });
 
 /* ------------------------------------------- textos que dependen del catalogo */
@@ -507,5 +580,6 @@ markSwitcher();
 
 const start = location.hash.slice(1);
 if (byId(start)) openAlbum(start, false);
+else if (start === 'ranking') showRanking(false);
 
 /* precarga: deja las portadas listas para que el cambio sea instantaneo */
